@@ -1,6 +1,6 @@
 {
 "updated": "2026-11-29",
-"note": "A directory snapshot. Project stage and website availability are separate; a stage is not a claim that a site or feature is online. Nothing here is for sale.",
+"note": "Public portfolio snapshot. Project stage and website availability are separate. Unverified new sites are listed without links. Nothing here is for sale.",
 "stages": [
 "Done",
 "Partially done",
@@ -3110,6 +3110,184 @@
 "live": "unconfirmed",
 "c": "Giving and trust",
 "p": "Marked done as a project. The public destination and ability to donate have not been verified."
+},
+{
+"h": "compensation.best",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Free public tools",
+"label": "Compensation Best",
+"p": "Free resources and worksheets for evaluating and negotiating job offers.",
+"availability_note": "Preview in development; no public launch verified"
+},
+{
+"h": "compensation.monster",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Free public tools",
+"label": "Compensation Monster",
+"p": "Free practice scripts and tools for compensation conversations.",
+"availability_note": "Preview in development; no public launch verified"
+},
+{
+"h": "globaleconomy.pro",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Free public tools",
+"label": "Global Economy",
+"p": "A proposed workspace for testing ideas about economic policy.",
+"availability_note": "Preview in development; no public launch verified"
+},
+{
+"h": "globalwelfare.pro",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Free public tools",
+"label": "Global Welfare",
+"p": "A proposed workspace for testing ideas about improving welfare.",
+"availability_note": "Preview in development; no public launch verified"
+},
+{
+"h": "neverendingstory.dad",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Neverending Story journals",
+"label": "Neverending Story: Dad",
+"p": "A fictional family journal from a father’s point of view.",
+"availability_note": "Public HTTPS not yet verified"
+},
+{
+"h": "neverendingstory.dog",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Neverending Story journals",
+"label": "Neverending Story: Dog",
+"p": "A fictional journal from the family dog’s point of view.",
+"availability_note": "Public HTTPS not yet verified"
+},
+{
+"h": "neverendingstory.fun",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "neverendingstory.life",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "neverendingstory.live",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "neverendingstory.lol",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Neverending Story journals",
+"label": "Neverending Story: LOL",
+"p": "A comedy journal about small, fictional moments.",
+"availability_note": "Public HTTPS not yet verified"
+},
+{
+"h": "neverendingstory.mom",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Neverending Story journals",
+"label": "Neverending Story: Mom",
+"p": "A fictional family journal from a mother’s point of view.",
+"availability_note": "Public HTTPS not yet verified"
+},
+{
+"h": "neverendingstory.monster",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Neverending Story journals",
+"label": "Neverending Story: Monster",
+"p": "A fictional diary about a monster trying to do a little good.",
+"availability_note": "Public HTTPS not yet verified"
+},
+{
+"h": "neverendingstory.quest",
+"live": "unconfirmed",
+"tier": "Draft",
+"c": "Neverending Story journals",
+"label": "Neverending Story: Quest",
+"p": "A fictional adventure journal, told one quest at a time.",
+"availability_note": "Public HTTPS not yet verified"
+},
+{
+"h": "neverendingstory.world",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "neverendingstory.xyz",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "storyneverends.com",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "theneverendingstory.dad",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "theneverendingstory.live",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "theneverendingstory.me",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "theneverendingstory.mom",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
+},
+{
+"h": "theneverendingstory.world",
+"live": "unconfirmed",
+"tier": "Not started",
+"c": "Story-related domains",
+"p": "Story-related domain; no launch announced.",
+"availability_note": "No public site verified"
 }
 ]
 }
