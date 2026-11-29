@@ -58,7 +58,7 @@ function chooseTab(name){
  body.scrollTop=0;
  if(name==='Saved')renderSaved();
 }
-const fields={},togs={},presetBtns={};
+const fields={},togs={},presetBtns={},stockBtns={};
 function select(pref,label,choices,zone){
  const section=make('div',null,{class:'uiux-set'},zone),key='uiux-control-'+pref;
  make('label',label,{for:key},section);
@@ -71,6 +71,11 @@ function toggle(pref,label,target,reverse=false){
  const t=button(label,target,()=>{state.change(pref,!state.current[pref]);refresh();say(label+((reverse?!state.current[pref]:state.current[pref])?' on.':' off.'))},{'aria-pressed':'false'});
  togs[pref]={button:t,reverse};
 }
+make('p','Start with a stock layout. You can still change the palette, depth, and type.',{},zones.Style);
+const layouts=make('div',null,{class:'uiux-grid uiux-stock',role:'group','aria-label':'Stock layouts'},zones.Style);
+for(const [code,label] of Object.entries(api.STOCK))stockBtns[code]=button(label,layouts,()=>{
+ state.applyStock(code);refresh();say(label+' layout applied. Your content and comfort settings are unchanged.');
+},{'aria-pressed':'false'});
 make('p','Try a preset, then tap it again for another variation. Your text and navigation stay in place.',{},zones.Style);
 const picks=make('div',null,{class:'uiux-grid',role:'group','aria-label':'Presets'},zones.Style);
 for(const [code,label] of Object.entries(api.PRESETS))presetBtns[code]=button(label,picks,()=>{
@@ -137,10 +142,11 @@ if(motionQuery?.addEventListener)motionQuery.addEventListener('change',updateMot
 else if(motionQuery?.addListener)motionQuery.addListener(updateMotion);
 function refresh(){
  const s=state.current;
- for(const key of ['theme','size','lines','palette','layout','depth','accent','underline','focus','motion','contrast'])root.setAttribute('data-u-'+key,String(s[key]));
+ for(const key of ['stock','theme','size','lines','palette','layout','depth','accent','underline','focus','motion','contrast'])root.setAttribute('data-u-'+key,String(s[key]));
  if(s.font==='system')root.removeAttribute('data-u-font');else root.setAttribute('data-u-font',s.font);
  for(const [k,control] of Object.entries(fields))control.value=s[k];
  for(const [k,t] of Object.entries(togs))t.button.setAttribute('aria-pressed',String(t.reverse?!s[k]:s[k]));
+ for(const [k,b] of Object.entries(stockBtns))b.setAttribute('aria-pressed',String(k===s.stock));
  for(const [k,b] of Object.entries(presetBtns))b.setAttribute('aria-pressed',String(k===s.preset));
  back.setAttribute('data-available',String(Boolean(state.past.length)));
  updateMotion();

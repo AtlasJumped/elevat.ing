@@ -79,3 +79,35 @@ html[data-uiux-readonly] :is(.thumbs,.voice-open,.vb){display:none!important}
 
 .uiux-preview-notice{background:var(--u-shell);color:var(--u-muted);border-bottom:1px solid var(--u-border);margin:0;padding:.55rem 1rem;text-align:center;font:650 .86rem/1.4 system-ui,sans-serif}
 html[data-uiux-readonly] [data-fv-open]{display:none!important}
+
+/* One-click stocks preserve the page tree; palette / depth / comfort remain independent. */
+.uiux-stock{grid-template-columns:repeat(3,minmax(0,1fr))}
+:root[data-u-stock=apple][data-u-theme=light][data-u-palette=natural][data-u-contrast=false]{--bg:#fff;--surface:#f5f5f7;--ink:#1d1d1f;--ink2:#333336;--muted:#57575c;--line:#d2d2d7;--accent:#15588d;--accent2:#154773}
+:root[data-u-stock=apple] .hero .wrap{text-align:center;display:grid;justify-items:center}
+:root[data-u-stock=apple] .hero :is(h1,.lead){margin-inline:auto}
+:root[data-u-stock=apple] .hero h1{letter-spacing:-.06em}
+:root[data-u-stock=apple] .hero .afraid{text-align:start;width:100%}
+:root[data-u-stock=apple] .sec.wrap{padding-block:clamp(2.35rem,7vw,6rem)}
+:root[data-u-stock=apple] :is(.card,.flag,.afraid){border-radius:1.12rem}
+:root[data-u-stock=apple][data-u-accent=rainbow] :is(.card,.afraid){background:var(--surface);border-top:1px solid var(--line)}
+:root[data-u-stock=apple][data-u-accent=rainbow] .hero h1::after{content:"";display:block;width:clamp(2.5rem,10vw,4.25rem);height:.18rem;border-radius:1rem;background:var(--rainbow);margin:.55em auto 0}
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off]) :is(.hero,main>.vision){position:relative;isolation:isolate}
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off]) .hero::after,
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off]) main>.vision::before{
+  content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse at 77% 40%,color-mix(in srgb,var(--u-page-halo) 28%,transparent),transparent 55%),
+  repeating-linear-gradient(110deg,transparent 0 49px,color-mix(in srgb,var(--u-page-halo) 12%,transparent) 50px 51px,transparent 52px 100px);
+  clip-path:inset(0);
+}
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off])[data-u-motion=true] .hero::after{animation:u-stock-halo 7s ease both}
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off])[data-u-motion=true] main>.vision::before{background-position:calc(var(--u-scroll) * .15px) center}
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off]) :is(.flag,.afraid){box-shadow:0 .6rem 1.6rem color-mix(in srgb,var(--u-page-halo) 19%,transparent)}
+@keyframes u-stock-halo{0%{background-position:-30px center}100%{background-position:30px center}}
+@media(prefers-reduced-motion:reduce){
+  :root[data-u-stock=dimensional] .hero::after,
+  :root[data-u-stock=dimensional] main>.vision::before{animation:none!important;background-position:center!important}
+}
+:root[data-u-stock=dimensional][data-u-depth]:not([data-u-depth=off]) .hero::after{height:auto}
+:root[data-u-stock=apple] .hero::after{height:1px;background:var(--line)}
+:root[data-u-stock=apple] .secnav{border-image:none}
+@media(max-width:330px){.uiux-stock{grid-template-columns:repeat(2,minmax(0,1fr))}}
