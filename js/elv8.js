@@ -279,7 +279,7 @@
     var m = el("div", { "class": "mission" });
     m.appendChild(el("h2", { id: "fv-h", text: "Our mission" }));
     m.appendChild(el("p", { "class": "hook", text: "If you don't think one person can change the world, that's our mission." }));
-    m.appendChild(el("p", { text: "Everything in our system of elevating websites is the work of a very, very small team working with AI. We are not saying this to brag. We are saying it to show you the potential you have. If a very, very small team can solve this many problems, just imagine what you can do, and what happens when we all band together on the same vision." }));
+    m.appendChild(el("p", { text: "Everything in the elevat.ing ecosystem is the work of a small team working with AI. We are not saying this to brag. We are saying it to show you the potential you have. If a very, very small team can solve this many problems, just imagine what you can do, and what happens when we all band together on the same vision." }));
     m.appendChild(el("p", { text: "Our goal is to elevate humanity, and to show everybody that a small team can make a big difference in the pursuit of truth and harmony." }));
     m.appendChild(el("p", { text: "The very first page you are going to see is our plans to do that for everybody, for free, forever. Then you will see our flagship free product, which helps anybody who has never used AI use it for the first time, for free." }));
     box.appendChild(m);
