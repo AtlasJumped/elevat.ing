@@ -92,8 +92,8 @@
   function thumbs(key, label, holder) {
     var wrap = el("span", { "class": "thumbs", role: "group", "aria-label": "Your reaction to " + label });
     var was = get("elv8.th." + key);
-    [["up", "👍", "Thumbs up"], ["down", "👎", "Thumbs down"]].forEach(function (t) {
-      var b = el("button", { type: "button", "class": "thumb", "aria-pressed": String(was === t[0]), "aria-label": t[2] + " for " + label, text: t[1] });
+    [["up", "💛", "Thumbs up", "Like"], ["down", "🖤", "Thumbs down", "Dislike"]].forEach(function (t) {
+      var b = el("button", { type: "button", "class": "thumb", "aria-pressed": String(was === t[0]), "aria-label": t[3] + ": " + label, title: t[3], text: t[1] });
       b.addEventListener("click", function () {
         var now = get("elv8.th." + key);
         if (now === t[0]) return;
