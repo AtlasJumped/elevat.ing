@@ -1,0 +1,23 @@
+/* Provisional ClaudeBomb structural option; uses only ELV8 branding and data. */
+.layout-claudebomb { --layout-gutter:clamp(1rem,3vw,2.25rem); --wrap:76rem; }
+.layout-claudebomb .secnav ul { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-start; gap:.2rem .5rem; overflow:visible; padding:.5rem var(--layout-gutter); }
+.layout-claudebomb .secnav a { display:flex; align-items:center; min-height:36px; padding:.35rem .5rem; white-space:normal; }
+.layout-claudebomb .secnav a:focus-visible { outline:2px solid var(--ink); outline-offset:-2px; }
+.layout-claudebomb .secnav a[href="sites/"] { border:1px solid var(--line); background:var(--surface); }
+.layout-claudebomb .hero { padding-block:clamp(2rem,6vw,4.5rem); }
+.layout-claudebomb .hero .wrap { padding-inline:var(--layout-gutter); }
+.layout-claudebomb .hero h1 { max-width:19ch; }
+.layout-claudebomb .hero .lead { max-width:55ch; }
+.layout-claudebomb .hero .afraid { max-width:54rem; margin-top:clamp(1.5rem,3vw,2.7rem); }
+.layout-claudebomb main > section { scroll-margin-top:8.5rem; }
+.layout-claudebomb main > .sec.wrap { padding:clamp(2.2rem,5vw,4rem) var(--layout-gutter); }
+.layout-claudebomb main > .sec.wrap + .sec.wrap { border-top:1px solid var(--line); }
+.layout-claudebomb main > #flagships, .layout-claudebomb main > #plans { background:var(--surface); }
+.layout-claudebomb .cards,.layout-claudebomb .flags { grid-template-columns:minmax(0,1fr); gap:clamp(.75rem,2vw,1.15rem); }
+.layout-claudebomb .card, .layout-claudebomb .flag { min-width:0; overflow-wrap:anywhere; }
+@media (min-width:42rem) { 
+  .layout-claudebomb .cards,.layout-claudebomb .flags { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:64rem) {
+  .layout-claudebomb .cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
