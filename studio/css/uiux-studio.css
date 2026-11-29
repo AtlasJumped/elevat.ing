@@ -1,0 +1,81 @@
+/* Scoped elevat.ing UI/UX Studio. No remote fonts, assets, or scripts. */
+:root{--u-shell:#f8f8fb;--u-back:#fff;--u-fg:#17191e;--u-muted:#4d5663;--u-border:#ccd2dc;--u-selected:#183d67;--u-checked:#cfe6ff;--u-accent:#184c85;--u-page-halo:#799dea;--u-scroll:0;--u-shadow:0 14px 36px #111b3633}
+@media(prefers-color-scheme:dark){:root:not([data-u-theme=light]){--u-shell:#1c1f26;--u-back:#252935;--u-fg:#f8f8fe;--u-muted:#c9cdd9;--u-border:#555b6b;--u-checked:#253f68;--u-selected:#fff;--u-accent:#badaff;--u-shadow:0 14px 36px #0008}}
+:root[data-u-theme=dark]{color-scheme:dark;--bg:#15161b;--surface:#20222a;--ink:#fafafd;--ink2:#dedfe6;--muted:#b8bdca;--line:#454959;--accent:#c5baff;--accent2:#ded5ff;--good:#8cf2b0;--red:#ffb5b7;--redbg:#34191c;--u-shell:#1c1f26;--u-back:#252935;--u-fg:#f8f8fe;--u-muted:#c9cdd9;--u-border:#555b6b;--u-checked:#253f68;--u-selected:#fff;--u-accent:#badaff}
+:root[data-u-theme=light]{color-scheme:light;--bg:#f6f8fc;--surface:#fff;--ink:#151724;--ink2:#363b4b;--muted:#51586c;--line:#cfd6e0;--accent:#3d2791;--accent2:#281960;--good:#195d3d;--red:#9d252a;--redbg:#fff0f0}
+:root[data-u-palette=aurora]{--u-hue:245;--u-page-halo:#8271ff}
+:root[data-u-palette=ocean]{--u-hue:211;--u-page-halo:#3c9ff5}
+:root[data-u-palette=forest]{--u-hue:150;--u-page-halo:#24b182}
+:root[data-u-palette=ember]{--u-hue:24;--u-page-halo:#ff884a}
+:root[data-u-palette=violet]{--u-hue:277;--u-page-halo:#b174e7}
+:root[data-u-palette=orchid]{--u-hue:329;--u-page-halo:#d861b6}
+:root[data-u-palette=graphite]{--u-hue:223;--u-page-halo:#8798bb}
+:root[data-u-palette=gold]{--u-hue:42;--u-page-halo:#eab73d}
+:root[data-u-palette]:not([data-u-palette=natural]){--accent:hsl(var(--u-hue) 62% 29%);--accent2:hsl(var(--u-hue) 64% 24%);--bg:hsl(var(--u-hue) 39% 96%);--line:hsl(var(--u-hue) 24% 76%);--surface:hsl(var(--u-hue) 38% 99%)}
+:root[data-u-theme=dark][data-u-palette]:not([data-u-palette=natural]){--accent:hsl(var(--u-hue) 88% 84%);--accent2:hsl(var(--u-hue) 93% 90%);--bg:hsl(var(--u-hue) 24% 11%);--line:hsl(var(--u-hue) 18% 35%);--surface:hsl(var(--u-hue) 24% 16%)}
+@media(prefers-color-scheme:dark){:root[data-u-theme=system][data-u-palette]:not([data-u-palette=natural]){--accent:hsl(var(--u-hue) 88% 84%);--accent2:hsl(var(--u-hue) 93% 90%);--bg:hsl(var(--u-hue) 24% 11%);--line:hsl(var(--u-hue) 18% 35%);--surface:hsl(var(--u-hue) 24% 16%)}}
+:root[data-u-contrast=true]{--ink:#090b11;--ink2:#11141b;--muted:#242a33;--line:#4a5361;--accent:#192582;--accent2:#10204a;--surface:#fff;--bg:#fff;--good:#165336;--red:#79191d}
+:root[data-u-contrast=true][data-u-theme=dark]{--ink:#fff;--ink2:#f5f6fa;--muted:#eff0f5;--line:#c2c7d4;--accent:#ddecff;--accent2:#fff;--surface:#111318;--bg:#090b11;--good:#a3f5c1;--red:#ffccd0}
+@media(prefers-color-scheme:dark){:root[data-u-contrast=true][data-u-theme=system]{--ink:#fff;--ink2:#f5f6fa;--muted:#eff0f5;--line:#c2c7d4;--accent:#ddecff;--accent2:#fff;--surface:#111318;--bg:#090b11;--good:#a3f5c1;--red:#ffccd0}}
+:root[data-u-font=serif]{--u-body:Georgia,'Times New Roman',serif;--u-title:Georgia,'Times New Roman',serif}
+:root[data-u-font=mono]{--u-body:ui-monospace,Menlo,Consolas,monospace;--u-title:ui-monospace,Menlo,Consolas,monospace}
+:root[data-u-font=humanist]{--u-body:Trebuchet MS,Verdana,sans-serif;--u-title:Trebuchet MS,Verdana,sans-serif}
+:root[data-u-font=geometric]{--u-body:Century Gothic,Futura,'Arial Rounded MT Bold',system-ui,sans-serif;--u-title:Futura,'Arial Rounded MT Bold',system-ui,sans-serif}
+:root[data-u-font=heavy]{--u-body:Arial,Helvetica,sans-serif;--u-title:Impact,'Arial Black',Arial,sans-serif;--u-weight:800}
+:root[data-u-font=system]{--u-body:-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',sans-serif;--u-title:var(--u-body)}
+:root[data-u-font] body{font-family:var(--u-body)}
+:root[data-u-font] :is(main,header,footer) :is(h1,h2,h3,h4){font-family:var(--u-title);font-weight:var(--u-weight,800)}
+:root[data-u-size=large] body{font-size:19px}
+:root[data-u-size=xlarge] body{font-size:22px}
+:root[data-u-size=large] :is(main,header,footer) :is(p,li,summary){font-size:1.12em}
+:root[data-u-size=xlarge] :is(main,header,footer) :is(p,li,summary){font-size:1.23em}
+:root[data-u-size=large] :is(main,header,footer) li :is(p,li),:root[data-u-size=xlarge] :is(main,header,footer) li :is(p,li){font-size:inherit}
+:root[data-u-lines=roomy] :is(main,header,footer) :is(p,li,summary){line-height:1.85}
+:root[data-u-lines=open] :is(main,header,footer) :is(p,li,summary){line-height:2.15}
+:root[data-u-underline=true] :is(main,nav,header,footer) a{text-decoration:underline!important;text-decoration-thickness:.14em!important;text-underline-offset:.21em}
+:root[data-u-focus=true] :is(a,button,summary,input,select,textarea,[tabindex]):focus{outline:4px solid var(--focus-color,#005fcc)!important;outline-offset:3px!important;box-shadow:0 0 0 2px #ffffff!important}
+:root[data-u-theme=dark]{--focus-color:#fce95d}
+@media(prefers-color-scheme:dark){:root[data-u-theme=system]{--focus-color:#fce95d}}
+:root[data-u-layout=single] .cards{grid-template-columns:minmax(0,1fr)}
+:root[data-u-layout=single] .wrap{max-width:48rem}
+:root[data-u-layout=gallery] .cards{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:20px}
+:root[data-u-accent=rainbow] :is(.card,.afraid){border-top:3px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--rainbow) border-box}
+:root[data-u-accent=rainbow] .secnav{border-image:var(--rainbow) 1}
+:root[data-u-accent=rainbow] .uiux-open{border-top:.15rem solid transparent;background:linear-gradient(var(--u-shell),var(--u-shell)) padding-box,var(--rainbow) border-box}
+:root[data-u-depth=soft] .hero,.hero{isolation:isolate}
+:root[data-u-depth]:not([data-u-depth=off]) .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;clip-path:inset(0);background:radial-gradient(ellipse at 74% 19%,color-mix(in srgb,var(--u-page-halo) 38%,transparent),transparent 61%);transform:translateY(calc(var(--u-scroll) * .09px))}
+:root[data-u-depth=crisp] .hero::before{background:radial-gradient(ellipse at 72% 18%,color-mix(in srgb,var(--u-page-halo) 51%,transparent),transparent 57%),repeating-linear-gradient(139deg,transparent 0 36px,color-mix(in srgb,var(--u-page-halo) 17%,transparent) 38px 41px,transparent 42px 76px);transform:perspective(760px) rotateX(-14deg) translateY(calc(var(--u-scroll) * .12px))}
+:root[data-u-depth]:not([data-u-depth=off]) .card{box-shadow:0 3px 0 color-mix(in srgb,var(--u-page-halo) 25%,transparent),0 12px 22px color-mix(in srgb,var(--u-page-halo) 18%,transparent)}
+:root[data-u-motion=false],:root[data-u-motion=false] *,:root[data-u-motion=false] *::before,:root[data-u-motion=false] *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+:root[data-u-motion=false] .hero::before{transform:none!important}
+@media(prefers-reduced-motion:reduce){:root[data-u-depth] .hero::before{transform:none!important}:root .uiux-shell *, :root .uiux-shell *::before{animation:none!important;transition:none!important}}
+/* Staging-only isolation: production markup remains present; installed Studio does not send. */
+html[data-uiux-readonly] :is(.thumbs,.voice-open,.vb){display:none!important}
+.uiux-shell{position:fixed;inset:auto max(9px,env(safe-area-inset-right)) max(9px,env(safe-area-inset-bottom)) auto;z-index:90;color:var(--u-fg);font:15px/1.4 -apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',sans-serif}
+.uiux-shell [hidden]{display:none!important}
+.uiux-shell :is(button,select,input){font:inherit;color:inherit}
+.uiux-shell button{min-height:44px;border:1px solid var(--u-border);border-radius:.52rem;background:var(--u-back);padding:.28rem .65rem;cursor:pointer;font-weight:650}
+.uiux-shell button:disabled{opacity:.6;cursor:default}
+.uiux-shell button:is([aria-pressed=true],[aria-current=true]){background:var(--u-checked);color:var(--u-selected);border-color:var(--u-accent)}
+.uiux-shell :is(button,select,input):focus-visible{outline:3px solid var(--u-accent);outline-offset:2px}
+.uiux-shell .uiux-open{display:block;margin-left:auto;white-space:nowrap;box-shadow:var(--u-shadow);min-width:8rem;background:var(--u-shell)}
+.uiux-panel{width:min(28rem,calc(100vw - 18px));border:1px solid var(--u-border);border-radius:1rem;background:var(--u-shell);box-shadow:var(--u-shadow);margin:0 0 .42rem;display:flex;flex-direction:column;max-height:min(37rem,64dvh);max-height:min(37rem,64svh);overflow:hidden}
+.uiux-panel-head{display:flex;justify-content:space-between;align-items:center;padding:.35rem .55rem;gap:.3rem}
+.uiux-panel-head h2{font:750 1rem/1.15 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;margin:0;color:var(--u-fg)}
+.uiux-actions,.uiux-nav{display:grid;gap:.25rem;padding:.15rem .52rem .3rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.uiux-nav{grid-template-columns:repeat(4,minmax(0,1fr));padding:.25rem .52rem .3rem;border-top:1px solid var(--u-border)}
+.uiux-scroll{padding:.08rem .62rem .64rem;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;min-height:0;scrollbar-gutter:stable;-webkit-overflow-scrolling:touch}
+.uiux-scroll p{font:inherit;color:var(--u-muted);margin:.25rem 0 .45rem}
+.uiux-grid{display:grid;gap:.4rem;grid-template-columns:repeat(2,minmax(0,1fr));padding:.25rem 0}
+.uiux-set{margin:.28rem 0 .5rem}
+.uiux-set label{display:block;margin-bottom:.15rem;font-weight:650}
+.uiux-set :is(select,input){max-width:100%;width:100%;background:var(--u-back);border:1px solid var(--u-border);min-height:44px;border-radius:.46rem;padding:.3rem .45rem}
+.uiux-row{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center}
+.uiux-saved{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.36rem;margin:.23rem 0}
+.uiux-saved button:first-child{text-align:left;overflow-wrap:anywhere;min-width:0}
+.uiux-status{font:inherit;color:var(--u-muted);font-size:.84rem;min-height:2.25rem;border-top:1px solid var(--u-border);margin:0;padding:.25rem .65rem}
+@media(max-width:410px){.uiux-shell{font-size:13px}.uiux-panel-head button{min-width:3.2rem}.uiux-shell button{padding:.25rem .34rem}.uiux-panel{max-height:67svh}}
+@media print{.uiux-shell{display:none}}
+
+.uiux-preview-notice{background:var(--u-shell);color:var(--u-muted);border-bottom:1px solid var(--u-border);margin:0;padding:.55rem 1rem;text-align:center;font:650 .86rem/1.4 system-ui,sans-serif}
+html[data-uiux-readonly] [data-fv-open]{display:none!important}
