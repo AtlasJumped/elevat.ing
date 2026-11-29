@@ -2,8 +2,9 @@
 const FONTS=Object.freeze({system:'Apple / System',serif:'Editorial Serif',mono:'Monospace',humanist:'Humanist',geometric:'Geometric',heavy:'Heavy Headlines'});
 const PALETTES=Object.freeze({natural:"Original",aurora:'Aurora',ocean:'Ocean',forest:'Forest',ember:'Ember',violet:'Violet',orchid:'Orchid',graphite:'Graphite',gold:'Golden Hour'});
 const PRESETS=Object.freeze({easy:'Easy Read',clean:'Clean',editorial:'Editorial',bold:'Bold',depth:'3D Explore'});
-const KEYS=Object.freeze({theme:['system','light','dark'],font:Object.keys(FONTS),size:['normal','large','xlarge'],lines:['normal','roomy','open'],palette:Object.keys(PALETTES),layout:['default','gallery','single'],depth:['off','soft','crisp'],accent:['off','rainbow'],underline:[false,true],focus:[false,true],motion:[true,false],contrast:[false,true],preset:['',...Object.keys(PRESETS)]});
-const base={theme:'system',font:'system',size:'normal',lines:'normal',palette:'natural',layout:'default',depth:'off',accent:'off',underline:false,focus:false,motion:true,contrast:false,preset:''};
+const STOCK=Object.freeze({claudebomb:'ClaudeBomb',apple:'Apple-inspired',dimensional:'3D'});
+const KEYS=Object.freeze({stock:Object.keys(STOCK),theme:['system','light','dark'],font:Object.keys(FONTS),size:['normal','large','xlarge'],lines:['normal','roomy','open'],palette:Object.keys(PALETTES),layout:['default','gallery','single'],depth:['off','soft','crisp'],accent:['off','rainbow'],underline:[false,true],focus:[false,true],motion:[true,false],contrast:[false,true],preset:['',...Object.keys(PRESETS)]});
+const base={stock:'claudebomb',theme:'system',font:'system',size:'normal',lines:'normal',palette:'natural',layout:'default',depth:'off',accent:'off',underline:false,focus:false,motion:true,contrast:false,preset:''};
 const DEFAULT=Object.freeze(base);
 function normalize(data){const out={};for(const k in KEYS){out[k]=Object.hasOwn(data||{},k)&&KEYS[k].includes(data[k])?data[k]:base[k];}return out}
 const same=(x,y)=>Object.keys(base).every(k=>x[k]===y[k]);
@@ -27,6 +28,11 @@ class StudioDesign {
   const patch={[k]:value,preset:''};
   if(k==='depth'&&value!==this.current.depth&&value!=='off')patch.palette=next(KEYS.palette,this.current.palette);
   return this.commit({...this.current,...patch});}
+ applyStock(k){
+  if(!Object.hasOwn(STOCK,k))return false;
+  const defaults={claudebomb:{theme:'system',font:'system',layout:'default',palette:'natural',depth:'off',accent:'off'},apple:{theme:'light',font:'system',layout:'default',palette:'natural',depth:'off',accent:'rainbow'},dimensional:{theme:'dark',font:'geometric',layout:'gallery',palette:'aurora',depth:'crisp',accent:'rainbow'}};
+  return this.commit({...this.current,...defaults[k],stock:k,preset:''});
+ }
  applyPreset(k){if(!Object.hasOwn(PRESETS,k))return false;return this.commit(variant(k,this.current,this.current.preset===k));}
  forward(){
   const s=this.current;const n={...s,preset:'',theme:choose(KEYS.theme,this.random),font:choose(KEYS.font,this.random),palette:choose(KEYS.palette,this.random),layout:choose(KEYS.layout,this.random),depth:choose(KEYS.depth,this.random),accent:choose(KEYS.accent,this.random)};
@@ -38,5 +44,5 @@ class StudioDesign {
  reset(){return this.commit(DEFAULT)}
 }
 function safeSaved(rows){return Array.isArray(rows)?rows.slice(0,30).filter(x=>x&&typeof x.name==='string'&&typeof x.id==='string'&&/^des-[\w-]{1,72}$/.test(x.id)&&x.state&&typeof x.state==='object').map(x=>({id:x.id,name:x.name.trim().slice(0,60)||'Saved design',state:normalize(x.state)})):[]}
-return Object.freeze({KEYS,FONTS,PALETTES,PRESETS,DEFAULT,StudioDesign,same,normalize,safeSaved});
+return Object.freeze({KEYS,FONTS,PALETTES,PRESETS,STOCK,DEFAULT,StudioDesign,same,normalize,safeSaved});
 });
