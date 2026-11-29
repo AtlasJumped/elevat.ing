@@ -1,9 +1,9 @@
 {
 "updated": "2026-11-29",
-"note": "Every elevat.ing website with its stage. Nothing here is for sale.",
+"note": "A directory snapshot. Project stage and website availability are separate; a stage is not a claim that a site or feature is online. Nothing here is for sale.",
 "stages": [
 "Done",
-"Mostly done",
+"Partially done",
 "In process",
 "Draft",
 "Not started"
@@ -354,10 +354,12 @@
 },
 {
 "h": "aiformyparents.com",
-"tier": "Mostly done",
+"tier": "Done",
 "live": "live",
 "c": "AI help for seniors and families",
-"p": "Help your parents start with AI, safely and slowly."
+"p": "A plain-language introduction to AI for parents.",
+"label": "AI for My Parents",
+"availability_note": "Listed in a prior snapshot; not reverified for this update"
 },
 {
 "h": "aiforoldtimers.com",
@@ -627,10 +629,12 @@
 },
 {
 "h": "aivideoedit.ing",
-"tier": "In process",
+"tier": "Partially done",
 "live": "live",
 "c": "AI agents and business",
-"p": "Cut, caption, and polish video by describing what you want."
+"p": "The current site is a starting point for a video editing tool.",
+"label": "AI Video Editing",
+"availability_note": "Listed in a prior snapshot; not reverified for this update"
 },
 {
 "h": "aivoiceact.ing",
@@ -1015,7 +1019,7 @@
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "Certified by us, which we admit does not count for much. It looks like a scam and it is not one. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "cheapdate.live",
@@ -1075,10 +1079,11 @@
 },
 {
 "h": "claudebomb.com",
-"tier": "Mostly done",
+"tier": "Done",
 "live": "live",
 "c": "Our main sites",
-"p": "Flagship: the prompt bank for every AI model."
+"p": "A free prompt library.",
+"label": "ClaudeBomb"
 },
 {
 "h": "claudebomb.life",
@@ -1183,7 +1188,7 @@
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "Satire: a charity that is honest about being dishonest. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "cosmicjoke.lol",
@@ -1271,10 +1276,11 @@
 },
 {
 "h": "dadjoke.pro",
-"tier": "In process",
+"tier": "Done",
 "live": "parked",
 "c": "Pros and personas",
-"p": "A list of all the dad jokes in the world, with thumbs up and thumbs down, so the world can forever know what the best dad jokes are. A dad joke generator, a way to submit your own, and an option to email your dad."
+"p": "A collection of dad jokes. A public address has not been confirmed.",
+"label": "Dad Jokes"
 },
 {
 "h": "dadlife.pro",
@@ -1302,7 +1308,7 @@
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "Definitely real. Very real. The realest. We can tell this sounds like a scam, and it is not one. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "delulu.monster",
@@ -1788,7 +1794,7 @@
 },
 {
 "h": "endgame.life",
-"tier": "Mostly done",
+"tier": "Partially done",
 "live": "live",
 "c": "Our main sites",
 "p": "The vision, after both dashboards."
@@ -1830,10 +1836,11 @@
 },
 {
 "h": "excuses.pro",
-"tier": "In process",
+"tier": "Done",
 "live": "parked",
 "c": "Fun and games",
-"p": "The best excuses, ranked."
+"p": "A collection of excuses.",
+"label": "Excuses"
 },
 {
 "h": "existential.help",
@@ -2138,10 +2145,11 @@
 },
 {
 "h": "honorable.charity",
-"tier": "Mostly done",
+"tier": "Partially done",
 "live": "live",
 "c": "Giving and trust",
-"p": "A sincere home for honorable giving: give with care, and honor the people who do right by others. Planned."
+"p": "A published concept about giving. This directory does not verify a donation service.",
+"availability_note": "Listed in a prior snapshot; not reverified for this update"
 },
 {
 "h": "hornswoggl.ing",
@@ -2257,10 +2265,12 @@
 },
 {
 "h": "ilovedogs.dog",
-"tier": "Mostly done",
+"tier": "Done",
 "live": "live",
 "c": "Dogs",
-"p": "Everything for people who love dogs."
+"p": "A site for people who love dogs.",
+"label": "I Love Dogs",
+"availability_note": "Listed in a prior snapshot; not reverified for this update"
 },
 {
 "h": "ilovedogs.live",
@@ -2512,7 +2522,7 @@
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "This is not a scam. We know that is exactly what a scam would say, and we say it anyway. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "notdoingit.today",
@@ -2554,7 +2564,8 @@
 "tier": "In process",
 "live": "live",
 "c": "Our main sites",
-"p": "Flagship: your helping hand into the blossoming world of AI."
+"p": "A personal AI dashboard in development.",
+"label": "Personal Dashboard"
 },
 {
 "h": "personaldash.pro",
@@ -2617,7 +2628,8 @@
 "tier": "Done",
 "live": "parked",
 "c": "Pros and personas",
-"p": "The plan for pro procrastinators. We'll finish this page later."
+"p": "A lighthearted project about procrastination.",
+"label": "Procrastinate"
 },
 {
 "h": "professionalgrandma.pro",
@@ -2705,7 +2717,7 @@
 },
 {
 "h": "reactionapp.life",
-"tier": "Mostly done",
+"tier": "Partially done",
 "live": "live",
 "c": "Our main sites",
 "p": "Record and share your reactions."
@@ -2736,7 +2748,7 @@
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "Satire: the charity that tells you up front it is all for itself. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "renegade.monster",
@@ -2939,14 +2951,14 @@
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "Totally legit. Completely, entirely, one hundred percent legit. Please do not look into it. Okay, you can look into it. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "trustme.charity",
 "tier": "Draft",
 "live": "live",
 "c": "Giving and trust",
-"p": "Trust us. Yes, we know that is what a scam says too. It is still not a scam. Planned."
+"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
 },
 {
 "h": "underthebed.monster",
@@ -3058,7 +3070,9 @@
 "tier": "In process",
 "live": "live",
 "c": "Our main sites",
-"p": "The work dash, the future V2 of the personal dash."
+"p": "A work dashboard in development.",
+"label": "Work Dashboard",
+"availability_note": "Listed in a prior snapshot; not reverified for this update"
 },
 {
 "h": "workflowwizard.pro",
@@ -3080,6 +3094,22 @@
 "live": "parked",
 "c": "Our main sites",
 "p": "Points to personaldash.life."
+},
+{
+"id": "elv8-book",
+"label": "The Book",
+"tier": "Partially done",
+"live": "none",
+"c": "Projects",
+"p": "A book series in development. No public edition is linked here."
+},
+{
+"id": "charity-donation-project",
+"label": "Charity Donation Project",
+"tier": "Done",
+"live": "unconfirmed",
+"c": "Giving and trust",
+"p": "Marked done as a project. The public destination and ability to donate have not been verified."
 }
 ]
 }
