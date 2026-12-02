@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-12-02",
 "note": "Public portfolio snapshot. Project stage and website availability are separate. Unverified new sites are listed without links. Nothing here is for sale.",
 "stages": [
 "Done",
@@ -1203,6 +1203,13 @@
 "live": "live",
 "c": "Fun and games",
 "p": "A fast space game for one quick break."
+},
+{
+"h": "couchhuddle.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"p": "Huddle up on the couch. Plans coming soon."
 },
 {
 "h": "couchadvice.com",
@@ -3230,7 +3237,7 @@
 "live": "unconfirmed",
 "tier": "Not started",
 "c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
+"p": "Will point to theneverendingstory.world.",
 "availability_note": "No public site verified"
 },
 {
@@ -3284,10 +3291,11 @@
 {
 "h": "theneverendingstory.world",
 "live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
+"tier": "In process",
+"c": "Our main sites",
+"p": "An epic fantasy story of adventure, love and war, with a new long chapter every night.",
+"availability_note": "Site built; address not live yet",
+"label": "The Never-Ending Story"
 }
 ]
 }

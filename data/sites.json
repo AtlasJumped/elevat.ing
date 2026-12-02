@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-27",
+"updated": "2026-12-02",
 "note": "Every name in our system of elevating websites, with the plan for each. No prices: nothing here is for sale.",
 "sites": [
 {
@@ -312,6 +312,13 @@
 "c": "Pros and personas",
 "m": "plan",
 "p": "Grown-up life skills, one small win at a time.",
+"s": 7.0
+},
+{
+"h": "couchhuddle.com",
+"c": "Fun and games",
+"m": "plan",
+"p": "Huddle up on the couch. Plans coming soon.",
 "s": 7.0
 },
 {
@@ -2286,6 +2293,13 @@
 "c": "Our main sites",
 "m": "plan",
 "p": "Points to claudebomb.com."
+},
+{
+"h": "theneverendingstory.world",
+"c": "Our main sites",
+"m": "plan",
+"p": "The Never-Ending Story: an epic fantasy story of adventure, love and war, with a new long chapter every night.",
+"s": 9.0
 },
 {
 "h": "clipeditor.pro",
