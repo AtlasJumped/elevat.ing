@@ -88,12 +88,23 @@
     return box;
   }
 
-  /* ---------- thumbs ---------- */
+  /* ---------- thumbs: our own crisp mark, up and down (Leo, 2026-12-05). Pressing one never opens a box. ---------- */
+  var THUMB = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 10.5v9.5H4.6a1.1 1.1 0 0 1-1.1-1.1v-7.3a1.1 1.1 0 0 1 1.1-1.1h2.9z"/><path d="M7.5 10.5l3.6-7.2a2.4 2.4 0 0 1 2.4 2.4V9h5a2 2 0 0 1 2 2.4l-1.2 6.9a2 2 0 0 1-2 1.7H7.5"/></svg>';
+  /* "Add your voice" shows how to use the microphone at the bottom right, every time */
+  function micTip(host) {
+    var t = host.querySelector(":scope > .mic-tip");
+    if (!t) { t = el("p", { "class": "mic-tip", role: "status", text: "To add your voice, press the round microphone at the bottom right of your screen and talk. Press it again when you are done. Your words show on the screen as you say them." }); host.appendChild(t); }
+    t.hidden = false;
+    var m = doc.getElementById("hmr-speak");
+    if (m) { m.classList.add("elv8-point"); setTimeout(function () { m.classList.remove("elv8-point"); }, 4500); }
+    return t;
+  }
   function thumbs(key, label, holder) {
     var wrap = el("span", { "class": "thumbs", role: "group", "aria-label": "Your reaction to " + label });
     var was = get("elv8.th." + key);
-    [["up", "💛", "Thumbs up", "Like"], ["down", "🖤", "Thumbs down", "Dislike"]].forEach(function (t) {
-      var b = el("button", { type: "button", "class": "thumb", "aria-pressed": String(was === t[0]), "aria-label": t[3] + ": " + label, title: t[3], text: t[1] });
+    [["up", "", "Thumbs up", "Like"], ["down", "", "Thumbs down", "Dislike"]].forEach(function (t) {
+      var b = el("button", { type: "button", "class": "thumb " + t[0], "aria-pressed": String(was === t[0]), "aria-label": t[3] + ": " + label, title: t[3] });
+      b.innerHTML = THUMB;
       b.addEventListener("click", function () {
         var now = get("elv8.th." + key);
         if (now === t[0]) return;
@@ -101,7 +112,6 @@
         [].forEach.call(wrap.querySelectorAll(".thumb"), function (x) { x.setAttribute("aria-pressed", "false"); });
         b.setAttribute("aria-pressed", "true");
         send({ kind: "reaction", subject: "elevat.ing " + t[2].toLowerCase() + ": " + label, message: t[2] + " on " + label + " (elevat.ing)", details: { site: "elevat.ing", about: label, thumb: t[0] }, noMailto: true });
-        if (t[0] === "down" && holder && holder.openVoice) holder.openVoice("Sorry to hear that. What could be better?");
       });
       wrap.appendChild(b);
     });
@@ -109,19 +119,9 @@
   }
   function reactRow(key, label, host) {
     var row = el("div", { "class": "foot" });
-    var box = null;
-    var vo = el("button", { type: "button", "class": "voice-open", "aria-expanded": "false", text: "Add your voice" });
-    var api = {
-      openVoice: function (prompt) {
-        if (!box) { box = voiceBox(label, prompt); host.appendChild(box); vo.setAttribute("aria-controls", box.id); }
-        box.hidden = false; vo.setAttribute("aria-expanded", "true");
-        var t = box.querySelector("textarea"); if (t) t.focus();
-      }
-    };
-    vo.addEventListener("click", function () {
-      if (box && !box.hidden) { box.hidden = true; vo.setAttribute("aria-expanded", "false"); return; }
-      api.openVoice();
-    });
+    var vo = el("button", { type: "button", "class": "voice-open", text: "Add your voice" });
+    var api = {};
+    vo.addEventListener("click", function () { var t = host.querySelector(":scope > .mic-tip"); if (t && !t.hidden) { t.hidden = true; return; } micTip(host); });
     row.appendChild(thumbs(key, label, api));
     row.appendChild(vo);
     return row;
@@ -173,14 +173,8 @@
     }
     /* can't find it? tell us, paste a link or text */
     var missHost = el("div", { "class": "miss" });
-    var missBtn = el("button", { type: "button", "class": "voice-open", "aria-expanded": "false", text: "Can't find what you're looking for? Tell us" });
-    var missBox = null;
-    missBtn.addEventListener("click", function () {
-      if (missBox && !missBox.hidden) { missBox.hidden = true; missBtn.setAttribute("aria-expanded", "false"); return; }
-      if (!missBox) { missBox = voiceBox("search: something missing", "What were you looking for? Paste links or text, or press the mic and talk."); missHost.appendChild(missBox); missBtn.setAttribute("aria-controls", missBox.id); }
-      if (st.q && !missBox.querySelector("textarea").value) missBox.querySelector("textarea").value = "I searched for: " + q.value.trim() + "\n";
-      missBox.hidden = false; missBtn.setAttribute("aria-expanded", "true"); missBox.querySelector("textarea").focus();
-    });
+    var missBtn = el("button", { type: "button", "class": "voice-open", text: "Can't find what you're looking for? Tell us" });
+    missBtn.addEventListener("click", function () { var t = missHost.querySelector(":scope > .mic-tip"); if (t && !t.hidden) { t.hidden = true; return; } micTip(missHost); });
     missHost.insertBefore(missBtn, missHost.firstChild);
     more.parentNode.parentNode.insertBefore(missHost, more.parentNode.nextSibling);
     var q = el("input", { type: "search", id: "sq", placeholder: "Search everything on elevat.ing", "aria-label": "Search everything on elevat.ing", autocomplete: "off" });
@@ -384,7 +378,7 @@
       ["On any page, press the mic: tell us what you like, fact-check us with sources, or paste links and text for anything missing.", function () { people.style.opacity = 1; }],
       ["Our AI agents put every submission through a filter with a system of values, math, and science, and build it into the sites.", function () { filt.style.opacity = 1; }],
       ["One hub of human innovation. A new site every week.", function () { filt.style.opacity = 0; hub.style.opacity = 1; dots.forEach(function (d) { if (d.kind === "good") d.c.setAttribute("fill", "#ffcc33"); }); }],
-      ["By 2036, a tamed internet. Humanity elevates.", function () { dots.forEach(function (d) { if (d.kind !== "good") d.g.style.opacity = 0; }); }]
+      ["By 2036, a tamed internet.", function () { dots.forEach(function (d) { if (d.kind !== "good") d.g.style.opacity = 0; }); }]
     ];
     var big = el("button", { type: "button", "class": "playbig", "aria-label": "Play the vision", text: "▶" });
     stage.appendChild(big);
