@@ -3301,7 +3301,8 @@
 "tier": "Not started",
 "live": "parked",
 "c": "Website building",
-"new": true
+"new": true,
+"p": "Teach kids how to vibe code, for free."
 },
 {
 "h": "vibecode.nexus",
@@ -3321,8 +3322,9 @@
 "h": "honeybadger.design",
 "tier": "Not started",
 "live": "parked",
-"c": "New names",
-"new": true
+"c": "Website building",
+"new": true,
+"p": "Held for a possible design studio."
 },
 {
 "h": "aisite.design",
@@ -3335,8 +3337,9 @@
 "h": "couchhuddle.com",
 "tier": "Not started",
 "live": "parked",
-"c": "New names",
-"new": true
+"c": "Fun and games",
+"new": true,
+"p": "A dashboard for anyone watching an NFL game: pick your favorite teams and follow along. For people who watch every week, and for people who do not watch football yet and want a way in."
 },
 {
 "h": "spacetime.monster",
