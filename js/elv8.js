@@ -136,7 +136,7 @@
   /* ---------- every site, and the plan for each ---------- */
   var list = doc.getElementById("slist"), finder = doc.getElementById("finder");
   if (list && finder) {
-    var STAGE = { family: "Main site", done: "Completed", starter: "Starter page", plan: "Plan only" };
+    var STAGE = { family: "Main site", done: "Completed", soon: "Coming in early 2027", starter: "Starter page", plan: "Plan only" };
     var all = [], st = { q: "", cat: "", stage: "", sort: "cool" }, shown = 40;
     var more = doc.getElementById("showmore"), sum = doc.getElementById("sum");
     /* our own pages and cards, so the search covers everything on elevat.ing, not just the site list */
@@ -235,7 +235,7 @@
     }
     more.addEventListener("click", function () { shown += 60; render(); });
     var x = new XMLHttpRequest();
-    x.open("GET", "data/sites.json?v=20261205c");
+    x.open("GET", "data/sites.json?v=20261205d");
     x.onload = function () {
       var d; try { d = JSON.parse(x.responseText); } catch (e) { sum.textContent = "The list could not load. Refresh to try again."; return; }
       all = (d.sites || []).map(function (r, i) { r.n = i; return r; });
@@ -243,7 +243,7 @@
       var cats = Object.keys(cc).sort(function (a, b) { return cc[b] - cc[a] || (a < b ? -1 : 1); });
       sels.push(pick("scat", "Category", "cat", [["", "All categories (" + all.length + ")"]].concat(cats.map(function (k) { return [k, k + " (" + cc[k] + ")"]; }))));
       var mc = {}; all.forEach(function (r) { mc[r.m] = (mc[r.m] || 0) + 1; });
-      sels.push(pick("sstage", "Where it stands", "stage", [["", "Any stage"]].concat(["family", "done", "starter", "plan"].filter(function (k) { return mc[k]; }).map(function (k) { return [k, STAGE[k] + " (" + mc[k] + ")"]; }))));
+      sels.push(pick("sstage", "Where it stands", "stage", [["", "Any stage"]].concat(["family", "done", "soon", "starter", "plan"].filter(function (k) { return mc[k]; }).map(function (k) { return [k, STAGE[k] + " (" + mc[k] + ")"]; }))));
       sels.push(pick("ssort", "Order", "sort", [["cool", "Coolest first"], ["az", "A to Z"], ["end", "By domain ending"], ["cat", "By category"]]));
       render();
     };
