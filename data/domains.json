@@ -2174,10 +2174,10 @@
   },
   {
    "h": "humanity.careers",
-   "tier": "Not started",
-   "live": "parked",
+   "tier": "Draft",
+   "live": "live",
    "c": "Humanity",
-   "p": "Learn and fix the job search, together: a free place where candidates, recruiters, hiring managers, and business owners learn how hiring works. First draft is up at elevat.ing/humanity.careers/ while the domain is connected."
+   "p": "Learn and fix the job search, together: a free place where candidates, recruiters, hiring managers, and business owners learn how hiring works."
   },
   {
    "h": "humanity.doctor",
