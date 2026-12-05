@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-12-05",
 "note": "Public portfolio snapshot. Project stage and website availability are separate. Unverified new sites are listed without links. Nothing here is for sale.",
 "stages": [
 "Done",
@@ -3288,6 +3288,167 @@
 "c": "Story-related domains",
 "p": "Story-related domain; no launch announced.",
 "availability_note": "No public site verified"
+},
+{
+"h": "vibecode.gripe",
+"tier": "Not started",
+"live": "parked",
+"c": "Website building",
+"new": true
+},
+{
+"h": "vibecode.kids",
+"tier": "Not started",
+"live": "parked",
+"c": "Website building",
+"new": true
+},
+{
+"h": "vibecode.nexus",
+"tier": "Not started",
+"live": "parked",
+"c": "Website building",
+"new": true
+},
+{
+"h": "honeybadger.monster",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"new": true
+},
+{
+"h": "honeybadger.design",
+"tier": "Not started",
+"live": "parked",
+"c": "New names",
+"new": true
+},
+{
+"h": "aisite.design",
+"tier": "Not started",
+"live": "parked",
+"c": "Website building",
+"new": true
+},
+{
+"h": "couchhuddle.com",
+"tier": "Not started",
+"live": "parked",
+"c": "New names",
+"new": true
+},
+{
+"h": "spacetime.monster",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"new": true
+},
+{
+"h": "checkmate.monster",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"new": true
+},
+{
+"h": "bogeyman.monster",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"new": true
+},
+{
+"h": "3dprint.monster",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"new": true
+},
+{
+"h": "3dprinting.monster",
+"tier": "Not started",
+"live": "parked",
+"c": "Fun and games",
+"new": true
+},
+{
+"h": "acureforpsychosis.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforindia.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforstarvation.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "thecureforadd.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforadd.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforhumanity.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforsadness.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acurefordepression.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforboredom.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acurefortheusa.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
+},
+{
+"h": "acureforpoverty.com",
+"tier": "Not started",
+"live": "parked",
+"c": "Elevate humanity",
+"new": true
 }
 ]
 }
