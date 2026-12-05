@@ -241,7 +241,7 @@
     }
     more.addEventListener("click", function () { shown += 60; render(); });
     var x = new XMLHttpRequest();
-    x.open("GET", "data/sites.json?v=20261205b");
+    x.open("GET", "data/sites.json?v=20261205c");
     x.onload = function () {
       var d; try { d = JSON.parse(x.responseText); } catch (e) { sum.textContent = "The list could not load. Refresh to try again."; return; }
       all = (d.sites || []).map(function (r, i) { r.n = i; return r; });

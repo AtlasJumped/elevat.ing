@@ -1,3457 +1,3457 @@
 {
-"updated": "2026-12-05",
-"note": "Public portfolio snapshot. Project stage and website availability are separate. Unverified new sites are listed without links. Nothing here is for sale.",
-"stages": [
-"Done",
-"Partially done",
-"In process",
-"Draft",
-"Not started"
-],
-"sites": [
-{
-"h": "65plus.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free plain-language chat assistant for seniors' tech and daily questions."
-},
-{
-"h": "65plus.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Plain-English AI help for people 65 and up."
-},
-{
-"h": "adulting.pro",
-"tier": "Draft",
-"live": "live",
-"c": "Pros and personas",
-"p": "Grown-up life skills, one small win at a time."
-},
-{
-"h": "agentbank.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Banking built for AI agents: safe spending limits, receipts, and a human who approves every big move."
-},
-{
-"h": "agentbrew.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "An AI brewing assistant that plans recipes, tracks fermentation, and keeps a brew log for home and craft brewers."
-},
-{
-"h": "agentbrows.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Teach an AI agent to browse the web for you, and see every page it visits and every click it makes."
-},
-{
-"h": "agentbuilt.website",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "A showcase of websites built end to end by AI agents, with the prompts and the process shown in the open."
-},
-{
-"h": "agentmarket.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Marketing run with AI agents: plans, posts, and reports, with a person checking every step."
-},
-{
-"h": "agentmonitor.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Watch what your AI agents do, catch mistakes early, and keep a clear record of every action."
-},
-{
-"h": "agentmonitor.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "The tools behind agent monitoring: dashboards, alerts, and audit trails for teams that run AI agents."
-},
-{
-"h": "agentorchestrat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Many AI agents working as one team, each with a clear job, a shared plan, and a human conductor."
-},
-{
-"h": "agentshopp.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "An AI agent that finds the best deal, compares honestly, and asks you before it buys anything."
-},
-{
-"h": "agentstaff.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Find the right AI agent for a job the way you would hire a person: skills, references, and a trial run."
-},
-{
-"h": "agentwhisperer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Tips for getting AI agents to do what you mean."
-},
-{
-"h": "agewell.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free daily tips for older adults."
-},
-{
-"h": "agingwell.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free home safety and wellbeing checklist."
-},
-{
-"h": "aiaccount.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Accounting help for small businesses, with AI doing the sorting and a person signing off."
-},
-{
-"h": "aiadjuster.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Faster, fairer insurance claim estimates with AI that shows its reasoning to both sides."
-},
-{
-"h": "aianimator.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "An AI animator for short, simple explainer clips."
-},
-{
-"h": "aiapproved.loan",
-"tier": "Draft",
-"live": "live",
-"c": "Lending education",
-"p": "An honest guide to how AI is used in lending decisions, and what you can ask a lender. We do not offer loans."
-},
-{
-"h": "aiathome.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free daily how-to cards."
-},
-{
-"h": "aiathome.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Gentle first steps with AI at home."
-},
-{
-"h": "aiauditor.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Audit help that checks every line, flags what looks wrong, and explains why."
-},
-{
-"h": "aiautomat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Turn the boring, repeated parts of your work into automations you understand and control."
-},
-{
-"h": "aibartender.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "Tell it what you like and it suggests a beer or a drink, and teaches you why it fits."
-},
-{
-"h": "aibasics.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free glossary and walkthroughs."
-},
-{
-"h": "aibookkeep.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Bookkeeping for small businesses: receipts in, clean books out, a person checks the result."
-},
-{
-"h": "aibookkeeper.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "The bookkeeper that never sleeps, built for freelancers and small shops."
-},
-{
-"h": "aibrew.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "Brew better beer at home with an AI guide for every step, from grain to glass."
-},
-{
-"h": "aibrewery.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "Tools that help small breweries plan batches, track stock, and tell their story."
-},
-{
-"h": "aibudget.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "A budget that builds itself from your real spending and talks to you in plain words."
-},
-{
-"h": "aiclaims.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Help people file insurance claims clearly and completely, the first time."
-},
-{
-"h": "aiclos.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Sales help for the last step: answer questions, remove doubt, and keep every promise honest."
-},
-{
-"h": "aicomedy.live",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Live comedy where people and AI trade jokes in real time, and the audience decides who wins."
-},
-{
-"h": "aicontractor.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Software for contractors: quotes, schedules, and customer updates handled by AI."
-},
-{
-"h": "aicorner.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free assistant for daily tech questions."
-},
-{
-"h": "aidog.dog",
-"tier": "Not started",
-"live": "parked",
-"c": "Dogs",
-"p": "AI tools for dog owners: training plans, health notes, walk logs."
-},
-{
-"h": "aielectrician.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Tools for electricians: estimates, code lookups, and job notes in one place."
-},
-{
-"h": "aiestimat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Fast, clear job estimates for trades and services, with every number explained."
-},
-{
-"h": "aiestimator.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "The estimating engine behind fair quotes for contractors and their customers."
-},
-{
-"h": "aifollowup.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Never forget to follow up: AI reminds, drafts, and tracks every customer conversation."
-},
-{
-"h": "aiforboomers.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free ten-minute AI intro."
-},
-{
-"h": "aiforboomers.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "AI explained for boomers, no jargon."
-},
-{
-"h": "aiforecast.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Forecasts for small businesses that say what they know, what they guess, and how sure they are."
-},
-{
-"h": "aiforelders.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: a free chat that answers everyday tech questions."
-},
-{
-"h": "aiforgrandma.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: a free, gentle demo of AI made for grandmas."
-},
-{
-"h": "aiforgrandpa.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: a free, gentle demo of AI made for grandpas."
-},
-{
-"h": "aiforgrandpa.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "AI help made for grandpas."
-},
-{
-"h": "aiforgrandparents.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a free starter guide to AI for grandparents."
-},
-{
-"h": "aiformyparents.com",
-"tier": "Done",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "A plain-language introduction to AI for parents.",
-"label": "AI for My Parents",
-"availability_note": "Listed in a prior snapshot; not reverified for this update"
-},
-{
-"h": "aiforoldtimers.com",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "A friendly, funny AI guide for old-timers."
-},
-{
-"h": "aigameshow.live",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "A game show where people play against and alongside AI, streamed live."
-},
-{
-"h": "aigrantwrit.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Help nonprofits find grants and write strong, honest applications."
-},
-{
-"h": "aigrantwriter.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "The grant writer for small nonprofits that cannot afford one."
-},
-{
-"h": "aihir.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Fairer hiring with AI that explains every recommendation and checks itself for bias."
-},
-{
-"h": "aiillustrat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Illustration with AI as a partner to human artists, with credit where credit is due."
-},
-{
-"h": "aiillustrator.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "An AI illustrator for small projects."
-},
-{
-"h": "aiintake.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Friendly intake for law offices and clinics: the right questions, asked kindly, sorted well."
-},
-{
-"h": "aiintern.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "An AI intern for small teams: research, drafts, and busywork, checked by a person."
-},
-{
-"h": "aiinvoic.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Invoices that send themselves, follow up politely, and keep your cash flow clear."
-},
-{
-"h": "aiisfriendly.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a free demo for first-time AI users."
-},
-{
-"h": "aiissafe.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: paste a message you are unsure about, and get a plain answer on whether it looks like a scam."
-},
-{
-"h": "aileasing.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Help landlords and renters with listings, questions, and lease paperwork."
-},
-{
-"h": "ailoan.loan",
-"tier": "Draft",
-"live": "live",
-"c": "Lending education",
-"p": "Learn how AI reads a loan application and how to protect yourself. We do not offer loans."
-},
-{
-"h": "aimadesafe.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a free checker for web pages that look suspicious."
-},
-{
-"h": "aimadesimple.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: a free chat that explains AI in plain words."
-},
-{
-"h": "aimentor.ing",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "An AI mentor that helps you learn any skill."
-},
-{
-"h": "aiparalegal.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Paralegal help for small law firms: research, drafts, and deadlines, reviewed by a lawyer."
-},
-{
-"h": "aiparlor.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a free, friendly daily chat."
-},
-{
-"h": "aiphotoedit.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Edit photos by describing what you want, and keep the original safe."
-},
-{
-"h": "aiplann.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Plans for projects, trips, and weeks that adjust when life happens."
-},
-{
-"h": "aiplumber.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Software for plumbers: booking, dispatch, quotes, and follow-ups in one place."
-},
-{
-"h": "aiplumber.website",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "A ready-made website for plumbing businesses, set up in an afternoon."
-},
-{
-"h": "aiporch.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: simple big-button AI chat for seniors, no signup."
-},
-{
-"h": "aipropertymanager.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Property management help for small landlords: tenants, repairs, and rent in one calm place."
-},
-{
-"h": "aiproposal.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Write winning proposals faster, with every claim backed by a source."
-},
-{
-"h": "aiquot.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Quotes customers understand, sent the same day they ask."
-},
-{
-"h": "airoofer.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Tools for roofers: measurements, estimates, and storm-season scheduling."
-},
-{
-"h": "aisalesrep.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "An AI sales rep that answers questions honestly, books calls, and hands off to a person."
-},
-{
-"h": "aisetter.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Book appointments around the clock without double bookings or pushy scripts."
-},
-{
-"h": "aistorytell.ing",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Make stories with AI, for kids and grown-ups."
-},
-{
-"h": "aistoryteller.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "The pro version of AI storytelling."
-},
-{
-"h": "aistrategist.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "An AI strategist for small businesses."
-},
-{
-"h": "aitamer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Taming AI: keep it useful, honest and safe."
-},
-{
-"h": "aitaxfil.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Understand your taxes in plain words before you file, and know what to ask a professional."
-},
-{
-"h": "aitaxprep.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Tax prep help for freelancers and small businesses, reviewed by a person."
-},
-{
-"h": "aitranslat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Translation with AI and a human check, for businesses that need to be understood everywhere."
-},
-{
-"h": "aiunderwriter.loan",
-"tier": "Draft",
-"live": "live",
-"c": "Lending education",
-"p": "An open look at automated underwriting: what it checks, where it can be unfair, and how to fix it. We do not offer loans."
-},
-{
-"h": "aivideoedit.ing",
-"tier": "Partially done",
-"live": "live",
-"c": "AI agents and business",
-"p": "The current site is a starting point for a video editing tool.",
-"label": "AI Video Editing",
-"availability_note": "Listed in a prior snapshot; not reverified for this update"
-},
-{
-"h": "aivoiceact.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Voice acting with AI, built with consent and fair pay for the human voices behind it."
-},
-{
-"h": "aiwebhost.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Hosting that sets itself up, watches itself, and tells you in plain words when something is wrong."
-},
-{
-"h": "aiwebsite.click",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Describe your business, click once, and get a working website."
-},
-{
-"h": "aiwithgrandma.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: simple video and chat intro to AI for grandmas."
-},
-{
-"h": "aiwithgrandma.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Learn AI together with grandma."
-},
-{
-"h": "aiwithgrandpa.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: simple intro to AI for grandpas."
-},
-{
-"h": "aiwithnana.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: first steps with AI in plain language."
-},
-{
-"h": "aiwrangler.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Wrangling AI tools so they work together."
-},
-{
-"h": "allinoneai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Idea: plain-English guide to AI tools."
-},
-{
-"h": "allinoneai.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "One place for all your everyday AI help."
-},
-{
-"h": "allinonehelp.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: curated simple guides for common tasks."
-},
-{
-"h": "almostpro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For people who are almost pros, and proud of it."
-},
-{
-"h": "armchairexpert.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A home for armchair experts and their hot takes."
-},
-{
-"h": "askbox.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: free anonymous Q&A for groups."
-},
-{
-"h": "askgrandma.fun",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: one wise tip per day."
-},
-{
-"h": "askgrandma.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: practical tips in a friendly voice."
-},
-{
-"h": "askgrandpa.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: DIY tips in friendly voice."
-},
-{
-"h": "askgrandpa.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Ask grandpa anything, with AI backup."
-},
-{
-"h": "askgranny.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: daily tips with a granny's wisdom."
-},
-{
-"h": "askmeai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Idea: simple AI Q&A box."
-},
-{
-"h": "askmeai.online",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Ask a friendly AI your questions."
-},
-{
-"h": "asknana.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: encouraging daily message."
-},
-{
-"h": "askpapa.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: daily dad-style tips."
-},
-{
-"h": "askthenurse.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: help writing down what to ask your clinician."
-},
-{
-"h": "aurafarm.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "A playful place to collect good moments and share them, no likes needed."
-},
-{
-"h": "backseatdriver.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Funny gifts and memes for backseat drivers."
-},
-{
-"h": "backyardchef.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Recipes and grilling tips for backyard chefs."
-},
-{
-"h": "bedtime.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Bedtime stories where the monster is the nice one."
-},
-{
-"h": "billhelper.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: upload a bill, get plain-English summary."
-},
-{
-"h": "bingewatch.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "What to binge next, picked for you."
-},
-{
-"h": "bodyworker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "A directory and guide for bodyworkers."
-},
-{
-"h": "boomerai.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: simple intro pages to AI."
-},
-{
-"h": "boomerhelper.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: step-by-step phone and AI guides."
-},
-{
-"h": "boomershelper.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a simple FAQ for everyday tech."
-},
-{
-"h": "botbattle.live",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Watch AI bots compete live in games, puzzles, and debates."
-},
-{
-"h": "botlender.loan",
-"tier": "Draft",
-"live": "live",
-"c": "Lending education",
-"p": "A watchdog guide to robot lending: what to look out for, and your rights. We do not offer loans."
-},
-{
-"h": "bottrainer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Train your own AI bot, step by step."
-},
-{
-"h": "breathcoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Simple breathing practices, coached."
-},
-{
-"h": "brewagent.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "An AI agent for brewers that orders supplies, tracks batches, and never forgets a step."
-},
-{
-"h": "brewbot.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "A friendly brewing bot that answers any homebrew question."
-},
-{
-"h": "budtend.ing",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Learn what a budtender knows, where it is legal."
-},
-{
-"h": "bugslayer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For coders who slay bugs."
-},
-{
-"h": "buildmysite.click",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Click, answer a few questions, and get a site that is yours to keep."
-},
-{
-"h": "builtbyai.website",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "A badge and directory for websites built with AI, with honest notes on how each was made."
-},
-{
-"h": "buttonmasher.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For gamers who mash buttons and win anyway."
-},
-{
-"h": "callgrandma.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: nudges to call grandma."
-},
-{
-"h": "callgrandpa.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: nudges to call grandpa."
-},
-{
-"h": "captionwriter.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Captions for posts and videos, written fast."
-},
-{
-"h": "caregiverai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a starter checklist for new caregivers."
-},
-{
-"h": "caregiverhelp.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: curated links and guides."
-},
-{
-"h": "caregiverhub.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: shared notes for a family's caregivers."
-},
-{
-"h": "caregivers.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: checklists and guides."
-},
-{
-"h": "carenotes.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a shared, simple care notebook."
-},
-{
-"h": "celebrationoflife.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: helps draft a tribute."
-},
-{
-"h": "certified.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "cheapdate.live",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Cheap, fun date ideas near you."
-},
-{
-"h": "cheaperthan.coffee",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Things that cost less than a cup of coffee."
-},
-{
-"h": "chee.to",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "christmas2026.app",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "A Christmas 2026 countdown and gift planner."
-},
-{
-"h": "churchfamily.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free templates for church groups."
-},
-{
-"h": "claudebomb.ai",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.app",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.art",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.com",
-"tier": "Done",
-"live": "live",
-"c": "Our main sites",
-"p": "A free prompt library.",
-"label": "ClaudeBomb"
-},
-{
-"h": "claudebomb.life",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.net",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.online",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.org",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.shop",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.space",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.store",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "claudebomb.xyz",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "clipeditor.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Quick video clip editing."
-},
-{
-"h": "coffeeaddict.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For coffee addicts: brews, gear and jokes."
-},
-{
-"h": "comfortai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: short calming exercises."
-},
-{
-"h": "complainer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A safe place to complain, then feel better."
-},
-{
-"h": "connectivetissue.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Connective tissue (often called fascia), explained."
-},
-{
-"h": "corrupt.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "cosmicjoke.lol",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "The funniest true facts about the universe."
-},
-{
-"h": "cosmicru.sh",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "A fast space game for one quick break."
-},
-{
-"h": "couchadvice.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Advice from the couch: honest, funny, free."
-},
-{
-"h": "couchadvice.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Points to couchadvice.com."
-},
-{
-"h": "couchadvice.xyz",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Points to couchadvice.com."
-},
-{
-"h": "couchpotato.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For proud couch potatoes."
-},
-{
-"h": "coursecreator.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Build an online course with AI help."
-},
-{
-"h": "cozyai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free printable first-week guides to using AI without stress."
-},
-{
-"h": "craftai.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "Where craft brewing meets AI: recipe ideas, label art, and brewer stories."
-},
-{
-"h": "createjoy.art",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Make something that brings joy, share it, and inspire someone else to make something too."
-},
-{
-"h": "crowdsource.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "Let the crowd find and vet good causes together, in the open."
-},
-{
-"h": "cuddle.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "dadjoke.pro",
-"tier": "Done",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A collection of dad jokes. A public address has not been confirmed.",
-"label": "Dad Jokes"
-},
-{
-"h": "dadlife.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Tips and laughs for dads."
-},
-{
-"h": "dailydevotional.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: free daily reflection delivered by email and RSS."
-},
-{
-"h": "dashboarddesigner.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Design your own AI dashboard."
-},
-{
-"h": "definitelyreal.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "delulu.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Dream big on purpose, then turn the dream into one small real step today."
-},
-{
-"h": "digitalartist.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A home for digital artists."
-},
-{
-"h": "discombobulat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Puzzles and illusions that scramble your brain, in a good way."
-},
-{
-"h": "doctornotes.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: free tool turning symptoms into a question list for appointments."
-},
-{
-"h": "dogtrainer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Dogs",
-"p": "Dog training help and trainer finder."
-},
-{
-"h": "doomscroll.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Catch the doomscroll monster and trade endless scrolling for something that feels good."
-},
-{
-"h": "doomscroll.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Points to doomscroll.monster."
-},
-{
-"h": "downsizing.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: step-by-step guide with AI helper deciding what to keep."
-},
-{
-"h": "dragonrid.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "An adventure game where you ride dragons across the worlds of our story universe."
-},
-{
-"h": "dragonrider.quest",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Quests and challenges for would-be dragon riders of every age."
-},
-{
-"h": "dreamsite.website",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Describe your dream website, and we help you build it."
-},
-{
-"h": "dreamweav.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Weave your dreams into stories, art, and plans."
-},
-{
-"h": "easyai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free step-by-step first lessons."
-},
-{
-"h": "elderhelp.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free resource hub on common elder concerns."
-},
-{
-"h": "eldersai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free large-print guide."
-},
-{
-"h": "elevat.ing",
-"tier": "Done",
-"live": "live",
-"c": "Our main sites"
-},
-{
-"h": "elevatehumanity.life",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"p": "Our mission, elevating humanity, in one place."
-},
-{
-"h": "elevatehumanity.uk",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"p": "Points to elevatehumanity.life."
-},
-{
-"h": "elevatehumanity.us",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"p": "Points to elevatehumanity.life."
-},
-{
-"h": "elevatinghumanity.world",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"p": "Points to elevatehumanity.life."
-},
-{
-"h": "eli5.college",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "College subjects, explained like you're five."
-},
-{
-"h": "eli5.consulting",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Consulting jargon, explained like you're five."
-},
-{
-"h": "eli5.dating",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Dating, explained like you're five."
-},
-{
-"h": "eli5.design",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Design ideas, explained like you're five."
-},
-{
-"h": "eli5.diy",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "DIY projects, explained like you're five."
-},
-{
-"h": "eli5.fitness",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Fitness, explained like you're five."
-},
-{
-"h": "eli5.living",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Everyday living, explained like you're five."
-},
-{
-"h": "eli5.lol",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Funny things, explained like you're five."
-},
-{
-"h": "eli5.online",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Anything online, explained like you're five."
-},
-{
-"h": "eli5.pics",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Explained like you're five, with pictures."
-},
-{
-"h": "eli5.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Pro topics, explained like you're five."
-},
-{
-"h": "eli5.science",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Science, explained like you're five."
-},
-{
-"h": "eli5.tips",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Quick tips, explained like you're five."
-},
-{
-"h": "eli5.website",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "Websites, explained like you're five."
-},
-{
-"h": "eli5.world",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "The world, explained like you're five."
-},
-{
-"h": "eli5.wtf",
-"tier": "Not started",
-"live": "parked",
-"c": "Explain like I'm 5",
-"p": "The confusing stuff, explained like you're five."
-},
-{
-"h": "elv8.art",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.baby",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.blog",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.charity",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.dad",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.date",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.dating",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.dog",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.fitness",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.fun",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.gives",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.giving",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.help",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.ing",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.kids",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.live",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.locker",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.lol",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.love",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.men",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.mom",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.now",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.party",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.rent",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.run",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.shop",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.singles",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.skin",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.social",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.today",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.vip",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "elv8.website",
-"tier": "Not started",
-"live": "parked",
-"c": "ELV8 names",
-"new": true
-},
-{
-"h": "endgame.life",
-"tier": "Partially done",
-"live": "live",
-"c": "Our main sites",
-"p": "The vision, after both dashboards."
-},
-{
-"h": "endoflifeplan.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free checklist covering wishes, documents and conversations."
-},
-{
-"h": "ethicalhacker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Learn ethical hacking, safely and legally."
-},
-{
-"h": "excelwizard.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Spreadsheet tricks from Excel wizards."
-},
-{
-"h": "excusegenerator.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Turn on the microphone, talk about your situation and what you want to accomplish, and we'll figure out an excuse for you. A silly excuse generator, and a serious one for when you actually need an excuse. Thumbs up, thumbs down, and contribute your own."
-},
-{
-"h": "excusemaker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Points to excusegenerator.pro."
-},
-{
-"h": "excuses.pro",
-"tier": "Done",
-"live": "parked",
-"c": "Fun and games",
-"p": "A collection of excuses.",
-"label": "Excuses"
-},
-{
-"h": "existential.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"new": true
-},
-{
-"h": "familyalbum.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free AI helper sorting and captioning photos."
-},
-{
-"h": "familycall.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free step-by-step video call tutorials."
-},
-{
-"h": "familychat.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free guide to family group chats."
-},
-{
-"h": "familyhistory.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free interview guide and chat helper."
-},
-{
-"h": "familyrecipes.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free chat that digitises handwritten recipes."
-},
-{
-"h": "familystories.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free weekly prompt list."
-},
-{
-"h": "familytableai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free dinner conversation starters."
-},
-{
-"h": "fasciacoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Coaching for healthy connective tissue (often called fascia)."
-},
-{
-"h": "fennsma.sh",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Smash things in a game made for joy and stress relief."
-},
-{
-"h": "finalwishes.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free guided prompts for writing down your wishes."
-},
-{
-"h": "firststepai.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: free guided first prompts."
-},
-{
-"h": "firststepsai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free guided first prompts."
-},
-{
-"h": "fixedincome.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Idea: free budgeting tips for seniors."
-},
-{
-"h": "fraudcheck.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free AI that checks suspicious messages."
-},
-{
-"h": "freeforever.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Our promise: free forever."
-},
-{
-"h": "friendlyai.help",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Idea: a free first tutorial on AI."
-},
-{
-"h": "frontporchai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free storytelling prompts."
-},
-{
-"h": "funsies.fun",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Toys and games, made for joy."
-},
-{
-"h": "gentleai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free large-print guide."
-},
-{
-"h": "gentleai.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Gentle AI help, pro version."
-},
-{
-"h": "glitterbomb.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Send a friend a surprise burst of digital glitter and joy."
-},
-{
-"h": "goldenhelper.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: a free hub of helpers."
-},
-{
-"h": "goldensingles.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free tips for seniors online."
-},
-{
-"h": "goldenyearsai.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free large-print primers."
-},
-{
-"h": "goodbyeletters.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free guided letter prompts."
-},
-{
-"h": "goodestboy.dog",
-"tier": "Not started",
-"live": "parked",
-"c": "Dogs",
-"p": "For the goodest boys (and girls)."
-},
-{
-"h": "goodguys.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "Stories of everyday people doing good, shared to inspire more of it."
-},
-{
-"h": "gramps.help",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free tech guides for grandpas."
-},
-{
-"h": "gramps.life",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free storytelling prompts."
-},
-{
-"h": "grandkids.life",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free grandparent activity ideas."
-},
-{
-"h": "grandkids.tech",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Grandkids teach grandparents tech."
-},
-{
-"h": "grandmas.life",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free story hub."
-},
-{
-"h": "grandpa.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For pro grandpas."
-},
-{
-"h": "grandpajokes.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Grandpa jokes, worse than dad jokes."
-},
-{
-"h": "gravitydefy.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Physics that seems to defy gravity, explained simply."
-},
-{
-"h": "grillsergeant.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Grilling tips from the grill sergeant."
-},
-{
-"h": "growoldwithai.com",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Grow old with AI as a helper, not a replacement."
-},
-{
-"h": "grubbing.money",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "An honest, funny look at money grabs, and how to spot them."
-},
-{
-"h": "hallucinate.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For pros at making things up: spot AI hallucinations and laugh at the best ones."
-},
-{
-"h": "hallucination.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A field guide to AI hallucinations: what they are and how to catch them."
-},
-{
-"h": "hallucinations.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A gallery of the funniest AI hallucinations, collected and checked."
-},
-{
-"h": "holy.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "Giving as a sacred act, in the spirit of the great traditions. Sincere and plain. Planned."
-},
-{
-"h": "honorable.charity",
-"tier": "Partially done",
-"live": "live",
-"c": "Giving and trust",
-"p": "A published concept about giving. This directory does not verify a donation service.",
-"availability_note": "Listed in a prior snapshot; not reverified for this update"
-},
-{
-"h": "hornswoggl.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Learn the classic cons and scams, so no one can hornswoggle you."
-},
-{
-"h": "humanity.baby",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Humanity's newest members."
-},
-{
-"h": "humanity.beauty",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "The beauty in humanity."
-},
-{
-"h": "humanity.careers",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Careers that help humanity."
-},
-{
-"h": "humanity.doctor",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Health for all of humanity."
-},
-{
-"h": "humanity.dog",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Humanity's best friend."
-},
-{
-"h": "humanity.feedback",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Feedback for all of humanity."
-},
-{
-"h": "humanity.gifts",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Gifts that do good."
-},
-{
-"h": "humanity.hair",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Hair for all of humanity."
-},
-{
-"h": "humanity.rest",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Rest for all of humanity."
-},
-{
-"h": "humanity.support",
-"tier": "Not started",
-"live": "parked",
-"c": "Humanity",
-"p": "Support for all of humanity."
-},
-{
-"h": "idealbody.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Your ideal body, defined by you."
-},
-{
-"h": "idontwanna.today",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "ilovedogs.app",
-"tier": "Not started",
-"live": "parked",
-"c": "Dogs",
-"p": "An app for people who love dogs."
-},
-{
-"h": "ilovedogs.art",
-"tier": "Draft",
-"live": "live",
-"c": "Dogs",
-"p": "Dog art from people who love dogs. Share yours."
-},
-{
-"h": "ilovedogs.cloud",
-"tier": "Draft",
-"live": "live",
-"c": "Dogs",
-"p": "A home for every photo of every good dog."
-},
-{
-"h": "ilovedogs.dog",
-"tier": "Done",
-"live": "live",
-"c": "Dogs",
-"p": "A site for people who love dogs.",
-"label": "I Love Dogs",
-"availability_note": "Listed in a prior snapshot; not reverified for this update"
-},
-{
-"h": "ilovedogs.live",
-"tier": "Draft",
-"live": "live",
-"c": "Dogs",
-"p": "We ask people to consider putting up the live feeds of their dogs. Make a little profile with your dogs' cameras and today's dog activity, and give a thumbs up to the ones you love. Other places have the cutest dog clips. This one is live and recent: a place to just watch dogs, playing and happy, today."
-},
-{
-"h": "ilovedogs.pet",
-"tier": "Not started",
-"live": "parked",
-"c": "Dogs",
-"p": "For people who love dogs and pets."
-},
-{
-"h": "ilovedogs.space",
-"tier": "Draft",
-"live": "live",
-"c": "Dogs",
-"p": "A calm space for dog lovers to share and meet."
-},
-{
-"h": "ilovedogs.tech",
-"tier": "Draft",
-"live": "live",
-"c": "Dogs",
-"p": "Tech for dog lovers: trackers, health logs, and smart tools."
-},
-{
-"h": "indiehacker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Tools for indie hackers."
-},
-{
-"h": "internetexpert.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For self-made internet experts."
-},
-{
-"h": "itworkedonmymachine.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For every coder who said it worked on my machine."
-},
-{
-"h": "kindapro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For people who are kinda pros."
-},
-{
-"h": "landingpagepro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Website building",
-"p": "Landing pages that work."
-},
-{
-"h": "laughsmith.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A smith of laughs."
-},
-{
-"h": "lifeaffirm.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "A daily dose of things that make life feel worth it."
-},
-{
-"h": "linkedinwriter.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Better LinkedIn posts."
-},
-{
-"h": "llmwhisperer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Tips for whispering to large language models."
-},
-{
-"h": "madebyai.website",
-"tier": "Draft",
-"live": "not loading",
-"c": "Website building",
-"p": "A badge and gallery for websites made by AI, with how each one was built."
-},
-{
-"h": "maincharacter.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Live like the main character."
-},
-{
-"h": "maincharacter.quest",
-"tier": "Draft",
-"live": "not loading",
-"c": "Fun and games",
-"p": "Quests that help you live like the main character of your own story, kindly."
-},
-{
-"h": "mansbestfriend.dog",
-"tier": "Not started",
-"live": "parked",
-"c": "Dogs",
-"p": "Man's best friend."
-},
-{
-"h": "mcpstore.tech",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "A directory of MCP tools that connect AI assistants to apps, with honest ratings."
-},
-{
-"h": "medicalcannabis.care",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"p": "Plain facts about medical cannabis, where legal."
-},
-{
-"h": "memelord.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For memelords."
-},
-{
-"h": "microsaas.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Build and run a tiny software business on your own, with AI as your team."
-},
-{
-"h": "mindbend.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Ideas that bend your mind, tested against reality."
-},
-{
-"h": "mindboggl.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "The most mind boggling true facts, each with a source."
-},
-{
-"h": "mindru.sh",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Quick brain games for a rush of focus."
-},
-{
-"h": "mobilitycoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Mobility coaching."
-},
-{
-"h": "modeltrainer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Learn to train AI models."
-},
-{
-"h": "momlife.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Tips and laughs for moms."
-},
-{
-"h": "moneygrubbing.money",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "Satire about greed, and the real cost of chasing money over joy."
-},
-{
-"h": "movementcoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Movement coaching."
-},
-{
-"h": "multitasker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For proud multitaskers."
-},
-{
-"h": "mygrandma.life",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "Idea: free gentle AI companion explaining tech to seniors."
-},
-{
-"h": "nailbit.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "The most nail biting moments, stories, and games."
-},
-{
-"h": "newsletterwriter.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Better newsletters."
-},
-{
-"h": "nopeno.today",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "notapro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For people who are not pros."
-},
-{
-"h": "notascam.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "notdoingit.today",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "oneclicksite.click",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "One click to a working website for your small business."
-},
-{
-"h": "onepersonstartup.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Run a one-person startup with AI."
-},
-{
-"h": "overreact.ing",
-"tier": "Draft",
-"live": "not loading",
-"c": "Fun and games",
-"p": "A video recording of yourself watching funny videos. Express your reaction, then laugh at it. Part of the Reaction App family."
-},
-{
-"h": "overthinker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For overthinkers."
-},
-{
-"h": "personaldash.life",
-"tier": "In process",
-"live": "live",
-"c": "Our main sites",
-"p": "A personal AI dashboard in development.",
-"label": "Personal Dashboard"
-},
-{
-"h": "personaldash.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to personaldash.life."
-},
-{
-"h": "philanthropic.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A plain guide to giving: how to find causes that match your values and check that your money helps."
-},
-{
-"h": "pitchcoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Pitch coaching."
-},
-{
-"h": "pixelpusher.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For pixel pushers."
-},
-{
-"h": "pontificat.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Big opinions, kindly delivered, with every claim tied to something you can check."
-},
-{
-"h": "posturecoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Posture coaching."
-},
-{
-"h": "prankster.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Harmless pranks."
-},
-{
-"h": "prettymuchpro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For people who are pretty much pros."
-},
-{
-"h": "procrastinate.pro",
-"tier": "Done",
-"live": "parked",
-"c": "Pros and personas",
-"p": "A lighthearted project about procrastination.",
-"label": "Procrastinate"
-},
-{
-"h": "professionalgrandma.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For professional grandmas."
-},
-{
-"h": "professionaloverthinker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For professional overthinkers."
-},
-{
-"h": "promptartist.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Prompt artistry."
-},
-{
-"h": "promptbomb.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to claudebomb.com."
-},
-{
-"h": "promptdesigner.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Prompt design."
-},
-{
-"h": "promptsmith.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Prompt smithing."
-},
-{
-"h": "promptwhisperer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Prompt whispering."
-},
-{
-"h": "promptwizard.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Prompt wizardry."
-},
-{
-"h": "punmaster.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Puns, mastered."
-},
-{
-"h": "punslinger.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "The fastest puns in the west."
-},
-{
-"h": "rabblerous.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Make noise for good causes, peacefully and honestly."
-},
-{
-"h": "ragequitter.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For rage quitters."
-},
-{
-"h": "reactionapp.life",
-"tier": "Partially done",
-"live": "live",
-"c": "Our main sites",
-"p": "Record and share your reactions."
-},
-{
-"h": "reallyamateur.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For proud amateurs."
-},
-{
-"h": "rekindl.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI help for seniors and families",
-"p": "Rekindle old friendships, old hobbies, and old joys."
-},
-{
-"h": "remotecontrol.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Remote work tips."
-},
-{
-"h": "renegade.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "renegade.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "A monster that breaks the rules for fun. Quick to try, easy to share."
-},
-{
-"h": "replyall.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For people who hit reply all."
-},
-{
-"h": "retiredpro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI help for seniors and families",
-"p": "For retired pros."
-},
-{
-"h": "robobrew.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "Robots and AI in the brewery: automation for small brewers."
-},
-{
-"h": "rulebreak.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Break the rules that should be broken, and keep the ones that protect people."
-},
-{
-"h": "screenaddict.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For screen addicts."
-},
-{
-"h": "selfproclaimed.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For self-proclaimed pros."
-},
-{
-"h": "semipro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For semi-pros."
-},
-{
-"h": "sendcoffee.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"new": true
-},
-{
-"h": "sendsnacks.help",
-"tier": "Not started",
-"live": "parked",
-"c": "Everyday help",
-"new": true
-},
-{
-"h": "shortseditor.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Shorts editing."
-},
-{
-"h": "showstopp.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Make something so good it stops the show."
-},
-{
-"h": "sidecharacter.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For proud side characters."
-},
-{
-"h": "silvertongue.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For silver tongues."
-},
-{
-"h": "sitebuild.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Build a website with AI, step by step, and learn as you go."
-},
-{
-"h": "sitefactory.tech",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Build many websites at once from one framework, the way we build ours."
-},
-{
-"h": "sitelaunch.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Launch your site the right way: domain, security, speed, and the first visitors."
-},
-{
-"h": "sortapro.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For people who are sorta pros."
-},
-{
-"h": "startupbuild.ing",
-"tier": "Draft",
-"live": "live",
-"c": "AI agents and business",
-"p": "Build a startup with AI from idea to first customer, in the open."
-},
-{
-"h": "stretchcoach.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "Stretch coaching."
-},
-{
-"h": "techwhisperer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Tech whispering."
-},
-{
-"h": "thefinalcountdown.app",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "A countdown app for any big day."
-},
-{
-"h": "thefinalcountdown.live",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"p": "Points to thefinalcountdown.app."
-},
-{
-"h": "thumbnailartist.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Better thumbnails."
-},
-{
-"h": "timehacker.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Time hacks."
-},
-{
-"h": "toddler.hair",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "tokenburner.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "For people who burn AI tokens."
-},
-{
-"h": "totalamateur.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For total amateurs."
-},
-{
-"h": "totallylegit.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "trustme.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
-},
-{
-"h": "underthebed.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Bedtime stories where the monster under the bed is your friend."
-},
-{
-"h": "unpaidintern.club",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "vibebrew.beer",
-"tier": "Draft",
-"live": "live",
-"c": "Brewing",
-"p": "Find a beer that matches your vibe."
-},
-{
-"h": "vibecheck.monster",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "A quick, friendly vibe check for you and your friends."
-},
-{
-"h": "vibeengineer.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "For vibe engineers."
-},
-{
-"h": "virtuous.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "Giving as a practice of good character, sincere and plain. Planned."
-},
-{
-"h": "voiceactor.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "Voice acting tips."
-},
-{
-"h": "webbuild.ing",
-"tier": "Draft",
-"live": "live",
-"c": "Website building",
-"p": "Learn to build websites with AI, from your first page to your first business."
-},
-{
-"h": "whatis67.fyi",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "What 67 means, where it came from, and why kids keep saying it."
-},
-{
-"h": "whatis67.wtf",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "Two takes. One: the 67 meme explained for confused parents and teachers. Two: it doesn't mean anything, so we tell stories that don't mean anything, and point you to the podcasts that help people fall asleep by talking about nothing."
-},
-{
-"h": "whatisreality.wtf",
-"tier": "Draft",
-"live": "live",
-"c": "Fun and games",
-"p": "The big question, answered as best we can."
-},
-{
-"h": "whine.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For pro whiners."
-},
-{
-"h": "wholebody.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Body and movement",
-"p": "The whole body, as one system."
-},
-{
-"h": "wonderful.charity",
-"tier": "Draft",
-"live": "live",
-"c": "Giving and trust",
-"p": "Wonderful acts of giving, and how to check that a charity is wonderful before you give."
-},
-{
-"h": "workdash.app",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to workdash.life."
-},
-{
-"h": "workdash.life",
-"tier": "In process",
-"live": "live",
-"c": "Our main sites",
-"p": "A work dashboard in development.",
-"label": "Work Dashboard",
-"availability_note": "Listed in a prior snapshot; not reverified for this update"
-},
-{
-"h": "workflowwizard.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "AI agents and business",
-"p": "Workflow wizardry."
-},
-{
-"h": "worrier.pro",
-"tier": "Not started",
-"live": "parked",
-"c": "Pros and personas",
-"p": "For worriers."
-},
-{
-"h": "youraidash.online",
-"tier": "Not started",
-"live": "parked",
-"c": "Our main sites",
-"p": "Points to personaldash.life."
-},
-{
-"id": "elv8-book",
-"label": "The Book",
-"tier": "Partially done",
-"live": "none",
-"c": "Projects",
-"p": "A book series in development. No public edition is linked here."
-},
-{
-"id": "charity-donation-project",
-"label": "Charity Donation Project",
-"tier": "Done",
-"live": "unconfirmed",
-"c": "Giving and trust",
-"p": "Marked done as a project. The public destination and ability to donate have not been verified."
-},
-{
-"h": "compensation.best",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Free public tools",
-"label": "Compensation Best",
-"p": "Free resources and worksheets for evaluating and negotiating job offers.",
-"availability_note": "Preview in development; no public launch verified"
-},
-{
-"h": "compensation.monster",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Free public tools",
-"label": "Compensation Monster",
-"p": "Free practice scripts and tools for compensation conversations.",
-"availability_note": "Preview in development; no public launch verified"
-},
-{
-"h": "globaleconomy.pro",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Free public tools",
-"label": "Global Economy",
-"p": "A proposed workspace for testing ideas about economic policy.",
-"availability_note": "Preview in development; no public launch verified"
-},
-{
-"h": "globalwelfare.pro",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Free public tools",
-"label": "Global Welfare",
-"p": "A proposed workspace for testing ideas about improving welfare.",
-"availability_note": "Preview in development; no public launch verified"
-},
-{
-"h": "neverendingstory.dad",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Neverending Story journals",
-"label": "Neverending Story: Dad",
-"p": "A fictional family journal from a father’s point of view.",
-"availability_note": "Public HTTPS not yet verified"
-},
-{
-"h": "neverendingstory.dog",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Neverending Story journals",
-"label": "Neverending Story: Dog",
-"p": "A fictional journal from the family dog’s point of view.",
-"availability_note": "Public HTTPS not yet verified"
-},
-{
-"h": "neverendingstory.fun",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "neverendingstory.life",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "neverendingstory.live",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "neverendingstory.lol",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Neverending Story journals",
-"label": "Neverending Story: LOL",
-"p": "A comedy journal about small, fictional moments.",
-"availability_note": "Public HTTPS not yet verified"
-},
-{
-"h": "neverendingstory.mom",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Neverending Story journals",
-"label": "Neverending Story: Mom",
-"p": "A fictional family journal from a mother’s point of view.",
-"availability_note": "Public HTTPS not yet verified"
-},
-{
-"h": "neverendingstory.monster",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Neverending Story journals",
-"label": "Neverending Story: Monster",
-"p": "A fictional diary about a monster trying to do a little good.",
-"availability_note": "Public HTTPS not yet verified"
-},
-{
-"h": "neverendingstory.quest",
-"live": "unconfirmed",
-"tier": "Draft",
-"c": "Neverending Story journals",
-"label": "Neverending Story: Quest",
-"p": "A fictional adventure journal, told one quest at a time.",
-"availability_note": "Public HTTPS not yet verified"
-},
-{
-"h": "neverendingstory.world",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "neverendingstory.xyz",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "storyneverends.com",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "theneverendingstory.dad",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "theneverendingstory.live",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "theneverendingstory.me",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "theneverendingstory.mom",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "theneverendingstory.world",
-"live": "unconfirmed",
-"tier": "Not started",
-"c": "Story-related domains",
-"p": "Story-related domain; no launch announced.",
-"availability_note": "No public site verified"
-},
-{
-"h": "vibecode.gripe",
-"tier": "Not started",
-"live": "parked",
-"c": "Website building",
-"new": true
-},
-{
-"h": "vibecode.kids",
-"tier": "Not started",
-"live": "parked",
-"c": "Website building",
-"new": true,
-"p": "Teach kids how to vibe code, for free."
-},
-{
-"h": "vibecode.nexus",
-"tier": "Not started",
-"live": "parked",
-"c": "Website building",
-"new": true
-},
-{
-"h": "honeybadger.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "honeybadger.design",
-"tier": "Not started",
-"live": "parked",
-"c": "Website building",
-"new": true,
-"p": "Held for a possible design studio."
-},
-{
-"h": "aisite.design",
-"tier": "Not started",
-"live": "parked",
-"c": "Website building",
-"new": true
-},
-{
-"h": "couchhuddle.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true,
-"p": "A dashboard for anyone watching an NFL game: pick your favorite teams and follow along. For people who watch every week, and for people who do not watch football yet and want a way in."
-},
-{
-"h": "spacetime.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "checkmate.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "bogeyman.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "3dprint.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "3dprinting.monster",
-"tier": "Not started",
-"live": "parked",
-"c": "Fun and games",
-"new": true
-},
-{
-"h": "acureforpsychosis.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforindia.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforstarvation.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "thecureforadd.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforadd.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforhumanity.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforsadness.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acurefordepression.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforboredom.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acurefortheusa.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-},
-{
-"h": "acureforpoverty.com",
-"tier": "Not started",
-"live": "parked",
-"c": "Elevate humanity",
-"new": true
-}
-]
+ "updated": "2026-12-05",
+ "note": "Public portfolio snapshot. Project stage and website availability are separate. Unverified new sites are listed without links. Nothing here is for sale.",
+ "stages": [
+  "Done",
+  "Partially done",
+  "In process",
+  "Draft",
+  "Not started"
+ ],
+ "sites": [
+  {
+   "h": "65plus.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free plain-language chat assistant for seniors' tech and daily questions."
+  },
+  {
+   "h": "65plus.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Plain-English AI help for people 65 and up."
+  },
+  {
+   "h": "adulting.pro",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Pros and personas",
+   "p": "Grown-up life skills, one small win at a time."
+  },
+  {
+   "h": "agentbank.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Banking built for AI agents: safe spending limits, receipts, and a human who approves every big move."
+  },
+  {
+   "h": "agentbrew.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "An AI brewing assistant that plans recipes, tracks fermentation, and keeps a brew log for home and craft brewers."
+  },
+  {
+   "h": "agentbrows.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Teach an AI agent to browse the web for you, and see every page it visits and every click it makes."
+  },
+  {
+   "h": "agentbuilt.website",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "A showcase of websites built end to end by AI agents, with the prompts and the process shown in the open."
+  },
+  {
+   "h": "agentmarket.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Marketing run with AI agents: plans, posts, and reports, with a person checking every step."
+  },
+  {
+   "h": "agentmonitor.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Watch what your AI agents do, catch mistakes early, and keep a clear record of every action."
+  },
+  {
+   "h": "agentmonitor.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "The tools behind agent monitoring: dashboards, alerts, and audit trails for teams that run AI agents."
+  },
+  {
+   "h": "agentorchestrat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Many AI agents working as one team, each with a clear job, a shared plan, and a human conductor."
+  },
+  {
+   "h": "agentshopp.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "An AI agent that finds the best deal, compares honestly, and asks you before it buys anything."
+  },
+  {
+   "h": "agentstaff.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Find the right AI agent for a job the way you would hire a person: skills, references, and a trial run."
+  },
+  {
+   "h": "agentwhisperer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Tips for getting AI agents to do what you mean."
+  },
+  {
+   "h": "agewell.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free daily tips for older adults."
+  },
+  {
+   "h": "agingwell.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free home safety and wellbeing checklist."
+  },
+  {
+   "h": "aiaccount.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Accounting help for small businesses, with AI doing the sorting and a person signing off."
+  },
+  {
+   "h": "aiadjuster.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Faster, fairer insurance claim estimates with AI that shows its reasoning to both sides."
+  },
+  {
+   "h": "aianimator.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "An AI animator for short, simple explainer clips."
+  },
+  {
+   "h": "aiapproved.loan",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Lending education",
+   "p": "An honest guide to how AI is used in lending decisions, and what you can ask a lender. We do not offer loans."
+  },
+  {
+   "h": "aiathome.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free daily how-to cards."
+  },
+  {
+   "h": "aiathome.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Gentle first steps with AI at home."
+  },
+  {
+   "h": "aiauditor.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Audit help that checks every line, flags what looks wrong, and explains why."
+  },
+  {
+   "h": "aiautomat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Turn the boring, repeated parts of your work into automations you understand and control."
+  },
+  {
+   "h": "aibartender.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "Tell it what you like and it suggests a beer or a drink, and teaches you why it fits."
+  },
+  {
+   "h": "aibasics.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free glossary and walkthroughs."
+  },
+  {
+   "h": "aibookkeep.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Bookkeeping for small businesses: receipts in, clean books out, a person checks the result."
+  },
+  {
+   "h": "aibookkeeper.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "The bookkeeper that never sleeps, built for freelancers and small shops."
+  },
+  {
+   "h": "aibrew.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "Brew better beer at home with an AI guide for every step, from grain to glass."
+  },
+  {
+   "h": "aibrewery.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "Tools that help small breweries plan batches, track stock, and tell their story."
+  },
+  {
+   "h": "aibudget.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "A budget that builds itself from your real spending and talks to you in plain words."
+  },
+  {
+   "h": "aiclaims.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Help people file insurance claims clearly and completely, the first time."
+  },
+  {
+   "h": "aiclos.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Sales help for the last step: answer questions, remove doubt, and keep every promise honest."
+  },
+  {
+   "h": "aicomedy.live",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Live comedy where people and AI trade jokes in real time, and the audience decides who wins."
+  },
+  {
+   "h": "aicontractor.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Software for contractors: quotes, schedules, and customer updates handled by AI."
+  },
+  {
+   "h": "aicorner.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free assistant for daily tech questions."
+  },
+  {
+   "h": "aidog.dog",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Dogs",
+   "p": "AI tools for dog owners: training plans, health notes, walk logs."
+  },
+  {
+   "h": "aielectrician.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Tools for electricians: estimates, code lookups, and job notes in one place."
+  },
+  {
+   "h": "aiestimat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Fast, clear job estimates for trades and services, with every number explained."
+  },
+  {
+   "h": "aiestimator.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "The estimating engine behind fair quotes for contractors and their customers."
+  },
+  {
+   "h": "aifollowup.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Never forget to follow up: AI reminds, drafts, and tracks every customer conversation."
+  },
+  {
+   "h": "aiforboomers.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free ten-minute AI intro."
+  },
+  {
+   "h": "aiforboomers.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "AI explained for boomers, no jargon."
+  },
+  {
+   "h": "aiforecast.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Forecasts for small businesses that say what they know, what they guess, and how sure they are."
+  },
+  {
+   "h": "aiforelders.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free chat that answers everyday tech questions."
+  },
+  {
+   "h": "aiforgrandma.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free, gentle demo of AI made for grandmas."
+  },
+  {
+   "h": "aiforgrandpa.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free, gentle demo of AI made for grandpas."
+  },
+  {
+   "h": "aiforgrandpa.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "AI help made for grandpas."
+  },
+  {
+   "h": "aiforgrandparents.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free starter guide to AI for grandparents."
+  },
+  {
+   "h": "aiformyparents.com",
+   "tier": "Done",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "A plain-language introduction to AI for parents.",
+   "label": "AI for My Parents",
+   "availability_note": "Listed in a prior snapshot; not reverified for this update"
+  },
+  {
+   "h": "aiforoldtimers.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "A friendly, funny AI guide for old-timers."
+  },
+  {
+   "h": "aigameshow.live",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "A game show where people play against and alongside AI, streamed live."
+  },
+  {
+   "h": "aigrantwrit.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Help nonprofits find grants and write strong, honest applications."
+  },
+  {
+   "h": "aigrantwriter.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "The grant writer for small nonprofits that cannot afford one."
+  },
+  {
+   "h": "aihir.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Fairer hiring with AI that explains every recommendation and checks itself for bias."
+  },
+  {
+   "h": "aiillustrat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Illustration with AI as a partner to human artists, with credit where credit is due."
+  },
+  {
+   "h": "aiillustrator.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "An AI illustrator for small projects."
+  },
+  {
+   "h": "aiintake.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Friendly intake for law offices and clinics: the right questions, asked kindly, sorted well."
+  },
+  {
+   "h": "aiintern.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "An AI intern for small teams: research, drafts, and busywork, checked by a person."
+  },
+  {
+   "h": "aiinvoic.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Invoices that send themselves, follow up politely, and keep your cash flow clear."
+  },
+  {
+   "h": "aiisfriendly.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free demo for first-time AI users."
+  },
+  {
+   "h": "aiissafe.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: paste a message you are unsure about, and get a plain answer on whether it looks like a scam."
+  },
+  {
+   "h": "aileasing.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Help landlords and renters with listings, questions, and lease paperwork."
+  },
+  {
+   "h": "ailoan.loan",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Lending education",
+   "p": "Learn how AI reads a loan application and how to protect yourself. We do not offer loans."
+  },
+  {
+   "h": "aimadesafe.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free checker for web pages that look suspicious."
+  },
+  {
+   "h": "aimadesimple.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free chat that explains AI in plain words."
+  },
+  {
+   "h": "aimentor.ing",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "An AI mentor that helps you learn any skill."
+  },
+  {
+   "h": "aiparalegal.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Paralegal help for small law firms: research, drafts, and deadlines, reviewed by a lawyer."
+  },
+  {
+   "h": "aiparlor.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free, friendly daily chat."
+  },
+  {
+   "h": "aiphotoedit.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Edit photos by describing what you want, and keep the original safe."
+  },
+  {
+   "h": "aiplann.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Plans for projects, trips, and weeks that adjust when life happens."
+  },
+  {
+   "h": "aiplumber.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Software for plumbers: booking, dispatch, quotes, and follow-ups in one place."
+  },
+  {
+   "h": "aiplumber.website",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "A ready-made website for plumbing businesses, set up in an afternoon."
+  },
+  {
+   "h": "aiporch.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: simple big-button AI chat for seniors, no signup."
+  },
+  {
+   "h": "aipropertymanager.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Property management help for small landlords: tenants, repairs, and rent in one calm place."
+  },
+  {
+   "h": "aiproposal.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Write winning proposals faster, with every claim backed by a source."
+  },
+  {
+   "h": "aiquot.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Quotes customers understand, sent the same day they ask."
+  },
+  {
+   "h": "airoofer.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Tools for roofers: measurements, estimates, and storm-season scheduling."
+  },
+  {
+   "h": "aisalesrep.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "An AI sales rep that answers questions honestly, books calls, and hands off to a person."
+  },
+  {
+   "h": "aisetter.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Book appointments around the clock without double bookings or pushy scripts."
+  },
+  {
+   "h": "aistorytell.ing",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Make stories with AI, for kids and grown-ups."
+  },
+  {
+   "h": "aistoryteller.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "The pro version of AI storytelling."
+  },
+  {
+   "h": "aistrategist.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "An AI strategist for small businesses."
+  },
+  {
+   "h": "aitamer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Taming AI: keep it useful, honest and safe."
+  },
+  {
+   "h": "aitaxfil.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Understand your taxes in plain words before you file, and know what to ask a professional."
+  },
+  {
+   "h": "aitaxprep.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Tax prep help for freelancers and small businesses, reviewed by a person."
+  },
+  {
+   "h": "aitranslat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Translation with AI and a human check, for businesses that need to be understood everywhere."
+  },
+  {
+   "h": "aiunderwriter.loan",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Lending education",
+   "p": "An open look at automated underwriting: what it checks, where it can be unfair, and how to fix it. We do not offer loans."
+  },
+  {
+   "h": "aivideoedit.ing",
+   "tier": "Partially done",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "The current site is a starting point for a video editing tool.",
+   "label": "AI Video Editing",
+   "availability_note": "Listed in a prior snapshot; not reverified for this update"
+  },
+  {
+   "h": "aivoiceact.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Voice acting with AI, built with consent and fair pay for the human voices behind it."
+  },
+  {
+   "h": "aiwebhost.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Hosting that sets itself up, watches itself, and tells you in plain words when something is wrong."
+  },
+  {
+   "h": "aiwebsite.click",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Describe your business, click once, and get a working website."
+  },
+  {
+   "h": "aiwithgrandma.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: simple video and chat intro to AI for grandmas."
+  },
+  {
+   "h": "aiwithgrandma.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Learn AI together with grandma."
+  },
+  {
+   "h": "aiwithgrandpa.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: simple intro to AI for grandpas."
+  },
+  {
+   "h": "aiwithnana.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: first steps with AI in plain language."
+  },
+  {
+   "h": "aiwrangler.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Wrangling AI tools so they work together."
+  },
+  {
+   "h": "allinoneai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Idea: plain-English guide to AI tools."
+  },
+  {
+   "h": "allinoneai.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "One place for all your everyday AI help."
+  },
+  {
+   "h": "allinonehelp.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: curated simple guides for common tasks."
+  },
+  {
+   "h": "almostpro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For people who are almost pros, and proud of it."
+  },
+  {
+   "h": "armchairexpert.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A home for armchair experts and their hot takes."
+  },
+  {
+   "h": "askbox.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: free anonymous Q&A for groups."
+  },
+  {
+   "h": "askgrandma.fun",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: one wise tip per day."
+  },
+  {
+   "h": "askgrandma.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: practical tips in a friendly voice."
+  },
+  {
+   "h": "askgrandpa.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: DIY tips in friendly voice."
+  },
+  {
+   "h": "askgrandpa.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Ask grandpa anything, with AI backup."
+  },
+  {
+   "h": "askgranny.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: daily tips with a granny's wisdom."
+  },
+  {
+   "h": "askmeai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Idea: simple AI Q&A box."
+  },
+  {
+   "h": "askmeai.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Ask a friendly AI your questions."
+  },
+  {
+   "h": "asknana.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: encouraging daily message."
+  },
+  {
+   "h": "askpapa.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: daily dad-style tips."
+  },
+  {
+   "h": "askthenurse.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: help writing down what to ask your clinician."
+  },
+  {
+   "h": "aurafarm.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "A playful place to collect good moments and share them, no likes needed."
+  },
+  {
+   "h": "backseatdriver.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Funny gifts and memes for backseat drivers."
+  },
+  {
+   "h": "backyardchef.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Recipes and grilling tips for backyard chefs."
+  },
+  {
+   "h": "bedtime.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Bedtime stories where the monster is the nice one."
+  },
+  {
+   "h": "billhelper.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: upload a bill, get plain-English summary."
+  },
+  {
+   "h": "bingewatch.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "What to binge next, picked for you."
+  },
+  {
+   "h": "bodyworker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "A directory and guide for bodyworkers."
+  },
+  {
+   "h": "boomerai.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: simple intro pages to AI."
+  },
+  {
+   "h": "boomerhelper.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: step-by-step phone and AI guides."
+  },
+  {
+   "h": "boomershelper.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a simple FAQ for everyday tech."
+  },
+  {
+   "h": "botbattle.live",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Watch AI bots compete live in games, puzzles, and debates."
+  },
+  {
+   "h": "botlender.loan",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Lending education",
+   "p": "A watchdog guide to robot lending: what to look out for, and your rights. We do not offer loans."
+  },
+  {
+   "h": "bottrainer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Train your own AI bot, step by step."
+  },
+  {
+   "h": "breathcoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Simple breathing practices, coached."
+  },
+  {
+   "h": "brewagent.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "An AI agent for brewers that orders supplies, tracks batches, and never forgets a step."
+  },
+  {
+   "h": "brewbot.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "A friendly brewing bot that answers any homebrew question."
+  },
+  {
+   "h": "budtend.ing",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Learn what a budtender knows, where it is legal."
+  },
+  {
+   "h": "bugslayer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For coders who slay bugs."
+  },
+  {
+   "h": "buildmysite.click",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Click, answer a few questions, and get a site that is yours to keep."
+  },
+  {
+   "h": "builtbyai.website",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "A badge and directory for websites built with AI, with honest notes on how each was made."
+  },
+  {
+   "h": "buttonmasher.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For gamers who mash buttons and win anyway."
+  },
+  {
+   "h": "callgrandma.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: nudges to call grandma."
+  },
+  {
+   "h": "callgrandpa.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: nudges to call grandpa."
+  },
+  {
+   "h": "captionwriter.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Captions for posts and videos, written fast."
+  },
+  {
+   "h": "caregiverai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a starter checklist for new caregivers."
+  },
+  {
+   "h": "caregiverhelp.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: curated links and guides."
+  },
+  {
+   "h": "caregiverhub.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: shared notes for a family's caregivers."
+  },
+  {
+   "h": "caregivers.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: checklists and guides."
+  },
+  {
+   "h": "carenotes.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a shared, simple care notebook."
+  },
+  {
+   "h": "celebrationoflife.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: helps draft a tribute."
+  },
+  {
+   "h": "certified.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "cheapdate.live",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Cheap, fun date ideas near you."
+  },
+  {
+   "h": "cheaperthan.coffee",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Things that cost less than a cup of coffee."
+  },
+  {
+   "h": "chee.to",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "christmas2026.app",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "A Christmas 2026 countdown and gift planner."
+  },
+  {
+   "h": "churchfamily.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free templates for church groups."
+  },
+  {
+   "h": "claudebomb.ai",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.app",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.art",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.com",
+   "tier": "Done",
+   "live": "live",
+   "c": "Our main sites",
+   "p": "A free prompt library.",
+   "label": "ClaudeBomb"
+  },
+  {
+   "h": "claudebomb.life",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.net",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.org",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.shop",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.space",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.store",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "claudebomb.xyz",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "clipeditor.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Quick video clip editing."
+  },
+  {
+   "h": "coffeeaddict.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For coffee addicts: brews, gear and jokes."
+  },
+  {
+   "h": "comfortai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: short calming exercises."
+  },
+  {
+   "h": "complainer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A safe place to complain, then feel better."
+  },
+  {
+   "h": "connectivetissue.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Connective tissue (often called fascia), explained."
+  },
+  {
+   "h": "corrupt.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "cosmicjoke.lol",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "The funniest true facts about the universe."
+  },
+  {
+   "h": "cosmicru.sh",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "A fast space game for one quick break."
+  },
+  {
+   "h": "couchadvice.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Advice from the couch: honest, funny, free."
+  },
+  {
+   "h": "couchadvice.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Points to couchadvice.com."
+  },
+  {
+   "h": "couchadvice.xyz",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Points to couchadvice.com."
+  },
+  {
+   "h": "couchpotato.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For proud couch potatoes."
+  },
+  {
+   "h": "coursecreator.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Build an online course with AI help."
+  },
+  {
+   "h": "cozyai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free printable first-week guides to using AI without stress."
+  },
+  {
+   "h": "craftai.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "Where craft brewing meets AI: recipe ideas, label art, and brewer stories."
+  },
+  {
+   "h": "createjoy.art",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Make something that brings joy, share it, and inspire someone else to make something too."
+  },
+  {
+   "h": "crowdsource.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "Let the crowd find and vet good causes together, in the open."
+  },
+  {
+   "h": "cuddle.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "dadjoke.pro",
+   "tier": "Done",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A collection of dad jokes. A public address has not been confirmed.",
+   "label": "Dad Jokes"
+  },
+  {
+   "h": "dadlife.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Tips and laughs for dads."
+  },
+  {
+   "h": "dailydevotional.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: free daily reflection delivered by email and RSS."
+  },
+  {
+   "h": "dashboarddesigner.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Design your own AI dashboard."
+  },
+  {
+   "h": "definitelyreal.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "delulu.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Dream big on purpose, then turn the dream into one small real step today."
+  },
+  {
+   "h": "digitalartist.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A home for digital artists."
+  },
+  {
+   "h": "discombobulat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Puzzles and illusions that scramble your brain, in a good way."
+  },
+  {
+   "h": "doctornotes.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: free tool turning symptoms into a question list for appointments."
+  },
+  {
+   "h": "dogtrainer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Dogs",
+   "p": "Dog training help and trainer finder."
+  },
+  {
+   "h": "doomscroll.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Catch the doomscroll monster and trade endless scrolling for something that feels good."
+  },
+  {
+   "h": "doomscroll.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Points to doomscroll.monster."
+  },
+  {
+   "h": "downsizing.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: step-by-step guide with AI helper deciding what to keep."
+  },
+  {
+   "h": "dragonrid.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "An adventure game where you ride dragons across the worlds of our story universe."
+  },
+  {
+   "h": "dragonrider.quest",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Quests and challenges for would-be dragon riders of every age."
+  },
+  {
+   "h": "dreamsite.website",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Describe your dream website, and we help you build it."
+  },
+  {
+   "h": "dreamweav.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Weave your dreams into stories, art, and plans."
+  },
+  {
+   "h": "easyai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free step-by-step first lessons."
+  },
+  {
+   "h": "elderhelp.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free resource hub on common elder concerns."
+  },
+  {
+   "h": "eldersai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free large-print guide."
+  },
+  {
+   "h": "elevat.ing",
+   "tier": "Done",
+   "live": "live",
+   "c": "Our main sites"
+  },
+  {
+   "h": "elevatehumanity.life",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "p": "Our mission, elevating humanity, in one place."
+  },
+  {
+   "h": "elevatehumanity.uk",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "p": "Points to elevatehumanity.life."
+  },
+  {
+   "h": "elevatehumanity.us",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "p": "Points to elevatehumanity.life."
+  },
+  {
+   "h": "elevatinghumanity.world",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "p": "Points to elevatehumanity.life."
+  },
+  {
+   "h": "eli5.college",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "College subjects, explained like you're five."
+  },
+  {
+   "h": "eli5.consulting",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Consulting jargon, explained like you're five."
+  },
+  {
+   "h": "eli5.dating",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Dating, explained like you're five."
+  },
+  {
+   "h": "eli5.design",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Design ideas, explained like you're five."
+  },
+  {
+   "h": "eli5.diy",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "DIY projects, explained like you're five."
+  },
+  {
+   "h": "eli5.fitness",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Fitness, explained like you're five."
+  },
+  {
+   "h": "eli5.living",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Everyday living, explained like you're five."
+  },
+  {
+   "h": "eli5.lol",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Funny things, explained like you're five."
+  },
+  {
+   "h": "eli5.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Anything online, explained like you're five."
+  },
+  {
+   "h": "eli5.pics",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Explained like you're five, with pictures."
+  },
+  {
+   "h": "eli5.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Pro topics, explained like you're five."
+  },
+  {
+   "h": "eli5.science",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Science, explained like you're five."
+  },
+  {
+   "h": "eli5.tips",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Quick tips, explained like you're five."
+  },
+  {
+   "h": "eli5.website",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "Websites, explained like you're five."
+  },
+  {
+   "h": "eli5.world",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "The world, explained like you're five."
+  },
+  {
+   "h": "eli5.wtf",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Explain like I'm 5",
+   "p": "The confusing stuff, explained like you're five."
+  },
+  {
+   "h": "elv8.art",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.baby",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.blog",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.charity",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.dad",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.date",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.dating",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.dog",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.fitness",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.fun",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.gives",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.giving",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.ing",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.kids",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.live",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.locker",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.lol",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.love",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.men",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.mom",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.now",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.party",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.rent",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.run",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.shop",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.singles",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.skin",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.social",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.today",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.vip",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "elv8.website",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "ELV8 names",
+   "new": true
+  },
+  {
+   "h": "endgame.life",
+   "tier": "Partially done",
+   "live": "live",
+   "c": "Our main sites",
+   "p": "The vision, after both dashboards."
+  },
+  {
+   "h": "endoflifeplan.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free checklist covering wishes, documents and conversations."
+  },
+  {
+   "h": "ethicalhacker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Learn ethical hacking, safely and legally."
+  },
+  {
+   "h": "excelwizard.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Spreadsheet tricks from Excel wizards."
+  },
+  {
+   "h": "excusegenerator.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Turn on the microphone, talk about your situation and what you want to accomplish, and we'll figure out an excuse for you. A silly excuse generator, and a serious one for when you actually need an excuse. Thumbs up, thumbs down, and contribute your own."
+  },
+  {
+   "h": "excusemaker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Points to excusegenerator.pro."
+  },
+  {
+   "h": "excuses.pro",
+   "tier": "Done",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "A collection of excuses.",
+   "label": "Excuses"
+  },
+  {
+   "h": "existential.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "new": true
+  },
+  {
+   "h": "familyalbum.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free AI helper sorting and captioning photos."
+  },
+  {
+   "h": "familycall.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free step-by-step video call tutorials."
+  },
+  {
+   "h": "familychat.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free guide to family group chats."
+  },
+  {
+   "h": "familyhistory.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free interview guide and chat helper."
+  },
+  {
+   "h": "familyrecipes.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free chat that digitises handwritten recipes."
+  },
+  {
+   "h": "familystories.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free weekly prompt list."
+  },
+  {
+   "h": "familytableai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free dinner conversation starters."
+  },
+  {
+   "h": "fasciacoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Coaching for healthy connective tissue (often called fascia)."
+  },
+  {
+   "h": "fennsma.sh",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Smash things in a game made for joy and stress relief."
+  },
+  {
+   "h": "finalwishes.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free guided prompts for writing down your wishes."
+  },
+  {
+   "h": "firststepai.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free guided first prompts."
+  },
+  {
+   "h": "firststepsai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free guided first prompts."
+  },
+  {
+   "h": "fixedincome.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Idea: free budgeting tips for seniors."
+  },
+  {
+   "h": "fraudcheck.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free AI that checks suspicious messages."
+  },
+  {
+   "h": "freeforever.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Our promise: free forever."
+  },
+  {
+   "h": "friendlyai.help",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free first tutorial on AI."
+  },
+  {
+   "h": "frontporchai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free storytelling prompts."
+  },
+  {
+   "h": "funsies.fun",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Toys and games, made for joy."
+  },
+  {
+   "h": "gentleai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free large-print guide."
+  },
+  {
+   "h": "gentleai.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Gentle AI help, pro version."
+  },
+  {
+   "h": "glitterbomb.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Send a friend a surprise burst of digital glitter and joy."
+  },
+  {
+   "h": "goldenhelper.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: a free hub of helpers."
+  },
+  {
+   "h": "goldensingles.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free tips for seniors online."
+  },
+  {
+   "h": "goldenyearsai.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free large-print primers."
+  },
+  {
+   "h": "goodbyeletters.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free guided letter prompts."
+  },
+  {
+   "h": "goodestboy.dog",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Dogs",
+   "p": "For the goodest boys (and girls)."
+  },
+  {
+   "h": "goodguys.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "Stories of everyday people doing good, shared to inspire more of it."
+  },
+  {
+   "h": "gramps.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free tech guides for grandpas."
+  },
+  {
+   "h": "gramps.life",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free storytelling prompts."
+  },
+  {
+   "h": "grandkids.life",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free grandparent activity ideas."
+  },
+  {
+   "h": "grandkids.tech",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Grandkids teach grandparents tech."
+  },
+  {
+   "h": "grandmas.life",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free story hub."
+  },
+  {
+   "h": "grandpa.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For pro grandpas."
+  },
+  {
+   "h": "grandpajokes.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Grandpa jokes, worse than dad jokes."
+  },
+  {
+   "h": "gravitydefy.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Physics that seems to defy gravity, explained simply."
+  },
+  {
+   "h": "grillsergeant.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Grilling tips from the grill sergeant."
+  },
+  {
+   "h": "growoldwithai.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Grow old with AI as a helper, not a replacement."
+  },
+  {
+   "h": "grubbing.money",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "An honest, funny look at money grabs, and how to spot them."
+  },
+  {
+   "h": "hallucinate.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For pros at making things up: spot AI hallucinations and laugh at the best ones."
+  },
+  {
+   "h": "hallucination.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A field guide to AI hallucinations: what they are and how to catch them."
+  },
+  {
+   "h": "hallucinations.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A gallery of the funniest AI hallucinations, collected and checked."
+  },
+  {
+   "h": "holy.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "Giving as a sacred act, in the spirit of the great traditions. Sincere and plain. Planned."
+  },
+  {
+   "h": "honorable.charity",
+   "tier": "Partially done",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A published concept about giving. This directory does not verify a donation service.",
+   "availability_note": "Listed in a prior snapshot; not reverified for this update"
+  },
+  {
+   "h": "hornswoggl.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Learn the classic cons and scams, so no one can hornswoggle you."
+  },
+  {
+   "h": "humanity.baby",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Humanity's newest members."
+  },
+  {
+   "h": "humanity.beauty",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "The beauty in humanity."
+  },
+  {
+   "h": "humanity.careers",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Learn and fix the job search, together: a free place where candidates, recruiters, hiring managers, and business owners learn how hiring works. First draft is up at elevat.ing/humanity.careers/ while the domain is connected."
+  },
+  {
+   "h": "humanity.doctor",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Health for all of humanity."
+  },
+  {
+   "h": "humanity.dog",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Humanity's best friend."
+  },
+  {
+   "h": "humanity.feedback",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Feedback for all of humanity."
+  },
+  {
+   "h": "humanity.gifts",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Gifts that do good."
+  },
+  {
+   "h": "humanity.hair",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Hair for all of humanity."
+  },
+  {
+   "h": "humanity.rest",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Rest for all of humanity."
+  },
+  {
+   "h": "humanity.support",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Humanity",
+   "p": "Support for all of humanity."
+  },
+  {
+   "h": "idealbody.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Your ideal body, defined by you."
+  },
+  {
+   "h": "idontwanna.today",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "ilovedogs.app",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Dogs",
+   "p": "An app for people who love dogs."
+  },
+  {
+   "h": "ilovedogs.art",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Dogs",
+   "p": "Dog art from people who love dogs. Share yours."
+  },
+  {
+   "h": "ilovedogs.cloud",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Dogs",
+   "p": "A home for every photo of every good dog."
+  },
+  {
+   "h": "ilovedogs.dog",
+   "tier": "Done",
+   "live": "live",
+   "c": "Dogs",
+   "p": "A site for people who love dogs.",
+   "label": "I Love Dogs",
+   "availability_note": "Listed in a prior snapshot; not reverified for this update"
+  },
+  {
+   "h": "ilovedogs.live",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Dogs",
+   "p": "We ask people to consider putting up the live feeds of their dogs. Make a little profile with your dogs' cameras and today's dog activity, and give a thumbs up to the ones you love. Other places have the cutest dog clips. This one is live and recent: a place to just watch dogs, playing and happy, today."
+  },
+  {
+   "h": "ilovedogs.pet",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Dogs",
+   "p": "For people who love dogs and pets."
+  },
+  {
+   "h": "ilovedogs.space",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Dogs",
+   "p": "A calm space for dog lovers to share and meet."
+  },
+  {
+   "h": "ilovedogs.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Dogs",
+   "p": "Tech for dog lovers: trackers, health logs, and smart tools."
+  },
+  {
+   "h": "indiehacker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Tools for indie hackers."
+  },
+  {
+   "h": "internetexpert.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For self-made internet experts."
+  },
+  {
+   "h": "itworkedonmymachine.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For every coder who said it worked on my machine."
+  },
+  {
+   "h": "kindapro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For people who are kinda pros."
+  },
+  {
+   "h": "landingpagepro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Website building",
+   "p": "Landing pages that work."
+  },
+  {
+   "h": "laughsmith.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A smith of laughs."
+  },
+  {
+   "h": "lifeaffirm.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "A daily dose of things that make life feel worth it."
+  },
+  {
+   "h": "linkedinwriter.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Better LinkedIn posts."
+  },
+  {
+   "h": "llmwhisperer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Tips for whispering to large language models."
+  },
+  {
+   "h": "madebyai.website",
+   "tier": "Draft",
+   "live": "not loading",
+   "c": "Website building",
+   "p": "A badge and gallery for websites made by AI, with how each one was built."
+  },
+  {
+   "h": "maincharacter.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Live like the main character."
+  },
+  {
+   "h": "maincharacter.quest",
+   "tier": "Draft",
+   "live": "not loading",
+   "c": "Fun and games",
+   "p": "Quests that help you live like the main character of your own story, kindly."
+  },
+  {
+   "h": "mansbestfriend.dog",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Dogs",
+   "p": "Man's best friend."
+  },
+  {
+   "h": "mcpstore.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "A directory of MCP tools that connect AI assistants to apps, with honest ratings."
+  },
+  {
+   "h": "medicalcannabis.care",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "p": "Plain facts about medical cannabis, where legal."
+  },
+  {
+   "h": "memelord.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For memelords."
+  },
+  {
+   "h": "microsaas.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Build and run a tiny software business on your own, with AI as your team."
+  },
+  {
+   "h": "mindbend.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Ideas that bend your mind, tested against reality."
+  },
+  {
+   "h": "mindboggl.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "The most mind boggling true facts, each with a source."
+  },
+  {
+   "h": "mindru.sh",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Quick brain games for a rush of focus."
+  },
+  {
+   "h": "mobilitycoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Mobility coaching."
+  },
+  {
+   "h": "modeltrainer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Learn to train AI models."
+  },
+  {
+   "h": "momlife.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Tips and laughs for moms."
+  },
+  {
+   "h": "moneygrubbing.money",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "Satire about greed, and the real cost of chasing money over joy."
+  },
+  {
+   "h": "movementcoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Movement coaching."
+  },
+  {
+   "h": "multitasker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For proud multitaskers."
+  },
+  {
+   "h": "mygrandma.life",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "Idea: free gentle AI companion explaining tech to seniors."
+  },
+  {
+   "h": "nailbit.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "The most nail biting moments, stories, and games."
+  },
+  {
+   "h": "newsletterwriter.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Better newsletters."
+  },
+  {
+   "h": "nopeno.today",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "notapro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For people who are not pros."
+  },
+  {
+   "h": "notascam.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "notdoingit.today",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "oneclicksite.click",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "One click to a working website for your small business."
+  },
+  {
+   "h": "onepersonstartup.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Run a one-person startup with AI."
+  },
+  {
+   "h": "overreact.ing",
+   "tier": "Draft",
+   "live": "not loading",
+   "c": "Fun and games",
+   "p": "A video recording of yourself watching funny videos. Express your reaction, then laugh at it. Part of the Reaction App family."
+  },
+  {
+   "h": "overthinker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For overthinkers."
+  },
+  {
+   "h": "personaldash.life",
+   "tier": "In process",
+   "live": "live",
+   "c": "Our main sites",
+   "p": "A personal AI dashboard in development.",
+   "label": "Personal Dashboard"
+  },
+  {
+   "h": "personaldash.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to personaldash.life."
+  },
+  {
+   "h": "philanthropic.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A plain guide to giving: how to find causes that match your values and check that your money helps."
+  },
+  {
+   "h": "pitchcoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Pitch coaching."
+  },
+  {
+   "h": "pixelpusher.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For pixel pushers."
+  },
+  {
+   "h": "pontificat.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Big opinions, kindly delivered, with every claim tied to something you can check."
+  },
+  {
+   "h": "posturecoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Posture coaching."
+  },
+  {
+   "h": "prankster.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Harmless pranks."
+  },
+  {
+   "h": "prettymuchpro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For people who are pretty much pros."
+  },
+  {
+   "h": "procrastinate.pro",
+   "tier": "Done",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "A lighthearted project about procrastination.",
+   "label": "Procrastinate"
+  },
+  {
+   "h": "professionalgrandma.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For professional grandmas."
+  },
+  {
+   "h": "professionaloverthinker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For professional overthinkers."
+  },
+  {
+   "h": "promptartist.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Prompt artistry."
+  },
+  {
+   "h": "promptbomb.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to claudebomb.com."
+  },
+  {
+   "h": "promptdesigner.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Prompt design."
+  },
+  {
+   "h": "promptsmith.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Prompt smithing."
+  },
+  {
+   "h": "promptwhisperer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Prompt whispering."
+  },
+  {
+   "h": "promptwizard.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Prompt wizardry."
+  },
+  {
+   "h": "punmaster.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Puns, mastered."
+  },
+  {
+   "h": "punslinger.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "The fastest puns in the west."
+  },
+  {
+   "h": "rabblerous.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Make noise for good causes, peacefully and honestly."
+  },
+  {
+   "h": "ragequitter.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For rage quitters."
+  },
+  {
+   "h": "reactionapp.life",
+   "tier": "Partially done",
+   "live": "live",
+   "c": "Our main sites",
+   "p": "Record and share your reactions."
+  },
+  {
+   "h": "reallyamateur.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For proud amateurs."
+  },
+  {
+   "h": "rekindl.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI help for seniors and families",
+   "p": "Rekindle old friendships, old hobbies, and old joys."
+  },
+  {
+   "h": "remotecontrol.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Remote work tips."
+  },
+  {
+   "h": "renegade.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "renegade.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "A monster that breaks the rules for fun. Quick to try, easy to share."
+  },
+  {
+   "h": "replyall.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For people who hit reply all."
+  },
+  {
+   "h": "retiredpro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI help for seniors and families",
+   "p": "For retired pros."
+  },
+  {
+   "h": "robobrew.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "Robots and AI in the brewery: automation for small brewers."
+  },
+  {
+   "h": "rulebreak.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Break the rules that should be broken, and keep the ones that protect people."
+  },
+  {
+   "h": "screenaddict.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For screen addicts."
+  },
+  {
+   "h": "selfproclaimed.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For self-proclaimed pros."
+  },
+  {
+   "h": "semipro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For semi-pros."
+  },
+  {
+   "h": "sendcoffee.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "new": true
+  },
+  {
+   "h": "sendsnacks.help",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Everyday help",
+   "new": true
+  },
+  {
+   "h": "shortseditor.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Shorts editing."
+  },
+  {
+   "h": "showstopp.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Make something so good it stops the show."
+  },
+  {
+   "h": "sidecharacter.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For proud side characters."
+  },
+  {
+   "h": "silvertongue.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For silver tongues."
+  },
+  {
+   "h": "sitebuild.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Build a website with AI, step by step, and learn as you go."
+  },
+  {
+   "h": "sitefactory.tech",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Build many websites at once from one framework, the way we build ours."
+  },
+  {
+   "h": "sitelaunch.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Launch your site the right way: domain, security, speed, and the first visitors."
+  },
+  {
+   "h": "sortapro.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For people who are sorta pros."
+  },
+  {
+   "h": "startupbuild.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "AI agents and business",
+   "p": "Build a startup with AI from idea to first customer, in the open."
+  },
+  {
+   "h": "stretchcoach.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "Stretch coaching."
+  },
+  {
+   "h": "techwhisperer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Tech whispering."
+  },
+  {
+   "h": "thefinalcountdown.app",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "A countdown app for any big day."
+  },
+  {
+   "h": "thefinalcountdown.live",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "p": "Points to thefinalcountdown.app."
+  },
+  {
+   "h": "thumbnailartist.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Better thumbnails."
+  },
+  {
+   "h": "timehacker.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Time hacks."
+  },
+  {
+   "h": "toddler.hair",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "tokenburner.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "For people who burn AI tokens."
+  },
+  {
+   "h": "totalamateur.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For total amateurs."
+  },
+  {
+   "h": "totallylegit.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "trustme.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "A satirical or experimental giving-themed concept. Not a verified donation destination."
+  },
+  {
+   "h": "underthebed.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Bedtime stories where the monster under the bed is your friend."
+  },
+  {
+   "h": "unpaidintern.club",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "vibebrew.beer",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Brewing",
+   "p": "Find a beer that matches your vibe."
+  },
+  {
+   "h": "vibecheck.monster",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "A quick, friendly vibe check for you and your friends."
+  },
+  {
+   "h": "vibeengineer.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "For vibe engineers."
+  },
+  {
+   "h": "virtuous.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "Giving as a practice of good character, sincere and plain. Planned."
+  },
+  {
+   "h": "voiceactor.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "Voice acting tips."
+  },
+  {
+   "h": "webbuild.ing",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Website building",
+   "p": "Learn to build websites with AI, from your first page to your first business."
+  },
+  {
+   "h": "whatis67.fyi",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "What 67 means, where it came from, and why kids keep saying it."
+  },
+  {
+   "h": "whatis67.wtf",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "Two takes. One: the 67 meme explained for confused parents and teachers. Two: it doesn't mean anything, so we tell stories that don't mean anything, and point you to the podcasts that help people fall asleep by talking about nothing."
+  },
+  {
+   "h": "whatisreality.wtf",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Fun and games",
+   "p": "The big question, answered as best we can."
+  },
+  {
+   "h": "whine.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For pro whiners."
+  },
+  {
+   "h": "wholebody.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Body and movement",
+   "p": "The whole body, as one system."
+  },
+  {
+   "h": "wonderful.charity",
+   "tier": "Draft",
+   "live": "live",
+   "c": "Giving and trust",
+   "p": "Wonderful acts of giving, and how to check that a charity is wonderful before you give."
+  },
+  {
+   "h": "workdash.app",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to workdash.life."
+  },
+  {
+   "h": "workdash.life",
+   "tier": "In process",
+   "live": "live",
+   "c": "Our main sites",
+   "p": "A work dashboard in development.",
+   "label": "Work Dashboard",
+   "availability_note": "Listed in a prior snapshot; not reverified for this update"
+  },
+  {
+   "h": "workflowwizard.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "AI agents and business",
+   "p": "Workflow wizardry."
+  },
+  {
+   "h": "worrier.pro",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Pros and personas",
+   "p": "For worriers."
+  },
+  {
+   "h": "youraidash.online",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Our main sites",
+   "p": "Points to personaldash.life."
+  },
+  {
+   "id": "elv8-book",
+   "label": "The Book",
+   "tier": "Partially done",
+   "live": "none",
+   "c": "Projects",
+   "p": "A book series in development. No public edition is linked here."
+  },
+  {
+   "id": "charity-donation-project",
+   "label": "Charity Donation Project",
+   "tier": "Done",
+   "live": "unconfirmed",
+   "c": "Giving and trust",
+   "p": "Marked done as a project. The public destination and ability to donate have not been verified."
+  },
+  {
+   "h": "compensation.best",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Free public tools",
+   "label": "Compensation Best",
+   "p": "Free resources and worksheets for evaluating and negotiating job offers.",
+   "availability_note": "Preview in development; no public launch verified"
+  },
+  {
+   "h": "compensation.monster",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Free public tools",
+   "label": "Compensation Monster",
+   "p": "Free practice scripts and tools for compensation conversations.",
+   "availability_note": "Preview in development; no public launch verified"
+  },
+  {
+   "h": "globaleconomy.pro",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Free public tools",
+   "label": "Global Economy",
+   "p": "A proposed workspace for testing ideas about economic policy.",
+   "availability_note": "Preview in development; no public launch verified"
+  },
+  {
+   "h": "globalwelfare.pro",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Free public tools",
+   "label": "Global Welfare",
+   "p": "A proposed workspace for testing ideas about improving welfare.",
+   "availability_note": "Preview in development; no public launch verified"
+  },
+  {
+   "h": "neverendingstory.dad",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Neverending Story journals",
+   "label": "Neverending Story: Dad",
+   "p": "A fictional family journal from a father’s point of view.",
+   "availability_note": "Public HTTPS not yet verified"
+  },
+  {
+   "h": "neverendingstory.dog",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Neverending Story journals",
+   "label": "Neverending Story: Dog",
+   "p": "A fictional journal from the family dog’s point of view.",
+   "availability_note": "Public HTTPS not yet verified"
+  },
+  {
+   "h": "neverendingstory.fun",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "neverendingstory.life",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "neverendingstory.live",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "neverendingstory.lol",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Neverending Story journals",
+   "label": "Neverending Story: LOL",
+   "p": "A comedy journal about small, fictional moments.",
+   "availability_note": "Public HTTPS not yet verified"
+  },
+  {
+   "h": "neverendingstory.mom",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Neverending Story journals",
+   "label": "Neverending Story: Mom",
+   "p": "A fictional family journal from a mother’s point of view.",
+   "availability_note": "Public HTTPS not yet verified"
+  },
+  {
+   "h": "neverendingstory.monster",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Neverending Story journals",
+   "label": "Neverending Story: Monster",
+   "p": "A fictional diary about a monster trying to do a little good.",
+   "availability_note": "Public HTTPS not yet verified"
+  },
+  {
+   "h": "neverendingstory.quest",
+   "live": "unconfirmed",
+   "tier": "Draft",
+   "c": "Neverending Story journals",
+   "label": "Neverending Story: Quest",
+   "p": "A fictional adventure journal, told one quest at a time.",
+   "availability_note": "Public HTTPS not yet verified"
+  },
+  {
+   "h": "neverendingstory.world",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "neverendingstory.xyz",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "storyneverends.com",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "theneverendingstory.dad",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "theneverendingstory.live",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "theneverendingstory.me",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "theneverendingstory.mom",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "theneverendingstory.world",
+   "live": "unconfirmed",
+   "tier": "Not started",
+   "c": "Story-related domains",
+   "p": "Story-related domain; no launch announced.",
+   "availability_note": "No public site verified"
+  },
+  {
+   "h": "vibecode.gripe",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Website building",
+   "new": true
+  },
+  {
+   "h": "vibecode.kids",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Website building",
+   "new": true,
+   "p": "Teach kids how to vibe code, for free."
+  },
+  {
+   "h": "vibecode.nexus",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Website building",
+   "new": true
+  },
+  {
+   "h": "honeybadger.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "honeybadger.design",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Website building",
+   "new": true,
+   "p": "Held for a possible design studio."
+  },
+  {
+   "h": "aisite.design",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Website building",
+   "new": true
+  },
+  {
+   "h": "couchhuddle.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true,
+   "p": "A dashboard for anyone watching an NFL game: pick your favorite teams and follow along. For people who watch every week, and for people who do not watch football yet and want a way in."
+  },
+  {
+   "h": "spacetime.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "checkmate.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "bogeyman.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "3dprint.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "3dprinting.monster",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Fun and games",
+   "new": true
+  },
+  {
+   "h": "acureforpsychosis.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforindia.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforstarvation.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "thecureforadd.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforadd.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforhumanity.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforsadness.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acurefordepression.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforboredom.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acurefortheusa.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  },
+  {
+   "h": "acureforpoverty.com",
+   "tier": "Not started",
+   "live": "parked",
+   "c": "Elevate humanity",
+   "new": true
+  }
+ ]
 }
