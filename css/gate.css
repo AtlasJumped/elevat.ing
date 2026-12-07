@@ -74,3 +74,7 @@ html.gate-on,html.gate-on body{overflow:hidden}
 .g-cap:focus-visible{outline:3px solid #F0A940;outline-offset:3px}
 .g-small{font-size:.82rem;color:#64748b}
 @media (prefers-reduced-motion:reduce){.g-sphere,.g-spine,.g-shadow{animation:none}.g-dial{transition:none}}
+.g-box .g-dig{position:absolute;inset:0;width:100%;border:0;background:transparent;font:200 4.2rem/1 system-ui,sans-serif;color:#0f172a;cursor:pointer;
+ text-shadow:0 1px 0 #fff,0 6px 14px rgba(29,78,216,.18)}
+.g-dig:focus-visible{outline:3px solid #F0A940;outline-offset:-4px;border-radius:14px}
+.g-box.done .g-dig{color:#1d4ed8}

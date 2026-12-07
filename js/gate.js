@@ -1,11 +1,11 @@
-/* elevat.ing entry gate ("Insert your key"), v1, 2026-12-07.
-   Flow: six puzzle boxes give six letters -> type the key -> short tutorial ->
+/* elevat.ing entry gate ("Insert your key"), v2, 2026-12-07.
+   Flow: a six-part lock (or a typed key) -> short tutorial ->
    free-account choice -> "here is the page you entered from" -> the full site.
-   Honest limits: this runs in the browser, so the key is not a secret to anyone
-   who reads the source, and no account is created (a static site has no server).
+   The key is not in this file: only its salted SHA-256 is. Honest limits: a
+   six-digit key can be brute-forced by anyone who copies the hash; no account
+   is created yet (accounts need a backend).
    Test again: add ?key=reset to the address. */
 (function () {
-  var KEY = 'ASCEND';               // the six letters, in box order
   var STORE = 'elv8.gate.v1';
   var q = location.search;
   function get() { try { return JSON.parse(localStorage.getItem(STORE) || '{}'); } catch (e) { return {}; } }
@@ -22,100 +22,53 @@
   var main = document.getElementById('main'); if (main) main.setAttribute('aria-hidden', 'true');
 
   function el(h) { var d = document.createElement('div'); d.innerHTML = h.trim(); return d.firstChild; }
-  var found = ['', '', '', '', '', ''];
-
+  var HASH = 'cf2b3a15cd1a3c95d4523550a40e5569898c938e87b5c02cf5dd79103f269764';
+  function sha(t) {
+    if (!(window.crypto && crypto.subtle)) return Promise.resolve('');
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode('elv8-gate-v2:' + t)).then(function (b) {
+      return [].map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+    });
+  }
+  var opening = false;
+  function tryKey(v, quiet) {
+    if (opening) return;
+    var m = g.querySelector('#g-msg');
+    sha(v).then(function (h) {
+      if (h === HASH) { opening = true; m.className = 'g-msg ok'; m.textContent = 'The key fits.'; g.querySelectorAll('.g-box').forEach(function (x) { x.classList.add('done'); }); setTimeout(function () { tutorial(0); }, 900); }
+      else if (!quiet) { m.className = 'g-msg'; m.textContent = 'That key does not fit.'; }
+    });
+  }
   function screenKey() {
     g.innerHTML =
       '<div class="g-wrap">' +
       '<div class="g-hero" aria-hidden="true"><div class="g-sphere"></div><div class="g-spine">' + '<i></i>'.repeat(9) + '</div><div class="g-shadow"></div></div>' +
       '<h1 id="g-title">Insert your key</h1>' +
-      '<p class="g-sub">Six locks. Each one gives up a letter.</p>' +
-      '<div class="g-grid" id="g-grid"></div>' +
-      '<form class="g-key" id="g-form" autocomplete="off"><label for="g-in" class="g-small" style="flex-basis:100%">Your key</label>' +
-      '<input id="g-in" maxlength="12" spellcheck="false" autocapitalize="characters" aria-describedby="g-msg">' +
+      '<p class="g-sub">&nbsp;</p>' +
+      '<div class="g-grid" id="g-grid" role="group" aria-label="Six-part lock"></div>' +
+      '<form class="g-key" id="g-form" autocomplete="off"><label for="g-in" class="g-small" style="flex-basis:100%">Or type your key</label>' +
+      '<input id="g-in" maxlength="12" inputmode="numeric" spellcheck="false" aria-describedby="g-msg">' +
       '<button class="g-btn" type="submit">Enter</button></form>' +
       '<div class="g-msg" id="g-msg" aria-live="polite"></div>' +
       '</div>';
-    var grid = g.querySelector('#g-grid');
-    var boxes = [orb, spine, well, dial, tiles, hold];
-    boxes.forEach(function (make, i) {
-      var b = el('<div class="g-box" data-i="' + i + '"><span class="g-n">' + (i + 1) + '</span><span class="g-glyph" aria-live="polite"></span></div>');
+    var grid = g.querySelector('#g-grid'), vals = [0, 0, 0, 0, 0, 0];
+    vals.forEach(function (_, i) {
+      var b = el('<div class="g-box"><button class="g-dig" aria-label="Part ' + (i + 1) + ', 0. Tap or press up to change.">0</button></div>');
+      var d = b.querySelector('button');
+      function set(n) { vals[i] = (n + 10) % 10; d.textContent = vals[i]; d.setAttribute('aria-label', 'Part ' + (i + 1) + ', ' + vals[i] + '. Tap or press up to change.'); tryKey(vals.join(''), true); }
+      d.addEventListener('click', function () { set(vals[i] + 1); });
+      d.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowUp') { e.preventDefault(); set(vals[i] + 1); }
+        if (e.key === 'ArrowDown') { e.preventDefault(); set(vals[i] - 1); }
+        if (/^[0-9]$/.test(e.key)) { e.preventDefault(); set(+e.key); var nx = grid.querySelectorAll('.g-dig')[i + 1]; if (nx) nx.focus(); }
+      });
       grid.appendChild(b);
-      make(b, function () { solve(b, i); });
     });
     g.querySelector('#g-form').addEventListener('submit', function (e) {
       e.preventDefault();
-      var v = g.querySelector('#g-in').value.replace(/\s+/g, '').toUpperCase();
-      var m = g.querySelector('#g-msg');
-      if (v === KEY) { m.className = 'g-msg ok'; m.textContent = 'The key fits.'; setTimeout(function () { tutorial(0); }, 500); }
-      else { m.className = 'g-msg'; m.textContent = v ? 'That key does not fit. The six boxes hold the letters.' : 'Type your key first.'; }
+      var v = g.querySelector('#g-in').value.replace(/\s+/g, '');
+      if (!v) { var m = g.querySelector('#g-msg'); m.className = 'g-msg'; m.textContent = 'Type your key first.'; return; }
+      tryKey(v, false);
     });
-  }
-  function solve(b, i) {
-    if (b.classList.contains('done')) return;
-    b.classList.add('done'); found[i] = KEY[i];
-    b.querySelector('.g-glyph').textContent = KEY[i];
-    var m = g.querySelector('#g-msg'); m.className = 'g-msg ok';
-    var n = found.filter(Boolean).length;
-    m.textContent = n === 6 ? 'All six letters are yours. Read them in order.' : n + ' of 6 letters found.';
-  }
-
-  /* 1: tap the glass three times */
-  function orb(b, ok) {
-    var o = el('<button class="g-orb" aria-label="Glass sphere"></button>'), c = 0; b.appendChild(o);
-    o.addEventListener('click', function () { c++; o.dataset.c = c; if (c >= 3) ok(); });
-  }
-  /* 2: light the spine from the bottom up */
-  function spine(b, ok) {
-    var v = el('<div class="g-vert"></div>'), next = 0;
-    for (var k = 0; k < 5; k++) (function (k) {
-      var d = el('<button aria-label="Vertebra ' + (k + 1) + ' from the bottom"></button>');
-      d.addEventListener('click', function () {
-        if (k === next) { d.classList.add('lit'); next++; if (next === 5) ok(); }
-        else { next = 0; v.querySelectorAll('button').forEach(function (x) { x.classList.remove('lit'); }); }
-      });
-      v.appendChild(d);
-    })(k);
-    b.appendChild(v);
-  }
-  /* 3: scroll all the way down, then all the way back up */
-  function well(b, ok) {
-    var w = el('<div class="g-well" tabindex="0" aria-label="Scrolling well"><div>the bottom</div></div>'), down = false; b.appendChild(w);
-    w.addEventListener('scroll', function () {
-      if (w.scrollTop + w.clientHeight >= w.scrollHeight - 4) down = true;
-      if (down && w.scrollTop <= 2) ok();
-    });
-  }
-  /* 4: turn the dial one full turn */
-  function dial(b, ok) {
-    var d = el('<button class="g-dial" aria-label="Dial" style="transform:rotate(180deg)"></button>'), a = 180;
-    b.appendChild(el('<span class="g-star" aria-hidden="true">✦</span>')); b.appendChild(d);
-    d.addEventListener('click', function () { a += 45; d.style.transform = 'rotate(' + a + 'deg)'; if (a % 360 === 0) ok(); });
-  }
-  /* 5: light a cross */
-  function tiles(b, ok) {
-    var t = el('<div class="g-tiles"></div>'), want = [0, 1, 0, 1, 1, 1, 0, 1, 0];
-    for (var k = 0; k < 9; k++) (function (k) {
-      var s = el('<button aria-pressed="false" aria-label="Tile ' + (k + 1) + '"></button>');
-      s.addEventListener('click', function () {
-        s.classList.toggle('on'); s.setAttribute('aria-pressed', s.classList.contains('on'));
-        var cur = [].map.call(t.children, function (x) { return x.classList.contains('on') ? 1 : 0; });
-        if (cur.join() === want.join()) ok();
-      });
-      t.appendChild(s);
-    })(k);
-    b.appendChild(t); b.appendChild(el('<span class="g-hint">a cross</span>'));
-  }
-  /* 6: press and hold for two seconds */
-  function hold(b, ok) {
-    var h = el('<button class="g-hold" aria-label="Press and hold"><svg viewBox="0 0 78 78" aria-hidden="true"><circle cx="39" cy="39" r="36"/></svg></button>');
-    var c = h.querySelector('circle'), t0 = 0, raf = 0; b.appendChild(h);
-    function tick() { var p = Math.min(1, (Date.now() - t0) / 2000); c.style.strokeDashoffset = 226 * (1 - p); if (p >= 1) { ok(); return; } raf = requestAnimationFrame(tick); }
-    function start(e) { e.preventDefault(); t0 = Date.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); }
-    function stop() { cancelAnimationFrame(raf); if (!b.classList.contains('done')) c.style.strokeDashoffset = 226; }
-    h.addEventListener('pointerdown', start); h.addEventListener('pointerup', stop); h.addEventListener('pointerleave', stop);
-    h.addEventListener('keydown', function (e) { if ((e.key === ' ' || e.key === 'Enter') && !t0) start(e); });
-    h.addEventListener('keyup', function () { t0 = 0; stop(); });
   }
 
   var STEPS = [
