@@ -321,7 +321,10 @@
     if (!s.info) overlay(infoStep); else overlay(missionStep);
   }
   [].forEach.call(doc.querySelectorAll("[data-fv-open]"), function (a) { a.addEventListener("click", function (e) { e.preventDefault(); firstVisit(true); }); });
-  if (doc.getElementById("missions") && !/[?&]nofv\b/.test(location.search)) setTimeout(function () { firstVisit(false); }, 600);
+  if (doc.getElementById("missions") && !/[?&]nofv\b/.test(location.search)) {
+    var fvGo = function () { setTimeout(function () { firstVisit(false); }, 600); };
+    if (doc.getElementById("gate")) window.addEventListener("elv8:gate-done", fvGo, { once: true }); else fvGo();
+  }
 
   /* ---------- the vision, as a short animation ---------- */
   var pl = doc.getElementById("player");
