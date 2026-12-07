@@ -49,7 +49,10 @@
     R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
     R.setClearColor(0xffffff, 1);
     cv = R.domElement; cv.className = 'g-cv'; cv.tabIndex = 0; cv.setAttribute('aria-label', 'Three glass spheres, each holding a tensegrity');
-    g.innerHTML = '<div class="g-mark">Insert your key</div>';
+    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'elevat.ing'];
+    var here = location.hostname.replace(/^www\./, '');
+    g.innerHTML = '<div class="g-mark">Insert your key</div><nav class="g-sites" aria-label="Doorways">' +
+      SITES.map(function (h) { return '<a href="https://' + h + '/"' + (h === here ? ' aria-current="page"' : '') + '>' + h + '</a>'; }).join('') + '</nav>';
     g.appendChild(cv);
     var S = new T.Scene(), C = new T.PerspectiveCamera(36, 1, 0.1, 200);
     S.add(new T.HemisphereLight(0xffffff, 0xdbe4f3, 0.9));
@@ -213,7 +216,7 @@
     var ring = new T.Mesh(new T.RingGeometry(0.9, 1, 96), new T.MeshBasicMaterial({ color: 0x60a5fa, transparent: true, opacity: 0, side: T.DoubleSide, depthWrite: false }));
     var flash = new T.Mesh(new T.SphereGeometry(1, 32, 24), new T.MeshBasicMaterial({ color: 0x7fb2ff, transparent: true, opacity: 0, depthWrite: false }));
     S.add(ring); S.add(ring2); S.add(flash); ring.visible = ring2.visible = flash.visible = false;
-    var white = new T.Color(0xffffff), night = new T.Color(0x070d1f), bg = new T.Color(), mark = g.querySelector('.g-mark');
+    var white = new T.Color(0xffffff), night = new T.Color(0x070d1f), bg = new T.Color(), mark = g.querySelector('.g-mark'), nav = g.querySelector('.g-sites');
     var boomed = false;
     function unlock() {
       done = true; unlockT = performance.now(); drag = null;
@@ -297,7 +300,7 @@
       eg.attributes.position.needsUpdate = true; eg.attributes.color.needsUpdate = true;
       if (done) {
         var dk = e < 1.55 ? ease((e - 1.0) / 0.55) : 1 - ease((e - 2.4) / 0.8);
-        R.setClearColor(bg.copy(white).lerp(night, dk), 1); if (mark) mark.style.opacity = Math.max(0, 1 - e * 2);
+        R.setClearColor(bg.copy(white).lerp(night, dk), 1); if (mark) mark.style.opacity = Math.max(0, 1 - e * 2); if (nav) { nav.style.opacity = Math.max(0, 1 - e * 2); nav.style.pointerEvents = 'none'; }
         units.forEach(function (U) { U.cmat.emissive.setHex(0x38bdf8); });
       }
       if (done && e > 3.0) cv.style.opacity = Math.max(0, 1 - (e - 3.0) / 0.5);
