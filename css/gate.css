@@ -78,3 +78,8 @@ html.gate-on,html.gate-on body{overflow:hidden}
  text-shadow:0 1px 0 #fff,0 6px 14px rgba(29,78,216,.18)}
 .g-dig:focus-visible{outline:3px solid #F0A940;outline-offset:-4px;border-radius:14px}
 .g-box.done .g-dig{color:#1d4ed8}
+/* v3: full-screen 3D gate */
+#gate.g-full{overflow:hidden}
+#gate .g-cv{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none;outline:none;transition:opacity .3s}
+#gate .g-cv:focus-visible{box-shadow:inset 0 0 0 3px #F0A940}
+#gate .g-mark{position:absolute;left:0;right:0;top:5vh;text-align:center;font:300 .8rem/1 system-ui,sans-serif;letter-spacing:.6em;text-transform:uppercase;color:#94a3b8;opacity:.55;pointer-events:none;z-index:1}
