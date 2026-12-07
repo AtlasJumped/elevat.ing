@@ -49,11 +49,32 @@
     R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
     R.setClearColor(0xffffff, 1);
     cv = R.domElement; cv.className = 'g-cv'; cv.tabIndex = 0; cv.setAttribute('aria-label', 'Three glass spheres, each holding a tensegrity');
-    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'elevat.ing'];
+    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'funsies.fun', 'honeybadger.monster', 'elevat.ing'];
     var here = location.hostname.replace(/^www\./, '');
-    g.innerHTML = '<div class="g-mark">Insert your key</div><nav class="g-sites" aria-label="Doorways">' +
+    g.innerHTML = '<h1 class="g-mark" aria-label="Insert your key"><span class="g-txt" aria-hidden="true"></span><i class="g-line"></i></h1><nav class="g-sites" aria-label="Doorways">' +
       SITES.map(function (h) { return '<a href="https://' + h + '/"' + (h === here ? ' aria-current="page"' : '') + '>' + h + '</a>'; }).join('') + '</nav>';
     g.appendChild(cv);
+    (function title() {
+      var el = g.querySelector('.g-txt'), PH = ['INSERT YOUR KEY', 'ENTER YOUR KEY'], GL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/\\<>[]{}=+*#', pi = 0;
+      if (reduce) { el.textContent = PH[0]; return; }
+      function decode(to, from) {
+        var n = Math.max(to.length, from.length), t0 = performance.now(), dur = 900 + n * 45;
+        (function tick(now) {
+          if (!el.isConnected) return;
+          var p = (now - t0) / dur, out = '';
+          for (var i = 0; i < n; i++) {
+            var lock = (i / n) * 0.75 + 0.2, c = to[i] || '';
+            if (p >= lock) out += '<b>' + (c === ' ' ? '&nbsp;' : c) + '</b>';
+            else if (p >= lock - 0.35 && c !== ' ' && c) out += '<em>' + GL[(Math.random() * GL.length) | 0] + '</em>';
+            else out += '<em class="o">' + ((from[i] && from[i] !== ' ') ? from[i] : '&nbsp;') + '</em>';
+          }
+          el.innerHTML = out;
+          if (p < 1) requestAnimationFrame(tick); else el.innerHTML = to.split('').map(function (c) { return '<b>' + (c === ' ' ? '&nbsp;' : c) + '</b>'; }).join('');
+        })(t0);
+      }
+      decode(PH[0], '');
+      setInterval(function () { if (!el.isConnected) return; var from = PH[pi]; pi = 1 - pi; decode(PH[pi], from); }, 7000);
+    })();
     var S = new T.Scene(), C = new T.PerspectiveCamera(36, 1, 0.1, 200);
     S.add(new T.HemisphereLight(0xffffff, 0xdbe4f3, 0.9));
     var dl = new T.DirectionalLight(0xffffff, 0.9); dl.position.set(3, 5, 4); S.add(dl);
@@ -206,8 +227,15 @@
       var w = innerWidth, h = innerHeight; R.setSize(w, h); C.aspect = w / h; portrait = w < h * 0.9;
       var gap = 4.7;
       units.forEach(function (U, n) { U.home.set(portrait ? 0 : (n - 1) * gap, portrait ? (1 - n) * gap : 0, 0); if (!done) U.rig.position.copy(U.home); });
-      var half = Math.tan(T.MathUtils.degToRad(C.fov / 2)), need = portrait ? (gap + 2.6) / half : (gap + 2.4) / (half * C.aspect);
-      C.position.set(0, portrait ? 0 : 0.4, Math.max(8, need)); C.lookAt(0, 0, 0); C.updateProjectionMatrix();
+      // fit the three spheres into the band between the title and the doorway links
+      var mk = g.querySelector('.g-mark'), nv = g.querySelector('.g-sites');
+      var top = mk ? mk.getBoundingClientRect().bottom + 14 : h * 0.12, bot = nv ? nv.getBoundingClientRect().top - 10 : h * 0.88;
+      if (bot - top < h * 0.3) { top = h * 0.12; bot = h * 0.85; }
+      var band = bot - top, tn = Math.tan(T.MathUtils.degToRad(C.fov / 2));
+      var spanY = portrait ? 2 * gap + 4.9 : 4.9, spanX = portrait ? 4.4 : 2 * gap + 4.4;
+      var z = Math.max(spanY * h / (band * 2 * tn), spanX / (2 * tn * C.aspect) * 1.06, 8);
+      var Hw = 2 * z * tn, cy = ((top + bot) / 2 - h / 2) / h * Hw - (portrait ? 0 : 0) + 0.25;
+      C.position.set(0, cy, z); C.lookAt(0, cy, 0); C.updateProjectionMatrix();
     }
     addEventListener('resize', resize); resize();
 
