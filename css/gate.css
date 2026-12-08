@@ -247,3 +247,4 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.t-parents .g-kicker,#gate.t-parents .g-keybox b,#gate.t-parents .g-arrows{color:#be185d!important}
 #gate.t-story .g-kicker,#gate.t-story .g-keybox b,#gate.t-story .g-arrows{color:#6d28d9!important}
 #gate.t-joy .g-kicker,#gate.t-joy .g-keybox b,#gate.t-joy .g-arrows{color:#c2410c!important}
+#gate .g-bg{position:absolute;inset:0;pointer-events:none;z-index:2}
