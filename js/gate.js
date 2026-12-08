@@ -49,11 +49,12 @@
     R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
     R.setClearColor(0xffffff, 1);
     cv = R.domElement; cv.className = 'g-cv'; cv.tabIndex = 0; cv.setAttribute('aria-label', 'Three glass spheres, each holding a tensegrity');
-    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'funsies.fun', 'honeybadger.monster', 'elevat.ing'];
+    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'funsies.fun', 'honeybadger.monster', 'underthebed.monster', 'dadjoke.pro', 'dragonrid.ing', 'maincharacter.quest', 'bedtime.monster', 'existential.help', 'grubbing.money', '3dprinting.monster', 'elevat.ing'];
     var here = location.hostname.replace(/^www\./, '');
     g.innerHTML = '<h1 class="g-mark" aria-label="Insert your key"><span class="g-txt" aria-hidden="true"></span><i class="g-line"></i></h1><nav class="g-sites" aria-label="Doorways">' +
       SITES.map(function (h) { return '<a href="https://' + h + '/"' + (h === here ? ' aria-current="page"' : '') + '>' + h + '</a>'; }).join('') + '</nav>';
     g.appendChild(cv);
+    var cur = g.querySelector('.g-sites [aria-current]'); if (cur && cur.parentNode.scrollWidth > cur.parentNode.clientWidth) cur.parentNode.scrollLeft = cur.offsetLeft - cur.parentNode.clientWidth / 2 + cur.offsetWidth / 2;
     (function title() {
       var el = g.querySelector('.g-txt'), PH = ['INSERT YOUR KEY', 'ENTER YOUR KEY'], GL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/\\<>[]{}=+*#', pi = 0;
       if (reduce) { el.textContent = PH[0]; return; }
