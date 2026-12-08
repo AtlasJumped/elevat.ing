@@ -194,3 +194,23 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.g-night .g-snake a.gold.v13{color:#fcd34d}
 #gate.g-night .g-tool{background:rgba(15,23,42,.85);color:#e2e8f0;border-color:#334155}
 #gate.g-night .g-tool[aria-pressed="true"]{background:#1d4ed8;border-color:#1d4ed8}
+/* v14.1: four corner menus */
+#gate .g-cw{position:absolute;z-index:6;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+#gate .g-cw.tl{top:max(3.5vh,14px);left:16px}#gate .g-cw.tr{top:max(3.5vh,14px);right:16px;align-items:flex-end}
+#gate .g-cw.bl{bottom:max(2vh,10px);left:16px;flex-direction:column-reverse}#gate .g-cw.br{bottom:max(2vh,10px);right:16px;flex-direction:column-reverse;align-items:flex-end}
+#gate .g-cw .g-tool{position:static}
+#gate .g-corner{position:relative}
+#gate .g-corner[aria-expanded="true"]{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.18),0 6px 20px rgba(15,23,42,.08)}
+#gate .g-corner .g-on{position:absolute;top:4px;right:6px;width:7px;height:7px;border-radius:50%;background:#1d4ed8;display:none}
+#gate .g-cw.on .g-corner .g-on{display:block}
+#gate .g-cw.got .g-corner{transform:scale(1.12);border-color:#f59e0b}
+#gate .g-menu{display:flex;flex-direction:column;gap:2px;padding:6px;min-width:168px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 12px 32px rgba(15,23,42,.14)}
+#gate .g-menu[hidden]{display:none}
+#gate .g-menu .g-tool{width:100%;justify-content:flex-start;background:transparent;border:0;box-shadow:none;border-radius:10px;padding:10px 12px;font-size:.88rem;-webkit-backdrop-filter:none;backdrop-filter:none}
+#gate .g-menu .g-tool:hover{background:#eff6ff;transform:none}
+#gate .g-menu .g-tool[aria-pressed="true"]{background:#1d4ed8;color:#fff}
+#gate .g-cw .g-tool span{display:inline!important}
+@media (max-width:700px){#gate .g-cw .g-corner{padding:10px 14px 10px 11px}#gate .g-cw.tl,#gate .g-cw.tr{top:12px}#gate .g-cw.tl,#gate .g-cw.bl{left:10px}#gate .g-cw.tr,#gate .g-cw.br{right:10px}}
+#gate.g-night .g-menu{background:#0f172a;border-color:#334155}
+#gate.g-night .g-menu .g-tool{color:#e2e8f0}
+#gate.g-night .g-menu .g-tool:hover{background:#1e293b}

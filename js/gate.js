@@ -8,7 +8,7 @@
 (function () {
   var STORE = 'elv8.gate.v1';
   var ME = document.currentScript, ROWS = (ME && ME.getAttribute('data-layout') === 'rows') || /[?&]rows\b/.test(location.search);
-  var HASH = '729e1f269f9300775419fa304be1f440ce83bec42a1d42547beb57db47581760';
+  var HASH = '906a3b732a4380f6793e208b659a73f5d79e024ce8f39d8e3139b47c3dd56010';
   var THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
   var q = location.search;
   function get() { try { return JSON.parse(localStorage.getItem(STORE) || '{}'); } catch (e) { return {}; } }
@@ -186,7 +186,7 @@
     var buf = [], done = false, unlockT = 0;
     function token(t) {
       if (done) return;
-      buf.push(t); if (buf.length > 6) buf.shift();
+      buf.push(t); if (buf.length > 8) buf.shift();
       sha(buf.join(',')).then(function (h) { if (h === HASH && !done) unlock(); });
     }
     function others(u) { return units.filter(function (x) { return x.i !== u; }); }
