@@ -142,3 +142,20 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.t-careers{background:linear-gradient(rgba(13,148,136,.055) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,rgba(13,148,136,.055) 1px,transparent 1px) 0 0/34px 34px,radial-gradient(circle at 50% 110%,rgba(20,184,166,.12),transparent 55%),#f9fcfc}
 #gate.t-parents{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23e11d48' fill-opacity='.06'%3E%3Cpath d='M30 44c-8-6-14-11-14-18a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 7-6 12-14 18Z'/%3E%3Cpath d='M90 104c-6-4.5-10-8-10-13a5 5 0 0 1 10-1.5 5 5 0 0 1 10 1.5c0 5-4 8.5-10 13Z'/%3E%3C/g%3E%3C/svg%3E") 0 0/120px 120px repeat,radial-gradient(circle at 18% 8%,#fff1f2,transparent 42%),radial-gradient(circle at 86% 92%,#fef3c7,transparent 46%),#fffdfa}
 #gate.t-story{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='%237c3aed' fill-opacity='.10'%3E%3Cpath d='M30 20l2.5 7.5L40 30l-7.5 2.5L30 40l-2.5-7.5L20 30l7.5-2.5Z'/%3E%3Cpath d='M112 70l1.6 4.4L118 76l-4.4 1.6L112 82l-1.6-4.4L106 76l4.4-1.6Z'/%3E%3Ccircle cx='70' cy='128' r='1.6'/%3E%3Ccircle cx='140' cy='22' r='1.2'/%3E%3Ccircle cx='54' cy='84' r='1'/%3E%3C/g%3E%3C/svg%3E") 0 0/160px 160px repeat,radial-gradient(circle at 50% -10%,rgba(124,58,237,.10),transparent 55%),radial-gradient(circle at 10% 100%,rgba(250,204,21,.08),transparent 45%),#fdfbf6}
+/* v13: gold letters only (no pill), lighter dashboard over the live scene */
+#gate .g-row a.gold.v13{background:none;box-shadow:none;color:#b7791f;font-weight:700;text-shadow:0 0 14px rgba(250,204,21,.35)}
+#gate .g-row a.gold.v13:hover{background:#fffbeb;color:#92400e}
+#gate .g-row a.gold.v13[aria-current]{background:#1d4ed8;color:#fcd34d;text-shadow:0 0 10px rgba(252,211,77,.5)}
+#gate .g-modal.v13{background:rgba(255,255,255,.12);-webkit-backdrop-filter:none;backdrop-filter:none}
+#gate .g-dash{max-width:460px;text-align:left;padding:26px 26px 16px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+#gate .g-dash h2{font-size:1.35rem;line-height:1.25;margin:2px 0 14px}
+#gate .g-kicker{margin:0;font:600 .72rem/1 ui-monospace,Menlo,monospace;letter-spacing:.28em;text-transform:uppercase;color:#1d4ed8}
+#gate .g-mission{padding:12px 14px;border-radius:12px;background:#f8fafc;border:1px solid #e2e8f0;margin:0 0 16px}
+#gate .g-mission b{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#475569}
+#gate .g-mission p{margin:6px 0 0;color:#1e293b}
+#gate .g-notify label{display:block;font-weight:600;font-size:.92rem;margin:0 0 8px;color:#0f172a}
+#gate .g-nrow{display:flex;gap:8px;flex-wrap:wrap}
+#gate .g-nrow input{flex:1 1 200px;font:inherit;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px}
+#gate .g-nrow input:focus{outline:3px solid #F0A940;outline-offset:1px;border-color:#1d4ed8}
+#gate .g-nmsg{min-height:1.3em;font-size:.86rem;margin:8px 0 0}
+#gate .g-nmsg.ok{color:#15803d}#gate .g-nmsg.bad{color:#b91c1c}
