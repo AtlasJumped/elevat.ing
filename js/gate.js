@@ -7,6 +7,7 @@
    Start over: add ?key=reset to the address. */
 (function () {
   var STORE = 'elv8.gate.v1';
+  var ME = document.currentScript, ROWS = (ME && ME.getAttribute('data-layout') === 'rows') || /[?&]rows\b/.test(location.search);
   var HASH = '729e1f269f9300775419fa304be1f440ce83bec42a1d42547beb57db47581760';
   var THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
   var q = location.search;
@@ -51,11 +52,19 @@
     cv = R.domElement; cv.className = 'g-cv'; cv.tabIndex = 0; cv.setAttribute('aria-label', 'Three glass spheres, each holding a tensegrity');
     var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'universemodel.ai', 'funsies.fun', 'fennsma.sh', 'honeybadger.monster', 'underthebed.monster', 'bedtime.monster', '3dprinting.monster', 'dadjoke.pro', 'chee.to', 'dragonrid.ing', 'dreamweav.ing', 'discombobulat.ing', 'mindru.sh', 'maincharacter.quest', 'sidecharacter.pro', 'existential.help', 'grubbing.money', 'cheapdate.live', 'couchhuddle.com', 'couchadvice.pro', 'timehacker.pro', 'digitalartist.pro', 'dogtrainer.pro', 'mobilitycoach.pro', 'posturecoach.pro', 'eli5.fitness', 'promptdesigner.pro', 'sitebuild.ing', 'aihir.ing', 'claudebomb.com', 'endgame.life', 'freeforever.pro', 'humanity.beauty', 'humanity.feedback', 'humanity.support', 'grandkids.life', '65plus.help', 'finalwishes.help', 'elevat.ing'];
     var here = location.hostname.replace(/^www\./, '');
-    g.innerHTML = '<h1 class="g-mark" aria-label="Insert your key"><span class="g-txt" aria-hidden="true"></span><i class="g-line"></i></h1><nav class="g-sites" aria-label="Doorways">' +
-      SITES.map(function (h) { return '<a href="https://' + h + '/"' + (h === here ? ' aria-current="page"' : '') + '>' + h + '</a>'; }).join('') + '</nav>';
+    function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = (Math.random() * (i + 1)) | 0, t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    function links(list, hide) { return list.map(function (h) { return '<a href="https://' + h + '/"' + (h === here ? ' aria-current="page"' : '') + (hide ? ' tabindex="-1" aria-hidden="true"' : '') + '>' + h + '</a>'; }).join(''); }
+    var TITLE = '<h1 class="g-mark" aria-label="Insert your key"><span class="g-txt" aria-hidden="true"></span><i class="g-line"></i></h1>';
+    if (ROWS) {
+      var rowHtml = function (i) { var l = shuffle(SITES); return '<nav class="g-row' + (i % 2 ? ' rev' : '') + '" aria-label="Doorways ' + (i + 1) + '"><div class="g-track" style="animation-duration:' + (150 + i * 17) + 's">' + links(l) + links(l, true) + '</div></nav>'; };
+      g.innerHTML = '<div class="g-stack">' + TITLE + rowHtml(0) + '<div class="g-slot"></div>' + rowHtml(1) + '<div class="g-slot"></div>' + rowHtml(2) + '<div class="g-slot"></div>' + rowHtml(3) + '</div>';
+    } else {
+      g.innerHTML = TITLE + '<nav class="g-sites" aria-label="Doorways">' + links(shuffle(SITES)) + '</nav>';
+    }
     g.appendChild(cv);
     (function drift() {
-      var nv = g.querySelector('.g-sites'), cur = nv.querySelector('[aria-current]'), dir = 1, hold = false, last = 0;
+      var nv = g.querySelector('.g-sites'); if (!nv) return;
+      var cur = nv.querySelector('[aria-current]'), dir = 1, hold = false, last = 0;
       if (cur) nv.scrollLeft = cur.offsetLeft - nv.clientWidth / 2 + cur.offsetWidth / 2;
       ['pointerenter', 'pointerdown', 'focusin', 'touchstart'].forEach(function (ev) { nv.addEventListener(ev, function () { hold = true; }, { passive: true }); });
       nv.addEventListener('pointerleave', function () { hold = false; });
@@ -70,10 +79,16 @@
       })(0);
     })();
     (function title() {
-      var el = g.querySelector('.g-txt'), PH = ['INSERT YOUR KEY', 'ENTER YOUR KEY'], GL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/\\<>[]{}=+*#', pi = 0;
-      if (reduce) { el.textContent = PH[0]; return; }
-      function decode(to, from) {
-        var n = Math.max(to.length, from.length), t0 = performance.now(), dur = 900 + n * 45;
+      var el = g.querySelector('.g-txt'), EN = 'INSERT YOUR KEY';
+      var LANG = ['INSERTA TU LLAVE', 'INSÉREZ VOTRE CLÉ', 'SCHLÜSSEL EINSTECKEN', 'INSERISCI LA CHIAVE', 'INSIRA SUA CHAVE', 'STEEK JE SLEUTEL IN',
+        'WŁÓŻ SWÓJ KLUCZ', 'ANAHTARINI TAK', 'INGIZA UFUNGUO WAKO', 'INSERE CLAVEM TUAM', 'ВСТАВЬТЕ КЛЮЧ', 'ΒΑΛΤΕ ΤΟ ΚΛΕΙΔΙ',
+        '鍵を差し込んで', '插入你的钥匙', '열쇠를 넣으세요', 'ใส่กุญแจของคุณ', 'अपनी चाबी डालें', 'أدخل مفتاحك', 'הכנס את המפתח', 'CẮM CHÌA KHÓA VÀO'];
+      var GL = Array.from('ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#*+=<>/ДЖЛФЯΣΩΛΞあカキス鍵門ㄱㅂ가나ก'), RTL = /[֐-ࣿ]/;
+      if (reduce) { el.textContent = EN; return; }
+      function fit() { el.style.transform = ''; var mw = Math.min(innerWidth - 24, 1100), sw = el.scrollWidth; if (sw > mw) el.style.transform = 'scale(' + (mw / sw).toFixed(3) + ')'; }
+      function decode(toS, fromS) {
+        var to = Array.from(toS), from = Array.from(fromS), n = Math.max(to.length, from.length), t0 = performance.now(), dur = 900 + n * 45;
+        el.dir = RTL.test(toS) ? 'rtl' : 'ltr';
         (function tick(now) {
           if (!el.isConnected) return;
           var p = (now - t0) / dur, out = '';
@@ -83,12 +98,15 @@
             else if (p >= lock - 0.35 && c !== ' ' && c) out += '<em>' + GL[(Math.random() * GL.length) | 0] + '</em>';
             else out += '<em class="o">' + ((from[i] && from[i] !== ' ') ? from[i] : '&nbsp;') + '</em>';
           }
-          el.innerHTML = out;
-          if (p < 1) requestAnimationFrame(tick); else el.innerHTML = to.split('').map(function (c) { return '<b>' + (c === ' ' ? '&nbsp;' : c) + '</b>'; }).join('');
+          if (p < 1) { el.innerHTML = out; fit(); requestAnimationFrame(tick); }
+          else { el.innerHTML = '<b>' + toS.replace(/ /g, '&nbsp;') + '</b>'; fit(); }
         })(t0);
       }
-      decode(PH[0], '');
-      setInterval(function () { if (!el.isConnected) return; var from = PH[pi]; pi = 1 - pi; decode(PH[pi], from); }, 7000);
+      var cur = EN, k = 0, bag = [];
+      function next() { k++; if (k % 4 === 0) return EN; if (!bag.length) bag = LANG.slice().sort(function () { return Math.random() - 0.5; }); var x = bag.pop(); return x === cur ? next() : x; }
+      decode(EN, '');
+      setInterval(function () { if (!el.isConnected) return; var nx = next(); decode(nx, cur); cur = nx; }, 4500);
+      addEventListener('resize', fit);
     })();
     var S = new T.Scene(), C = new T.PerspectiveCamera(36, 1, 0.1, 200);
     S.add(new T.HemisphereLight(0xffffff, 0xdbe4f3, 0.9));
@@ -240,6 +258,17 @@
     var portrait = false;
     function resize() {
       var w = innerWidth, h = innerHeight; R.setSize(w, h); C.aspect = w / h; portrait = w < h * 0.9;
+      if (ROWS) {
+        var tnr = Math.tan(T.MathUtils.degToRad(C.fov / 2)), zr = 16, Hr = 2 * zr * tnr, slots = g.querySelectorAll('.g-slot');
+        units.forEach(function (U, n) {
+          var r = slots[n].getBoundingClientRect(), py = r.top + r.height / 2, px = r.left + r.width / 2;
+          var rad = Math.min(r.height * 0.47, r.width * 0.42) / h * Hr, k = rad / 2.05;
+          U.k = k; U.rig.scale.setScalar(k); U.shadow.visible = false;
+          U.home.set((px / w - 0.5) * Hr * C.aspect, (0.5 - py / h) * Hr, 0); if (!done) U.rig.position.copy(U.home);
+        });
+        C.position.set(0, 0, zr); C.lookAt(0, 0, 0); C.updateProjectionMatrix();
+        return;
+      }
       var gap = 4.7;
       units.forEach(function (U, n) { U.home.set(portrait ? 0 : (n - 1) * gap, portrait ? (1 - n) * gap : 0, 0); if (!done) U.rig.position.copy(U.home); });
       // fit the three spheres into the band between the title and the doorway links
@@ -259,7 +288,7 @@
     var ring = new T.Mesh(new T.RingGeometry(0.9, 1, 96), new T.MeshBasicMaterial({ color: 0x60a5fa, transparent: true, opacity: 0, side: T.DoubleSide, depthWrite: false }));
     var flash = new T.Mesh(new T.SphereGeometry(1, 32, 24), new T.MeshBasicMaterial({ color: 0x7fb2ff, transparent: true, opacity: 0, depthWrite: false }));
     S.add(ring); S.add(ring2); S.add(flash); ring.visible = ring2.visible = flash.visible = false;
-    var white = new T.Color(0xffffff), night = new T.Color(0x070d1f), bg = new T.Color(), mark = g.querySelector('.g-mark'), nav = g.querySelector('.g-sites');
+    var white = new T.Color(0xffffff), night = new T.Color(0x070d1f), bg = new T.Color(), mark = g.querySelector('.g-mark'), nav = g.querySelector('.g-sites') || g.querySelector('.g-stack');
     var boomed = false;
     function unlock() {
       done = true; unlockT = performance.now(); drag = null;
@@ -343,7 +372,7 @@
       eg.attributes.position.needsUpdate = true; eg.attributes.color.needsUpdate = true;
       if (done) {
         var dk = e < 1.55 ? ease((e - 1.0) / 0.55) : 1 - ease((e - 2.4) / 0.8);
-        R.setClearColor(bg.copy(white).lerp(night, dk), 1); if (mark) mark.style.opacity = Math.max(0, 1 - e * 2); if (nav) { nav.style.opacity = Math.max(0, 1 - e * 2); nav.style.pointerEvents = 'none'; }
+        R.setClearColor(bg.copy(white).lerp(night, dk), 1); if (mark) mark.style.opacity = Math.max(0, 1 - e * 2); if (nav) { nav.querySelectorAll('.g-row,.g-sites').forEach(function (x) { x.style.opacity = Math.max(0, 1 - e * 2); }); nav.style.pointerEvents = 'none'; if (nav.classList.contains('g-sites')) nav.style.opacity = Math.max(0, 1 - e * 2); }
         units.forEach(function (U) { U.cmat.emissive.setHex(0x38bdf8); });
       }
       if (done && e > 3.0) cv.style.opacity = Math.max(0, 1 - (e - 3.0) / 0.5);
