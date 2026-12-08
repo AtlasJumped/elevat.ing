@@ -313,7 +313,7 @@
     var last = performance.now(), t0 = last, alive = true;
     function frame(now) {
       if (!alive) return;
-      var dt = Math.min(0.033, (now - last) / 1000); last = now;
+      var dt = Math.max(0, Math.min(0.033, (now - last) / 1000)); last = now;
       var e = done ? (now - unlockT) / 1000 : 0;
       // echo a dragged node into the other two
       if (drag && drag.kind === 'node') {

@@ -373,7 +373,7 @@
     var last = performance.now(), t0 = last, alive = true, fireAcc = 0;
     function frame(now) {
       if (!alive) return;
-      var dt = Math.min(0.033, (now - last) / 1000); last = now;
+      var dt = Math.max(0, Math.min(0.033, (now - last) / 1000)); last = now;
       var e = done ? (now - unlockT) / 1000 : 0;
       // a dragged node echoes into the others, weaker with distance on the lattice, mirrored for close neighbours
       if (drag && drag.kind === 'node') {

@@ -436,7 +436,7 @@
     var last = performance.now(), alive = true;
     function frame(now) {
       if (!alive) return;
-      var dt = Math.min(0.033, (now - last) / 1000); last = now;
+      var dt = Math.max(0, Math.min(0.033, (now - last) / 1000)); last = now;
       var e = done ? (now - unlockT) / 1000 : 0;
       if (drag && drag.kind === 'node') {
         var off = tmp2.subVectors(drag.U.P[drag.n], P0[drag.n]).clone();
