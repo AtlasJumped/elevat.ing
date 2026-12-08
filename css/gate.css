@@ -234,3 +234,16 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.w-cave{background:#1c1917!important;background-image:none!important}
 #gate.g-night .g-txt b{color:#f1f5f9;text-shadow:0 0 18px rgba(147,197,253,.45)}#gate.g-night .g-txt em{color:#93c5fd}
 @media (max-width:520px){#gate .g-cw .g-tool.g-corner span{display:none!important}#gate .g-cw .g-corner{padding:11px!important}}
+/* v16: the shortcut card takes the site's theme (dog site: paw prints, warm accents) */
+#gate .g-kmem{margin-top:8px!important;font-size:.82rem!important;color:#64748b!important}
+#gate.t-dogs .g-dash.v14{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23b45309' stroke-opacity='.13' stroke-width='2'%3E%3Cg transform='translate%2824 26%29 rotate%28-18%29'%3E%3Cellipse cx='0' cy='9' rx='8.5' ry='7'/%3E%3Ccircle cx='-9.5' cy='-3' r='3.8'/%3E%3Ccircle cx='-3.5' cy='-8.5' r='3.8'/%3E%3Ccircle cx='4' cy='-8.5' r='3.8'/%3E%3Ccircle cx='10' cy='-3' r='3.8'/%3E%3C/g%3E%3Cg transform='translate%2888 86%29 rotate%2820%29'%3E%3Cellipse cx='0' cy='9' rx='8.5' ry='7'/%3E%3Ccircle cx='-9.5' cy='-3' r='3.8'/%3E%3Ccircle cx='-3.5' cy='-8.5' r='3.8'/%3E%3Ccircle cx='4' cy='-8.5' r='3.8'/%3E%3Ccircle cx='10' cy='-3' r='3.8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 0 0/120px 120px repeat,#fff;border-color:#fcd9a8}
+#gate.t-dogs .g-kicker{color:#b45309}
+#gate.t-dogs .g-kicker::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -14 28 28'%3E%3Cg fill='%23b45309'%3E%3Cellipse cx='0' cy='6' rx='6' ry='5'/%3E%3Ccircle cx='-7' cy='-2.5' r='2.8'/%3E%3Ccircle cx='-2.5' cy='-7' r='2.8'/%3E%3Ccircle cx='3' cy='-7' r='2.8'/%3E%3Ccircle cx='7.5' cy='-2.5' r='2.8'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+#gate.t-dogs .g-keybox{background:rgba(255,250,243,.92);border-color:#fde68a}
+#gate.t-dogs .g-keybox b,#gate.t-dogs .g-arrows{color:#b45309!important}
+#gate.t-dogs .g-dash .g-btn:not(.ghost){background:#b45309;border-color:#b45309}
+#gate.t-dogs .g-dash .g-btn.ghost{color:#b45309;border-color:#fcd9a8}
+#gate.t-careers .g-kicker,#gate.t-careers .g-keybox b{color:#1d4ed8}
+#gate.t-parents .g-kicker,#gate.t-parents .g-keybox b,#gate.t-parents .g-arrows{color:#be185d!important}
+#gate.t-story .g-kicker,#gate.t-story .g-keybox b,#gate.t-story .g-arrows{color:#6d28d9!important}
+#gate.t-joy .g-kicker,#gate.t-joy .g-keybox b,#gate.t-joy .g-arrows{color:#c2410c!important}
