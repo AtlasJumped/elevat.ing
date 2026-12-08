@@ -2795,7 +2795,7 @@
     var last = performance.now(), alive = true;
     function frame(now) {
       if (!alive) return;
-      var dt = Math.max(0, Math.min(/[?&]fast\b/.test(location.search) ? 0.2 : 0.033, (now - last) / 1000)); last = now;
+      var dt = Math.max(0, Math.min(/[?&]fast\b/.test(location.search) && /[?&]gatetest/.test(location.search) ? 0.2 : 0.033, (now - last) / 1000)); last = now;
       var e = done ? (now - unlockT) / 1000 : 0;
       var holeOn = updateHole(now); updateSnake(dt); updateAll(now, dt);
       if (drag && drag.kind === 'node') {
