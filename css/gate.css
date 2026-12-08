@@ -159,3 +159,38 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate .g-nrow input:focus{outline:3px solid #F0A940;outline-offset:1px;border-color:#1d4ed8}
 #gate .g-nmsg{min-height:1.3em;font-size:.86rem;margin:8px 0 0}
 #gate .g-nmsg.ok{color:#15803d}#gate .g-nmsg.bad{color:#b91c1c}
+/* v14: one snaking line of doorways, twelve buttons, a clean shortcut card, night */
+#gate{touch-action:none}
+#gate .g-modal{touch-action:pan-y}
+#gate .g-row.v14{height:34px;pointer-events:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+#gate .g-snake{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+#gate .g-snake a{position:absolute;left:0;top:0;will-change:transform,opacity;pointer-events:auto;visibility:hidden;font:500 clamp(.78rem,1.6vw,.92rem)/1 system-ui,-apple-system,sans-serif;letter-spacing:.03em;color:#334155;text-decoration:none;padding:9px 14px;border-radius:999px;white-space:nowrap;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#gate .g-snake a:hover{background:#eff6ff;color:#1d4ed8}
+#gate .g-snake a:focus-visible{outline:3px solid #F0A940;outline-offset:-3px}
+#gate .g-snake a.gold.v13{color:#b7791f;font-weight:700;text-shadow:0 0 14px rgba(250,204,21,.35)}
+#gate .g-snake a.gold.v13:hover{background:#fffbeb;color:#92400e}
+#gate .g-snake a[aria-current]{background:#1d4ed8;color:#fff}
+#gate .g-snake a.gold.v13[aria-current]{background:#1d4ed8;color:#fcd34d;text-shadow:0 0 10px rgba(252,211,77,.5)}
+#gate .g-tool.v14{padding:8px 14px 8px 10px;font-size:.8rem}
+#gate .g-tool.v14 svg{width:18px;height:18px}
+#gate .g-tool.v14.tl,#gate .g-tool.v14.tr{top:calc(max(3.5vh,14px) + var(--i) * 46px)}
+#gate .g-tool.v14.bl,#gate .g-tool.v14.br{bottom:calc(max(2vh,10px) + var(--i) * 46px)}
+@media (max-width:700px){#gate .g-tool.v14{padding:10px}#gate .g-tool.v14.tl,#gate .g-tool.v14.tr{top:calc(12px + var(--i) * 48px)}#gate .g-tool.v14.bl,#gate .g-tool.v14.br{bottom:calc(10px + var(--i) * 48px)}}
+#gate .g-modal.v14{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+#gate .g-dash.v14{max-width:440px;text-align:left;padding:24px 24px 14px;background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid #e2e8f0;box-shadow:0 18px 50px rgba(15,23,42,.16)}
+#gate .g-dash.v14 h2{font-size:1.3rem;line-height:1.25;margin:4px 0 12px;color:#0f172a}
+#gate .g-dash.v14 .g-ms{margin:0 0 8px;color:#334155;font-size:.97rem}
+#gate .g-keybox{margin:14px 0;padding:14px 16px;border:1px solid #dbeafe;border-radius:12px;background:#f8fbff;touch-action:none;-webkit-user-select:none;user-select:none}
+#gate .g-keybox b{color:#1d4ed8}
+#gate .g-keybox p{margin:4px 0 0;color:#334155;font-size:.95rem}
+#gate .g-arrows{font:600 1.5rem/1.2 system-ui,sans-serif;letter-spacing:.35em;color:#1d4ed8!important;margin-top:8px!important}
+#gate .g-kprog{min-height:1.2em;font:500 .85rem/1.2 ui-monospace,Menlo,monospace;color:#64748b!important}
+#gate .g-dash.v14 .g-cl{margin:8px 0 0;text-align:right}
+#gate.g-night{background:#0b1224!important;color:#e2e8f0;transition:background .8s}
+#gate.g-night .g-txt{color:#e2e8f0}
+#gate.g-night .g-line{background:linear-gradient(90deg,transparent,#93c5fd,transparent);background-size:200% 100%}
+#gate.g-night .g-snake a{color:#cbd5e1}
+#gate.g-night .g-snake a:hover{background:#1e293b;color:#fff}
+#gate.g-night .g-snake a.gold.v13{color:#fcd34d}
+#gate.g-night .g-tool{background:rgba(15,23,42,.85);color:#e2e8f0;border-color:#334155}
+#gate.g-night .g-tool[aria-pressed="true"]{background:#1d4ed8;border-color:#1d4ed8}
