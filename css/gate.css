@@ -114,3 +114,22 @@ html.gate-on,html.gate-on body{overflow:hidden}
 @keyframes g-mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){#gate .g-track{animation:none}#gate .g-row{overflow-x:auto}}
 #gate .g-txt{transform-origin:50% 50%}
+/* v11: tools, bottom title, get-your-key card, 2D effects layer */
+#gate .g-fx{position:absolute;inset:0;pointer-events:none;z-index:3}
+#gate .g-mark2{position:static;flex:0 0 auto;margin:6px 0 0;pointer-events:auto}
+#gate .g-get{display:inline-flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;padding:6px 14px;cursor:pointer;border-radius:12px}
+#gate .g-get:hover .g-txt b{color:#1d4ed8}
+#gate .g-get:focus-visible{outline:3px solid #F0A940;outline-offset:2px}
+#gate .g-txt2{font-size:clamp(1rem,2.6vw,1.5rem)}
+#gate .g-tool{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:8px;font:600 .85rem/1 system-ui,-apple-system,sans-serif;letter-spacing:.04em;color:#1e293b;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #e2e8f0;border-radius:999px;padding:10px 16px 10px 12px;box-shadow:0 6px 20px rgba(15,23,42,.08);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+#gate .g-tool svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#gate .g-tool:hover{transform:translateY(-1px);border-color:#bfdbfe}
+#gate .g-tool[aria-pressed="true"]{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+#gate .g-tool:focus-visible{outline:3px solid #F0A940;outline-offset:2px}
+#gate .g-tool.tl{top:max(3.5vh,14px);left:16px}#gate .g-tool.tr{top:max(3.5vh,14px);right:16px}
+#gate .g-tool.bl{bottom:max(2vh,10px);left:16px}#gate .g-tool.br{bottom:max(2vh,10px);right:16px}
+@media (max-width:700px){#gate .g-tool{padding:11px}#gate .g-tool span{display:none}#gate .g-tool.tl,#gate .g-tool.tr{top:12px}#gate .g-tool.tl{left:10px}#gate .g-tool.tr{right:10px}#gate .g-tool.bl{left:10px}#gate .g-tool.br{right:10px}}
+#gate .g-modal{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#gate .g-modal[hidden]{display:none}
+#gate .g-card{max-width:420px;margin:16px;padding:26px 26px 18px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 20px 60px rgba(15,23,42,.15);text-align:center}
+#gate .g-card h2{margin:0 0 8px;font-size:1.4rem}
