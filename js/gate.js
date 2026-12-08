@@ -49,12 +49,26 @@
     R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
     R.setClearColor(0xffffff, 1);
     cv = R.domElement; cv.className = 'g-cv'; cv.tabIndex = 0; cv.setAttribute('aria-label', 'Three glass spheres, each holding a tensegrity');
-    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'funsies.fun', 'honeybadger.monster', 'underthebed.monster', 'dadjoke.pro', 'dragonrid.ing', 'maincharacter.quest', 'bedtime.monster', 'existential.help', 'grubbing.money', '3dprinting.monster', 'elevat.ing'];
+    var SITES = ['ilovedogs.dog', 'humanity.careers', 'aiformyparents.com', 'theneverendingstory.world', 'universemodel.ai', 'funsies.fun', 'fennsma.sh', 'honeybadger.monster', 'underthebed.monster', 'bedtime.monster', '3dprinting.monster', 'dadjoke.pro', 'chee.to', 'dragonrid.ing', 'dreamweav.ing', 'discombobulat.ing', 'mindru.sh', 'maincharacter.quest', 'sidecharacter.pro', 'existential.help', 'grubbing.money', 'cheapdate.live', 'couchhuddle.com', 'couchadvice.pro', 'timehacker.pro', 'digitalartist.pro', 'dogtrainer.pro', 'mobilitycoach.pro', 'posturecoach.pro', 'eli5.fitness', 'promptdesigner.pro', 'sitebuild.ing', 'aihir.ing', 'claudebomb.com', 'endgame.life', 'freeforever.pro', 'humanity.beauty', 'humanity.feedback', 'humanity.support', 'grandkids.life', '65plus.help', 'finalwishes.help', 'elevat.ing'];
     var here = location.hostname.replace(/^www\./, '');
     g.innerHTML = '<h1 class="g-mark" aria-label="Insert your key"><span class="g-txt" aria-hidden="true"></span><i class="g-line"></i></h1><nav class="g-sites" aria-label="Doorways">' +
       SITES.map(function (h) { return '<a href="https://' + h + '/"' + (h === here ? ' aria-current="page"' : '') + '>' + h + '</a>'; }).join('') + '</nav>';
     g.appendChild(cv);
-    var cur = g.querySelector('.g-sites [aria-current]'); if (cur && cur.parentNode.scrollWidth > cur.parentNode.clientWidth) cur.parentNode.scrollLeft = cur.offsetLeft - cur.parentNode.clientWidth / 2 + cur.offsetWidth / 2;
+    (function drift() {
+      var nv = g.querySelector('.g-sites'), cur = nv.querySelector('[aria-current]'), dir = 1, hold = false, last = 0;
+      if (cur) nv.scrollLeft = cur.offsetLeft - nv.clientWidth / 2 + cur.offsetWidth / 2;
+      ['pointerenter', 'pointerdown', 'focusin', 'touchstart'].forEach(function (ev) { nv.addEventListener(ev, function () { hold = true; }, { passive: true }); });
+      nv.addEventListener('pointerleave', function () { hold = false; });
+      if (reduce) return;
+      var pos = nv.scrollLeft;
+      (function tick(t) {
+        if (!nv.isConnected) return;
+        var dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t;
+        var max = nv.scrollWidth - nv.clientWidth;
+        if (!hold && max > 0) { pos += dir * 28 * dt; if (pos >= max) { pos = max; dir = -1; } if (pos <= 0) { pos = 0; dir = 1; } nv.scrollLeft = pos; } else pos = nv.scrollLeft;
+        requestAnimationFrame(tick);
+      })(0);
+    })();
     (function title() {
       var el = g.querySelector('.g-txt'), PH = ['INSERT YOUR KEY', 'ENTER YOUR KEY'], GL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/\\<>[]{}=+*#', pi = 0;
       if (reduce) { el.textContent = PH[0]; return; }
