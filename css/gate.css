@@ -290,3 +290,7 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.t-calm{background:#fff!important}
 #gate.t-calm .g-corner,#gate.t-calm .g-menu{border-color:#99f6e4}#gate.t-calm .g-corner svg,#gate.t-calm .g-menu .g-tool svg{color:#0f766e;stroke:#0f766e}#gate.t-calm .g-menu .g-tool:hover{background:#f0fdfa}#gate.t-calm .g-tool[aria-pressed="true"],#gate.t-calm .g-menu .g-tool[aria-pressed="true"]{background:#0f766e;border-color:#0f766e;color:#fff}#gate.t-calm .g-menu .g-tool[aria-pressed="true"] svg{color:#fff;stroke:#fff}#gate.t-calm .g-mh{color:#0f766e}#gate.t-calm .g-corner .g-on{background:#0f766e}#gate.t-calm .g-corner[aria-expanded="true"]{border-color:#99f6e4;box-shadow:0 0 0 3px #f0fdfa}#gate.t-calm .g-dash .g-btn:not(.ghost){background:#0f766e;border-color:#0f766e}#gate.t-calm .g-kicker{color:#0f766e}
 #gate.w-cave{background:linear-gradient(#e9dfcf,#f7f2ea 45%,#efe4d3)!important}
+/* v21: a clear way to put a tool down */
+#gate .g-stoptool{position:absolute;left:0;top:calc(100% + 6px);white-space:nowrap;font:600 .78rem/1 system-ui,sans-serif;padding:7px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;box-shadow:0 4px 14px rgba(15,23,42,.1);cursor:pointer;z-index:6}
+#gate .g-stoptool[hidden]{display:none}
+#gate.g-night .g-stoptool{background:#0f172a;color:#e2e8f0;border-color:#334155}
