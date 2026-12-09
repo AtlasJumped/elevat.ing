@@ -321,3 +321,7 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.g-night .g-advb,#gate.g-night .g-icard,#gate.g-night .g-kcard{background:#0f172a;color:#e2e8f0;border-color:#334155}
 /* v22: phones turned sideways: everything fits between the top and the bottom */
 @media (max-height:520px){#gate .g-slot{min-height:24px}#gate .g-stack{padding:6px 0 4px}#gate .g-cw.tl,#gate .g-cw.tr{top:6px}#gate .g-cw.bl,#gate .g-cw.br{bottom:6px}#gate .g-cw .g-corner{padding:6px 10px}}
+/* v23: the bottom line reads "What's This Adventure?", so it spaces its letters a little tighter */
+#gate .g-txt2{letter-spacing:.14em;text-indent:.14em}
+@media (max-width:420px){#gate .g-txt2{font-size:.95rem;letter-spacing:.08em;text-indent:.08em}}
+#gate h1.g-mark{text-transform:none}
