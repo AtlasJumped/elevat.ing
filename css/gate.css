@@ -294,3 +294,30 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate .g-stoptool{position:absolute;left:0;top:calc(100% + 6px);white-space:nowrap;font:600 .78rem/1 system-ui,sans-serif;padding:7px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;box-shadow:0 4px 14px rgba(15,23,42,.1);cursor:pointer;z-index:6}
 #gate .g-stoptool[hidden]{display:none}
 #gate.g-night .g-stoptool{background:#0f172a;color:#e2e8f0;border-color:#334155}
+/* v22: choose your adventure, initiative cards, and the swipe sphere */
+#gate .g-adv{display:grid;gap:12px;margin:16px 0 6px}
+#gate .g-adv[hidden],#gate .g-advp[hidden]{display:none}
+#gate .g-advb{display:flex;flex-direction:column;gap:4px;text-align:left;padding:16px 18px;border-radius:14px;border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer;font:inherit;transition:border-color .15s,box-shadow .15s}
+#gate .g-advb b{font-size:1.05rem}
+#gate .g-advb span{font-size:.9rem;color:#475569}
+#gate .g-advb:hover,#gate .g-advb:focus-visible{border-color:#1d4ed8;box-shadow:0 0 0 3px #dbeafe}
+#gate .g-advp{margin-top:12px}
+#gate .g-ih{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#64748b;margin:14px 0 8px}
+#gate .g-icards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+#gate .g-icard{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1.5px solid #e2e8f0;border-radius:12px;text-decoration:none;color:#0f172a;background:#fff}
+#gate .g-icard b{font-size:.98rem}
+#gate .g-icard span{font-size:.84rem;color:#475569;line-height:1.35}
+#gate .g-icard i{font-style:normal;font-size:.78rem;color:#1d4ed8;margin-top:auto}
+#gate .g-icard:hover,#gate .g-icard:focus-visible{border-color:#1d4ed8;box-shadow:0 0 0 3px #dbeafe}
+#gate .g-back{margin-top:14px}
+#gate .g-dash{max-height:88vh;overflow:auto}
+#gate .g-ksph{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.35);z-index:20}
+#gate .g-ksph[hidden]{display:none}
+#gate .g-kcard{background:#fff;border-radius:20px;padding:20px 22px;max-width:min(92vw,380px);text-align:center;box-shadow:0 20px 60px rgba(15,23,42,.25)}
+#gate .g-kcard h2{margin:0 0 4px;font-size:1.25rem}
+#gate .g-kms{margin:0 0 8px;color:#475569;font-size:.9rem}
+#gate .g-kcard canvas{width:min(78vw,280px);height:min(78vw,280px);touch-action:none;cursor:grab}
+#gate .g-kdots{font-size:1.2rem;letter-spacing:.2em;margin:6px 0 0;color:#1d4ed8}
+#gate.g-night .g-advb,#gate.g-night .g-icard,#gate.g-night .g-kcard{background:#0f172a;color:#e2e8f0;border-color:#334155}
+/* v22: phones turned sideways: everything fits between the top and the bottom */
+@media (max-height:520px){#gate .g-slot{min-height:24px}#gate .g-stack{padding:6px 0 4px}#gate .g-cw.tl,#gate .g-cw.tr{top:6px}#gate .g-cw.bl,#gate .g-cw.br{bottom:6px}#gate .g-cw .g-corner{padding:6px 10px}}
