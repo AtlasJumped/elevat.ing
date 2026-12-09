@@ -572,7 +572,7 @@
     }
     // ---- the snake: one long line of doorways runs right along the top row, then (after a hidden gap) left along the bottom row,
     // right along the third, left along the second, and back to the top. Each name is on screen in one place only.
-    var snake = g.querySelector('.g-snake'), rowsEl = g.querySelectorAll('.g-row'), SN = [], snakeP = 1, snakeT = 0, snakePause = false, SNV = reduce ? 0 : 36, ORDER = [0, 3, 2, 1], DIRS = [1, -1, 1, -1];
+    var snake = g.querySelector('.g-snake'), rowsEl = g.querySelectorAll('.g-row'), SN = [], snakeP = 1, snakeT = 0, snakePause = false, SNV = reduce ? 16 : 36, ORDER = [0, 3, 2, 1], DIRS = [1, -1, 1, -1];
     function rowDir(ri) { return DIRS[ORDER.indexOf(ri)]; }
     var snakeFill = 1;
     function buildSnake() { // one pass of every name, each shown once, about one or two letters apart; the rest of the loop is the hidden gap
@@ -588,7 +588,7 @@
     }
     snake.addEventListener('pointerover', function (e) { if (e.target.tagName === 'A') snakePause = true; });
     snake.addEventListener('pointerout', function (e) { if (e.target.tagName === 'A') snakePause = false; });
-    snake.addEventListener('focusin', function () { snakePause = true; }); snake.addEventListener('focusout', function () { snakePause = false; });
+    snake.addEventListener('focusin', function (e) { var kb = false; try { kb = e.target.matches(':focus-visible'); } catch (er) {} snakePause = kb; }); snake.addEventListener('focusout', function () { snakePause = false; });
     function updateSnake(dt) {
       if (!SN.length) return;
       if (!snakePause) snakeT += dt * SNV;
