@@ -955,7 +955,7 @@
       if (o.kn) kindN = o.kn; if (o.pn) personN = o.pn;
       if (o.mode && o.mode !== 'calm') setMode(o.mode);
       if (o.night) { NIGHT = true; g.classList.toggle('g-night', DARK()); var nb = g.querySelector('.g-tool[data-tool="night"]'); if (nb) nb.setAttribute('aria-pressed', 'true'); }
-      if (o.world && o.world !== 'tens' && o.world !== DEFW()) setTimeout(function () { setWorld(o.world); }, 700);
+      if (o.world && ['tens', 'city', 'pro'].indexOf(o.world) < 0 && o.world !== DEFW()) setTimeout(function () { setWorld(o.world); }, 700);
       var wx = o.wx || {}; if (wx.pa) setTimeout(toggleParty, 900); if (wx.sp) toggleWater(); if (wx.wi) toggleWind(); if (wx.fr) toggleFreeze(); if (wx.su) toggleSun(); if (wx.ra) toggleRain();
     }
 
