@@ -346,3 +346,5 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate .g-kcard .g-btn.ghost{border-color:#cbd5e1;color:#334155}
 #gate.g-night .g-kcard{background:rgba(15,23,42,.82);border-color:rgba(148,163,184,.25)}
 #gate.g-night .g-kcard h2{color:#f1f5f9}#gate.g-night .g-kdots{color:#cbd5e1}
+/* v29: the names can be dragged */
+#gate .g-snake a{touch-action:pan-y;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
