@@ -166,12 +166,12 @@
       if (reduce) { el.textContent = EN; return; }
       var meas = document.createElement('span'); meas.className = el.className; meas.setAttribute('aria-hidden', 'true'); meas.style.cssText = 'position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;transform:none;transition:none'; el.parentNode.appendChild(meas);
       function widthOf(t) { meas.innerHTML = '<b>' + t.replace(/ /g, '&nbsp;') + '</b>'; return meas.scrollWidth; }
-      function maxW() { return Math.min(innerWidth - (innerWidth < 700 ? 130 : 330), 1000); }
+      function maxW() { return Math.min(innerWidth - (innerWidth < 700 ? 110 : 300), 1200); }
       function setScale(w) { var k = Math.min(1, maxW() / Math.max(1, w)); el.style.transform = k < 1 ? 'scale(' + k.toFixed(3) + ')' : 'scale(1)'; }
       el.style.transition = 'transform .7s ease';
       function pad(arr, n) { var ex = n - arr.length, l = Math.floor(ex / 2); return Array(l).fill(' ').concat(arr, Array(ex - l).fill(' ')); }
       function decode(toS, fromS) {
-        var to0 = Array.from(toS), from0 = Array.from(fromS), n = Math.max(to0.length, from0.length), to = pad(to0, n), from = pad(from0, n), t0 = performance.now(), dur = 900 + n * 45;
+        var to0 = Array.from(toS), from0 = Array.from(fromS), n = Math.max(to0.length, from0.length), to = pad(to0, n), from = pad(from0, n), t0 = performance.now(), dur = 700 + n * 30;
         var GL = /^[A-Za-zÀ-ÿŁŚŻąęłńóśźżŞşİı ]+$/.test(toS) ? LAT : to0.filter(function (c) { return c !== ' '; });
         el.dir = RTL.test(toS) ? 'rtl' : 'ltr'; last = toS;
         setScale(Math.max(widthOf(toS), fromS ? widthOf(fromS) : 0));
@@ -191,7 +191,7 @@
       var cur = EN, k = 0, bag = [];
       function next() { k++; if (k % 2 === 0) return EN; if (!bag.length) bag = shuffle(LANG); var x = bag.pop(); return x === cur ? next() : x; }
       decode(EN, '');
-      setTimeout(function () { setInterval(function () { if (!el.isConnected) return; var nx = next(); decode(nx, cur); cur = nx; }, 4500); }, offset || 0);
+      setTimeout(function () { setInterval(function () { if (!el.isConnected) return; var nx = next(); decode(nx, cur); cur = nx; }, 2600); }, offset || 0);
       addEventListener('resize', function () { setScale(widthOf(last)); });
     }
     cycler(g.querySelector('.g-mark .g-txt'), 'Enter Your Password', ['Ingresa tu contraseña', 'Entrez votre mot de passe', 'Gib dein Passwort ein', 'Inserisci la tua password', 'Digite sua senha', 'Voer je wachtwoord in',
