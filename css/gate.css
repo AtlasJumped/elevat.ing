@@ -336,3 +336,13 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.w-glass.g-night{background:#0b1020}
 /* v26: Liquid glass keeps a plain white page */
 #gate.w-glass{background:#fff}
+/* v28: swipe sphere, clean and quiet: frosted card, graphite type, the orb carries the color */
+#gate .g-ksph{background:rgba(15,23,42,.28);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2)}
+#gate .g-kcard{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:26px 26px 18px;box-shadow:0 30px 80px rgba(15,23,42,.22),inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+#gate .g-kcard h2{font-weight:600;letter-spacing:-.01em;color:#0f172a;font-size:1.2rem}
+#gate .g-kms{color:#64748b;font-size:.82rem;line-height:1.45}
+#gate .g-kcard canvas{width:min(76vw,300px);height:min(76vw,300px)}
+#gate .g-kdots{color:#334155;font-size:1rem;letter-spacing:.35em}
+#gate .g-kcard .g-btn.ghost{border-color:#cbd5e1;color:#334155}
+#gate.g-night .g-kcard{background:rgba(15,23,42,.82);border-color:rgba(148,163,184,.25)}
+#gate.g-night .g-kcard h2{color:#f1f5f9}#gate.g-night .g-kdots{color:#cbd5e1}
