@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "note": "Every name in our system of elevating websites, with the plan for each. No prices: nothing here is for sale.",
  "sites": [
   {
@@ -142,7 +142,7 @@
    "h": "funsies.fun",
    "c": "Fun and games",
    "m": "soon",
-   "p": "Toys and games, made for joy.",
+   "p": "Toys and games, made for joy. Free for everyone.",
    "s": 9.0,
    "u": "https://funsies.fun/"
   },
@@ -2397,7 +2397,7 @@
   },
   {
    "h": "humanity.careers",
-   "c": "Humanity",
+   "c": "Our main sites",
    "m": "family",
    "p": "Learn and fix the job search, together: a free place where candidates, recruiters, hiring managers, and business owners learn how hiring works.",
    "u": "https://humanity.careers/"
@@ -2683,6 +2683,14 @@
    "m": "family",
    "p": "The main site of our system of elevating websites.",
    "u": "https://elevat.ing/"
+  },
+  {
+   "h": "theneverendingstory.world",
+   "c": "Our main sites",
+   "m": "soon",
+   "p": "A story the whole world adds to, and it never ends. Free, with no ads.",
+   "s": 9.0,
+   "u": "https://theneverendingstory.world/"
   },
   {
    "h": "elv8.art",
@@ -3012,7 +3020,8 @@
    "h": "neverendingstory.world",
    "c": "Story-related domains",
    "m": "plan",
-   "p": "Story-related domain; no launch announced."
+   "p": "Idea-stage page. The main story lives at theneverendingstory.world.",
+   "u": "https://neverendingstory.world/"
   },
   {
    "h": "neverendingstory.xyz",
@@ -3046,12 +3055,6 @@
   },
   {
    "h": "theneverendingstory.mom",
-   "c": "Story-related domains",
-   "m": "plan",
-   "p": "Story-related domain; no launch announced."
-  },
-  {
-   "h": "theneverendingstory.world",
    "c": "Story-related domains",
    "m": "plan",
    "p": "Story-related domain; no launch announced."
@@ -3094,7 +3097,7 @@
   },
   {
    "h": "couchhuddle.com",
-   "c": "Fun and games",
+   "c": "Our main sites",
    "m": "plan",
    "p": "A dashboard for anyone watching an NFL game: pick your favorite teams and follow along. For people who watch every week, and for people who do not watch football yet and want a way in."
   },

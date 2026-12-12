@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "note": "Public portfolio snapshot. Project stage and website availability are separate. Unverified new sites are listed without links. Nothing here is for sale.",
  "stages": [
   "Done",
@@ -1973,7 +1973,7 @@
    "tier": "Draft",
    "live": "live",
    "c": "Fun and games",
-   "p": "Toys and games, made for joy."
+   "p": "Toys and games, made for joy. Free for everyone."
   },
   {
    "h": "gentleai.help",
@@ -2176,7 +2176,7 @@
    "h": "humanity.careers",
    "tier": "Draft",
    "live": "live",
-   "c": "Humanity",
+   "c": "Our main sites",
    "p": "Learn and fix the job search, together: a free place where candidates, recruiters, hiring managers, and business owners learn how hiring works."
   },
   {
@@ -3227,11 +3227,11 @@
   },
   {
    "h": "neverendingstory.world",
-   "live": "unconfirmed",
-   "tier": "Not started",
+   "live": "live",
+   "tier": "Draft",
    "c": "Story-related domains",
-   "p": "Story-related domain; no launch announced.",
-   "availability_note": "No public site verified"
+   "p": "Idea-stage page. The main story lives at theneverendingstory.world.",
+   "u": "https://neverendingstory.world/"
   },
   {
    "h": "neverendingstory.xyz",
@@ -3283,11 +3283,12 @@
   },
   {
    "h": "theneverendingstory.world",
-   "live": "unconfirmed",
-   "tier": "Not started",
-   "c": "Story-related domains",
-   "p": "Story-related domain; no launch announced.",
-   "availability_note": "No public site verified"
+   "live": "live",
+   "tier": "In process",
+   "c": "Our main sites",
+   "p": "A story the whole world adds to, and it never ends. Free, with no ads.",
+   "label": "The Never-Ending Story",
+   "u": "https://theneverendingstory.world/"
   },
   {
    "h": "vibecode.gripe",
@@ -3337,7 +3338,7 @@
    "h": "couchhuddle.com",
    "tier": "Not started",
    "live": "parked",
-   "c": "Fun and games",
+   "c": "Our main sites",
    "new": true,
    "p": "A dashboard for anyone watching an NFL game: pick your favorite teams and follow along. For people who watch every week, and for people who do not watch football yet and want a way in."
   },
