@@ -464,3 +464,14 @@
     hset();
   }
 })();
+
+(function () {
+  var button = document.getElementById('copy-first-ai-prompt');
+  var text = document.getElementById('first-ai-prompt'), status = document.getElementById('copy-first-ai-status');
+  if (!button || !text || !status) return;
+  function select() { text.focus(); text.select(); status.textContent = 'Selected. Use Copy on your device.'; }
+  button.addEventListener('click', function () {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) return select();
+    navigator.clipboard.writeText(text.value).then(function () { status.textContent = 'Copied. Paste it into your AI when you’re ready.'; }, select);
+  });
+})();

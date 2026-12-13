@@ -153,9 +153,9 @@
       '</div><canvas class="g-bg" aria-hidden="true"></canvas><nav class="g-snake" aria-label="Doorways to our sites"></nav>' + MENUS.map(menu).join('') +
       '<canvas class="g-fx" aria-hidden="true"></canvas>' +
       '<div class="g-modal v14" hidden><div class="g-card g-dash v14" role="dialog" aria-modal="true" aria-labelledby="g-gk">' +
-      '<p class="g-kicker">' + (tm ? here + ' · ' : '') + 'What&rsquo;s this adventure?</p><h2 id="g-gk" tabindex="-1">Free things to try, learn, and play</h2>' +
+      '<p class="g-kicker">' + (tm ? here + ' · ' : '') + 'What&rsquo;s this adventure?</p><h2 id="g-gk" tabindex="-1">Free for everyone. Better with everyone.</h2>' +
       '<p class="g-ms">We&rsquo;re building free sites, tools, and games for fun. Free forever. No ads, no in-app purchases.</p>' +
-      '<p class="g-ms g-crowd">We bought the domains and built the framework. Some sites are our own projects; others are a blank canvas. Use the mic or keyboard to tell us what you&rsquo;d put there. We read the suggestions and build what we can.</p>' +
+      '<p class="g-ms g-crowd">We made room for your ideas, too. Tap the mic or type what you&rsquo;d add to this site. Your suggestions help decide what we build next. That&rsquo;s how we can elevate together.</p>' +
       '<div class="g-adv"><button type="button" class="g-advb" data-adv="learn" aria-controls="g-initiatives" aria-expanded="false"><b>Learn about our initiatives</b><span>Jobs and hiring, dogs, AI, health, family, games, and more. Pick what you want to explore.</span></button><a class="g-advb" href="' + ACCOUNT + '"><b>Get a login</b><span>One free account for tools, games, and ways to take part as they open. No login needed to browse.</span></a><a class="g-advb" href="' + IDEAS + '"><b>Suggest an idea</b><span>Talk or type about this site.</span></a><a class="g-advb" href="https://elevat.ing/team/"><b>Meet the team</b><span>Meet the AI Council and see how we work.</span></a></div>' +
       '<div class="g-advp" id="g-initiatives" data-p="learn" hidden>' + INITS.map(function (grp) { return '<h3 class="g-ih">' + grp[0] + '</h3><div class="g-icards">' + grp[1].map(function (c) { return '<a class="g-icard" href="' + c[1] + '" target="_blank" rel="noopener"><b>' + c[0] + '</b><span>' + c[2] + '</span><i>' + c[3] + '</i></a>'; }).join('') + '</div>'; }).join('') + '<button type="button" class="g-btn ghost g-back">Back</button></div>' +
       '<p class="g-cl">' + '' + '<button type="button" class="g-btn ghost g-close">Close</button></p></div></div>';
@@ -203,7 +203,7 @@
     var gmark = g.querySelector('.g-mark:not(.g-mark2)'); if (gmark) { gmark.style.cursor = 'pointer'; gmark.setAttribute('role', 'button'); gmark.setAttribute('tabindex', '0'); gmark.addEventListener('click', function () { if (!done) kSphere(); }); g.addEventListener('click', function (e) { if (done || (g._swiped && performance.now() - g._swiped < 400) || TOOL) return; if (e.target.closest && e.target.closest('.g-modal,.g-menu,.g-cw,a,button')) return; var tr = gmark.querySelector('.g-txt').getBoundingClientRect(), pad = 10; if (e.clientX > tr.left - pad && e.clientX < tr.right + pad && e.clientY > tr.top - pad && e.clientY < tr.bottom + pad) kSphere(); }); gmark.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!done) kSphere(); } }); }
     var adventure = g.querySelector('.g-get'), learn = modal.querySelector('[data-adv="learn"]'), heading = modal.querySelector('#g-gk');
     function advShow(show) {
-      heading.textContent = show ? 'Choose an initiative' : 'Free things to try, learn, and play';
+      heading.textContent = show ? 'Choose an initiative' : 'Free for everyone. Better with everyone.';
       modal.querySelector('.g-adv').hidden = show;
       modal.querySelectorAll('.g-ms').forEach(function (p) { p.hidden = show; });
       modal.querySelector('#g-initiatives').hidden = !show;
