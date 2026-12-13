@@ -348,3 +348,7 @@ html.gate-on,html.gate-on body{overflow:hidden}
 #gate.g-night .g-kcard h2{color:#f1f5f9}#gate.g-night .g-kdots{color:#cbd5e1}
 /* v29: the names can be dragged */
 #gate .g-snake a{touch-action:pan-y;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+/* Adventure directory: keep a long list usable on short/mobile screens. */
+#gate .g-modal.v14 .g-card{box-sizing:border-box;width:min(440px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;touch-action:pan-y}
+#gate a.g-advb,#gate a.g-cap{text-decoration:none}
+#gate .g-card:focus-within{scrollbar-gutter:stable}

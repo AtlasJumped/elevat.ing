@@ -141,7 +141,7 @@
     var more = doc.getElementById("showmore"), sum = doc.getElementById("sum");
     /* our own pages and cards, so the search covers everything on elevat.ing, not just the site list */
     var PAGES = [
-      { t: "Ending world suffering", u: "end-suffering/", x: "Our plan to end world suffering: end starvation, poverty and homelessness. Cut waste, match what people no longer need to the places that need it, and move food fast. Waste is lost work." },
+      { t: "Ending world suffering", u: "end-suffering/", x: "An idea for sharing surplus food and getting useful things to people who need them." },
       { t: "How we keep it secure", u: "security/", x: "Our vision for security: hardware switches, a chain of locked boxes, AI security agents that get stronger every month, logging in, and why nothing here asks for money." },
       { t: "How communities are built", u: "communities/", x: "A map of the world where people say where they want to live, what they value, and what they would contribute. Start with a shared mission. Describe your ideal community." }
     ];
@@ -272,10 +272,10 @@
     box.textContent = "";
     var m = el("div", { "class": "mission" });
     m.appendChild(el("h2", { id: "fv-h", text: "Our mission" }));
-    m.appendChild(el("p", { "class": "hook", text: "If you don't think one person can change the world, that's our mission." }));
-    m.appendChild(el("p", { text: "Everything in the elevat.ing ecosystem is the work of a small team working with AI. We are not saying this to brag. We are saying it to show you the potential you have. If a very, very small team can solve this many problems, just imagine what you can do, and what happens when we all band together on the same vision." }));
-    m.appendChild(el("p", { text: "Our goal is to elevate humanity, and to show everybody that a small team can make a big difference in the pursuit of truth and harmony." }));
-    m.appendChild(el("p", { text: "The very first page you are going to see is our plans to do that for everybody, for free, forever. Then you will see our flagship free product, which helps anybody who has never used AI use it for the first time, for free." }));
+    m.appendChild(el("p", { "class": "hook", text: "Elevat.ing is a side project." }));
+    m.appendChild(el("p", { text: "A small team is making free websites with help from AI. We’re having fun with it and taking the work seriously." }));
+    m.appendChild(el("p", { text: "We don’t know where it’ll go yet. Some ideas are ready to try and others are still on paper." }));
+    m.appendChild(el("p", { text: "Feel free to look around." }));
     box.appendChild(m);
     var later = el("button", { type: "button", "class": "btn primary", text: "Thanks. I want to review this again later" });
     var never = el("button", { type: "button", "class": "btn", text: "Never show this again" });
@@ -375,13 +375,13 @@
       ["Today, the internet is a bunch of websites: blogs, people sharing free things, and many sites all doing the same things.", function () { dots.forEach(function (d) { d.c.setAttribute("fill", "#8a85a8"); d.t.style.opacity = 0; d.g.style.opacity = 1; d.g.style.transform = "translate(" + d.x + "px," + d.y + "px)"; }); hub.style.opacity = 0; people.style.opacity = 0; search.style.opacity = 0; filt.style.opacity = 0; }],
       ["Different places to log into, and different sites to navigate to, that are all doing the same things.", function () { tag(["login", "dup"], true); }],
       ["Some sites still make you pay for what is offered free somewhere else, and many come with ads.", function () { tag(["pay", "ad"], true); }],
-      ["That model helped elevate humanity. To keep elevating, we need to upgrade our internet.", function () { }],
-      ["Our AI gathers all the best content and filters it into one place.", function () { dots.forEach(function (d) { d.t.style.opacity = 0; if (d.kind !== "good") { d.g.style.opacity = 0.1; } else { d.c.setAttribute("fill", "#43a047"); d.g.style.transform = "translate(" + d.hx + "px," + d.hy + "px)"; } }); }],
+      ["We wondered what we might be able to make ourselves.", function () { }],
+      ["We’re trying ways to organize useful material from our sites.", function () { dots.forEach(function (d) { d.t.style.opacity = 0; if (d.kind !== "good") { d.g.style.opacity = 0.1; } else { d.c.setAttribute("fill", "#43a047"); d.g.style.transform = "translate(" + d.hx + "px," + d.hy + "px)"; } }); }],
       ["An internal elevating search bar searches only our own content, not the outside internet.", function () { search.style.opacity = 1; }],
       ["On any page, press the mic: tell us what you like, fact-check us with sources, or paste links and text for anything missing.", function () { people.style.opacity = 1; }],
-      ["Our AI agents put every submission through a filter with a system of values, math, and science, and build it into the sites.", function () { filt.style.opacity = 1; }],
-      ["One hub of human innovation. A new site every week.", function () { filt.style.opacity = 0; hub.style.opacity = 1; dots.forEach(function (d) { if (d.kind === "good") d.c.setAttribute("fill", "#ffcc33"); }); }],
-      ["By 2036, a tamed internet.", function () { dots.forEach(function (d) { if (d.kind !== "good") d.g.style.opacity = 0; }); }]
+      ["Feedback gives us ideas for what to try next.", function () { filt.style.opacity = 1; }],
+      ["One place to find the things we’ve made so far.", function () { filt.style.opacity = 0; hub.style.opacity = 1; dots.forEach(function (d) { if (d.kind === "good") d.c.setAttribute("fill", "#ffcc33"); }); }],
+      ["We’re curious to see where it goes.", function () { dots.forEach(function (d) { if (d.kind !== "good") d.g.style.opacity = 0; }); }]
     ];
     var big = el("button", { type: "button", "class": "playbig", "aria-label": "Play the vision", text: "▶" });
     stage.appendChild(big);
